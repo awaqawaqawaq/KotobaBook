@@ -1,0 +1,2044 @@
+words:
+- id: word-sound-001
+  surface: 挨拶
+  reading: あいさつ
+  pos: 名・する
+  meanings:
+  - 打招呼、致意
+  collocations:
+  - 近所の人に挨拶する
+- id: word-sound-002
+  surface: 曖昧
+  reading: あいまい
+  pos: な形
+  meanings:
+  - 含糊、模棱两可
+  collocations:
+  - 曖昧な返事
+- id: word-sound-003
+  surface: 愛
+  reading: あい
+  pos: 名
+  meanings:
+  - 爱
+  collocations:
+  - 家族への愛
+- id: word-sound-004
+  surface: 愛情
+  reading: あいじょう
+  pos: 名
+  meanings:
+  - 感情、关爱
+  collocations:
+  - 愛情を注ぐ
+- id: word-sound-005
+  surface: 恋愛
+  reading: れんあい
+  pos: 名・する
+  meanings:
+  - 恋爱
+  collocations:
+  - 恋愛小説
+- id: word-sound-006
+  surface: 愛用
+  reading: あいよう
+  pos: 名・する
+  meanings:
+  - 经常使用并喜爱
+  collocations:
+  - 愛用のかばん
+- id: word-sound-007
+  surface: 愛着
+  reading: あいちゃく
+  pos: 名
+  meanings:
+  - 眷恋、难以割舍的感情
+  collocations:
+  - この町に愛着がある
+- id: word-sound-008
+  surface: 愛称
+  reading: あいしょう
+  pos: 名
+  meanings:
+  - 昵称、爱称
+  collocations:
+  - 愛称で呼ぶ
+- id: word-sound-009
+  surface: 相手
+  reading: あいて
+  pos: 名
+  meanings:
+  - 对方、搭档、对手
+  collocations:
+  - 相談する相手
+- id: word-sound-010
+  surface: 相性
+  reading: あいしょう
+  pos: 名
+  meanings:
+  - 合得来与否、相容性
+  collocations:
+  - 相性がいい
+- id: word-sound-011
+  surface: 相変わらず
+  reading: あいかわらず
+  pos: 副
+  meanings:
+  - 依然、照旧
+  collocations:
+  - 相変わらず元気だ
+- id: word-sound-012
+  surface: 相次ぐ
+  reading: あいつぐ
+  pos: 五段自
+  meanings:
+  - 接连发生
+  collocations:
+  - 問い合わせが相次ぐ
+  conjugationClass: 五段
+- id: word-sound-013
+  surface: 合図
+  reading: あいず
+  pos: 名・する
+  meanings:
+  - 信号、示意
+  collocations:
+  - 手で合図する
+- id: word-sound-015
+  surface: 知り合い
+  reading: しりあい
+  pos: 名
+  meanings:
+  - 认识的人
+  collocations:
+  - 近所の知り合い
+- id: word-sound-016
+  surface: 話し合い
+  reading: はなしあい
+  pos: 名
+  meanings:
+  - 商量、协商
+  collocations:
+  - 話し合いで決める
+- id: word-sound-017
+  surface: 悪
+  reading: あく
+  pos: 名
+  meanings:
+  - 恶、坏事
+  collocations:
+  - 善と悪
+- id: word-sound-018
+  surface: 悪意
+  reading: あくい
+  pos: 名
+  meanings:
+  - 恶意
+  collocations:
+  - 悪意はない
+- id: word-sound-019
+  surface: 悪質
+  reading: あくしつ
+  pos: 名・な形
+  meanings:
+  - 恶劣、性质恶劣
+  collocations:
+  - 悪質な手口
+- id: word-sound-020
+  surface: 悪人
+  reading: あくにん
+  pos: 名
+  meanings:
+  - 坏人
+  collocations:
+  - 悪人とは限らない
+- id: word-sound-021
+  surface: 悪天候
+  reading: あくてんこう
+  pos: 名
+  meanings:
+  - 恶劣天气
+  collocations:
+  - 悪天候のため中止
+- id: word-sound-022
+  surface: 悪用
+  reading: あくよう
+  pos: 名・する
+  meanings:
+  - 滥用、拿来作恶
+  collocations:
+  - 個人情報を悪用する
+- id: word-sound-023
+  surface: 悪影響
+  reading: あくえいきょう
+  pos: 名
+  meanings:
+  - 不良影响
+  collocations:
+  - 生活に悪影響が出る
+- id: word-sound-024
+  surface: 悪化
+  reading: あっか
+  pos: 名・する
+  meanings:
+  - 恶化
+  collocations:
+  - 天気が悪化する
+- id: word-sound-025
+  surface: 悪い
+  reading: わるい
+  pos: い形
+  meanings:
+  - 坏；欠佳；不巧
+  collocations:
+  - 都合が悪い
+- id: word-sound-026
+  surface: 悪口
+  reading: わるぐち
+  pos: 名
+  meanings:
+  - 坏话
+  collocations:
+  - 人の悪口を言う
+- id: word-sound-027
+  surface: 圧力
+  reading: あつりょく
+  pos: 名
+  meanings:
+  - 压力
+  collocations:
+  - 圧力をかける
+- id: word-sound-028
+  surface: 低気圧
+  reading: ていきあつ
+  pos: 名
+  meanings:
+  - 低气压
+  collocations:
+  - 低気圧が近づく
+- id: word-sound-029
+  surface: 気圧
+  reading: きあつ
+  pos: 名
+  meanings:
+  - 气压
+  collocations:
+  - 気圧が下がる
+- id: word-sound-030
+  surface: 血圧
+  reading: けつあつ
+  pos: 名
+  meanings:
+  - 血压
+  collocations:
+  - 血圧を測る
+- id: word-sound-031
+  surface: 水圧
+  reading: すいあつ
+  pos: 名
+  meanings:
+  - 水压
+  collocations:
+  - 水圧が弱い
+- id: word-sound-032
+  surface: 圧縮
+  reading: あっしゅく
+  pos: 名・する
+  meanings:
+  - 压缩
+  collocations:
+  - ファイルを圧縮する
+- id: word-sound-033
+  surface: 圧迫
+  reading: あっぱく
+  pos: 名・する
+  meanings:
+  - 压迫；挤占
+  collocations:
+  - 家計を圧迫する
+- id: word-sound-034
+  surface: 圧倒
+  reading: あっとう
+  pos: 名・する
+  meanings:
+  - 压倒
+  collocations:
+  - 相手を圧倒する
+- id: word-sound-035
+  surface: 暑い
+  reading: あつい
+  pos: い形
+  meanings:
+  - 天气热、环境热
+  collocations:
+  - 今日は暑い
+- id: word-sound-036
+  surface: 熱い
+  reading: あつい
+  pos: い形
+  meanings:
+  - 物体烫；热烈
+  collocations:
+  - 熱いお茶
+- id: word-sound-037
+  surface: 厚い
+  reading: あつい
+  pos: い形
+  meanings:
+  - 厚；深厚
+  collocations:
+  - 厚い本
+- id: word-sound-038
+  surface: 厚さ
+  reading: あつさ
+  pos: 名
+  meanings:
+  - 厚度
+  collocations:
+  - 紙の厚さ
+- id: word-sound-039
+  surface: 暑さ
+  reading: あつさ
+  pos: 名
+  meanings:
+  - 暑热
+  collocations:
+  - 夏の暑さ
+- id: word-sound-040
+  surface: 集まる
+  reading: あつまる
+  pos: 五段自
+  meanings:
+  - 聚集、集合
+  collocations:
+  - 駅前に集まる
+  conjugationClass: 五段
+- id: word-sound-041
+  surface: 集める
+  reading: あつめる
+  pos: 一段他
+  meanings:
+  - 收集、召集
+  collocations:
+  - 資料を集める
+  conjugationClass: 一段
+- id: word-sound-042
+  surface: 案
+  reading: あん
+  pos: 名
+  meanings:
+  - 想法、方案、草案
+  collocations:
+  - 別の案を出す
+- id: word-sound-043
+  surface: 案内
+  reading: あんない
+  pos: 名・する
+  meanings:
+  - 引导；介绍、通知
+  collocations:
+  - 会場を案内する
+- id: word-sound-044
+  surface: 提案
+  reading: ていあん
+  pos: 名・する
+  meanings:
+  - 提出建议；提议
+  collocations:
+  - 別の日を提案する
+- id: word-sound-045
+  surface: 案外
+  reading: あんがい
+  pos: 副
+  meanings:
+  - 出乎意料地
+  collocations:
+  - 案外近い
+- id: word-sound-046
+  surface: 答案
+  reading: とうあん
+  pos: 名
+  meanings:
+  - 答卷、作答内容
+  collocations:
+  - 答案を見直す
+- id: word-sound-047
+  surface: 案の定
+  reading: あんのじょう
+  pos: 副
+  meanings:
+  - 果然、正如所料
+  collocations:
+  - 案の定雨になった
+- id: word-sound-048
+  surface: 原案
+  reading: げんあん
+  pos: 名
+  meanings:
+  - 原案、原草案
+  collocations:
+  - 原案を修正する
+- id: word-sound-049
+  surface: 案内所
+  reading: あんないじょ
+  pos: 名
+  meanings:
+  - 问讯处、服务台
+  collocations:
+  - 駅の案内所
+- id: word-sound-050
+  surface: 安心
+  reading: あんしん
+  pos: 名・する
+  meanings:
+  - 放心、安心
+  collocations:
+  - 無事だと聞いて安心する
+- id: word-sound-051
+  surface: 安全
+  reading: あんぜん
+  pos: 名・な形
+  meanings:
+  - 安全
+  collocations:
+  - 安全を確認する
+- id: word-sound-052
+  surface: 不安
+  reading: ふあん
+  pos: 名・な形
+  meanings:
+  - 不安、担忧
+  collocations:
+  - 少し不安だ
+- id: word-sound-053
+  surface: 安定
+  reading: あんてい
+  pos: 名・する
+  meanings:
+  - 稳定
+  collocations:
+  - 生活が安定する
+- id: word-sound-054
+  surface: 治安
+  reading: ちあん
+  pos: 名
+  meanings:
+  - 治安
+  collocations:
+  - 治安がいい
+- id: word-sound-055
+  surface: 安否
+  reading: あんぴ
+  pos: 名
+  meanings:
+  - 平安与否、安危
+  collocations:
+  - 家族の安否を確かめる
+- id: word-sound-056
+  surface: 安静
+  reading: あんせい
+  pos: 名
+  meanings:
+  - 静养、安静休养
+  collocations:
+  - 安静にする
+- id: word-sound-057
+  surface: 安易
+  reading: あんい
+  pos: な形
+  meanings:
+  - 轻率、图省事
+  collocations:
+  - 安易に決める
+- id: word-sound-058
+  surface: 目安
+  reading: めやす
+  pos: 名
+  meanings:
+  - 参考标准、大致尺度
+  collocations:
+  - 時間の目安
+- id: word-sound-059
+  surface: 安い
+  reading: やすい
+  pos: い形
+  meanings:
+  - 价格低
+  collocations:
+  - 値段が安い
+- id: word-sound-060
+  surface: 安売り
+  reading: やすうり
+  pos: 名・する
+  meanings:
+  - 廉价销售
+  collocations:
+  - 野菜の安売り
+- id: word-sound-061
+  surface: 暗記
+  reading: あんき
+  pos: 名・する
+  meanings:
+  - 背诵、熟记
+  collocations:
+  - 単語を暗記する
+- id: word-sound-062
+  surface: 暗算
+  reading: あんざん
+  pos: 名・する
+  meanings:
+  - 心算
+  collocations:
+  - 暗算で求める
+- id: word-sound-063
+  surface: 暗号
+  reading: あんごう
+  pos: 名
+  meanings:
+  - 暗号、编码
+  collocations:
+  - 暗号を解く
+- id: word-sound-064
+  surface: 暗証番号
+  reading: あんしょうばんごう
+  pos: 名
+  meanings:
+  - 个人识别码、PIN
+  collocations:
+  - 暗証番号を入力する
+- id: word-sound-065
+  surface: 暗黙
+  reading: あんもく
+  pos: 名
+  meanings:
+  - 心照不宣、默认不说破
+  collocations:
+  - 暗黙の了解
+- id: word-sound-066
+  surface: 暗い
+  reading: くらい
+  pos: い形
+  meanings:
+  - 暗；情绪低落
+  collocations:
+  - 廊下が暗い
+- id: word-sound-067
+  surface: 暗闇
+  reading: くらやみ
+  pos: 名
+  meanings:
+  - 黑暗
+  collocations:
+  - 暗闇に目が慣れる
+- id: word-sound-068
+  surface: 会
+  reading: かい
+  pos: 名
+  meanings:
+  - 会、聚会、协会
+  collocations:
+  - 会を開く
+- id: word-sound-069
+  surface: 会議
+  reading: かいぎ
+  pos: 名
+  meanings:
+  - 会议
+  collocations:
+  - 会議に出る
+- id: word-sound-070
+  surface: 会場
+  reading: かいじょう
+  pos: 名
+  meanings:
+  - 会场
+  collocations:
+  - 会場に着く
+- id: word-sound-071
+  surface: 会話
+  reading: かいわ
+  pos: 名・する
+  meanings:
+  - 交谈、会话
+  collocations:
+  - 会話が続く
+- id: word-sound-072
+  surface: 会社
+  reading: かいしゃ
+  pos: 名
+  meanings:
+  - 公司
+  collocations:
+  - 会社に勤める
+- id: word-sound-073
+  surface: 社会
+  reading: しゃかい
+  pos: 名
+  meanings:
+  - 社会
+  collocations:
+  - 社会に出る
+- id: word-sound-074
+  surface: 会員
+  reading: かいいん
+  pos: 名
+  meanings:
+  - 会员
+  collocations:
+  - 会員になる
+- id: word-sound-075
+  surface: 会計
+  reading: かいけい
+  pos: 名
+  meanings:
+  - 结账；会计
+  collocations:
+  - お会計をお願いします
+- id: word-sound-076
+  surface: 会う
+  reading: あう
+  pos: 五段自
+  meanings:
+  - 见面
+  collocations:
+  - 友達に会う
+  conjugationClass: 五段
+- id: word-sound-077
+  surface: 今回
+  reading: こんかい
+  pos: 名
+  meanings:
+  - 这次
+  collocations:
+  - 今回は見送る
+- id: word-sound-078
+  surface: 次回
+  reading: じかい
+  pos: 名
+  meanings:
+  - 下次
+  collocations:
+  - 次回の会議
+- id: word-sound-079
+  surface: 前回
+  reading: ぜんかい
+  pos: 名
+  meanings:
+  - 上次
+  collocations:
+  - 前回と同じ
+- id: word-sound-080
+  surface: 毎回
+  reading: まいかい
+  pos: 名
+  meanings:
+  - 每次
+  collocations:
+  - 毎回参加する
+- id: word-sound-081
+  surface: 回数
+  reading: かいすう
+  pos: 名
+  meanings:
+  - 次数
+  collocations:
+  - 利用回数を数える
+- id: word-sound-082
+  surface: 回収
+  reading: かいしゅう
+  pos: 名・する
+  meanings:
+  - 收回、收取
+  collocations:
+  - 用紙を回収する
+- id: word-sound-083
+  surface: 回答
+  reading: かいとう
+  pos: 名・する
+  meanings:
+  - 答复、回复
+  collocations:
+  - 質問に回答する
+- id: word-sound-084
+  surface: 回る
+  reading: まわる
+  pos: 五段自
+  meanings:
+  - 转动；巡回
+  collocations:
+  - 店を回る
+  conjugationClass: 五段
+- id: word-sound-085
+  surface: 回す
+  reading: まわす
+  pos: 五段他
+  meanings:
+  - 转动、传递
+  collocations:
+  - 資料を回す
+  conjugationClass: 五段
+- id: word-sound-086
+  surface: 開始
+  reading: かいし
+  pos: 名・する
+  meanings:
+  - 开始
+  collocations:
+  - 受付を開始する
+- id: word-sound-087
+  surface: 開催
+  reading: かいさい
+  pos: 名・する
+  meanings:
+  - 举办
+  collocations:
+  - 説明会を開催する
+- id: word-sound-088
+  surface: 開発
+  reading: かいはつ
+  pos: 名・する
+  meanings:
+  - 开发、研发
+  collocations:
+  - 製品を開発する
+- id: word-sound-089
+  surface: 開く
+  reading: ひらく
+  pos: 五段自他
+  meanings:
+  - 打开；举办
+  collocations:
+  - 会議を開く
+  conjugationClass: 五段
+- id: word-sound-090
+  surface: 海外
+  reading: かいがい
+  pos: 名
+  meanings:
+  - 海外
+  collocations:
+  - 海外で働く
+- id: word-sound-091
+  surface: 海岸
+  reading: かいがん
+  pos: 名
+  meanings:
+  - 海岸
+  collocations:
+  - 海岸を歩く
+- id: word-sound-092
+  surface: 海
+  reading: うみ
+  pos: 名
+  meanings:
+  - 海
+  collocations:
+  - 海が見える
+- id: word-sound-093
+  surface: 世界
+  reading: せかい
+  pos: 名
+  meanings:
+  - 世界
+  collocations:
+  - 世界を旅する
+- id: word-sound-094
+  surface: 境界
+  reading: きょうかい
+  pos: 名
+  meanings:
+  - 边界
+  collocations:
+  - 境界を示す
+- id: word-sound-095
+  surface: 限界
+  reading: げんかい
+  pos: 名
+  meanings:
+  - 界限、极限
+  collocations:
+  - 体力の限界
+- id: word-sound-096
+  surface: 段階
+  reading: だんかい
+  pos: 名
+  meanings:
+  - 阶段
+  collocations:
+  - 準備の段階
+- id: word-sound-097
+  surface: 階段
+  reading: かいだん
+  pos: 名
+  meanings:
+  - 楼梯
+  collocations:
+  - 階段を上る
+- id: word-sound-098
+  surface: 理解
+  reading: りかい
+  pos: 名・する
+  meanings:
+  - 理解
+  collocations:
+  - 内容を理解する
+- id: word-sound-099
+  surface: 解決
+  reading: かいけつ
+  pos: 名・する
+  meanings:
+  - 解决
+  collocations:
+  - 問題を解決する
+- id: word-sound-100
+  surface: 解答
+  reading: かいとう
+  pos: 名・する
+  meanings:
+  - 解答试题
+  collocations:
+  - 問題の解答
+- id: word-sound-101
+  surface: 解説
+  reading: かいせつ
+  pos: 名・する
+  meanings:
+  - 讲解、解说
+  collocations:
+  - 図で解説する
+- id: word-sound-102
+  surface: 改善
+  reading: かいぜん
+  pos: 名・する
+  meanings:
+  - 改善
+  collocations:
+  - 環境を改善する
+- id: word-sound-103
+  surface: 改札
+  reading: かいさつ
+  pos: 名
+  meanings:
+  - 检票；检票口
+  collocations:
+  - 改札を出る
+- id: word-sound-104
+  surface: 改める
+  reading: あらためる
+  pos: 一段他
+  meanings:
+  - 改正、重新调整
+  collocations:
+  - やり方を改める
+  conjugationClass: 一段
+- id: word-sound-105
+  surface: 以外
+  reading: いがい
+  pos: 名
+  meanings:
+  - 除……以外
+  collocations:
+  - 本人以外
+- id: word-sound-106
+  surface: 意外
+  reading: いがい
+  pos: 名・な形
+  meanings:
+  - 意外、出乎意料
+  collocations:
+  - 意外な結果
+- id: word-sound-107
+  surface: 外出
+  reading: がいしゅつ
+  pos: 名・する
+  meanings:
+  - 外出
+  collocations:
+  - 外出先から戻る
+- id: word-sound-108
+  surface: 屋外
+  reading: おくがい
+  pos: 名
+  meanings:
+  - 室外
+  collocations:
+  - 屋外で使う
+- id: word-sound-109
+  surface: 例外
+  reading: れいがい
+  pos: 名
+  meanings:
+  - 例外
+  collocations:
+  - 例外を認める
+- id: word-sound-110
+  surface: 外
+  reading: そと
+  pos: 名
+  meanings:
+  - 外面
+  collocations:
+  - 外で待つ
+- id: word-sound-111
+  surface: 国外
+  reading: こくがい
+  pos: 名
+  meanings:
+  - 国外
+  collocations:
+  - 国外に出る
+- id: word-sound-112
+  surface: 外側
+  reading: そとがわ
+  pos: 名
+  meanings:
+  - 外侧
+  collocations:
+  - 袋の外側
+- id: word-sound-113
+  surface: 被害
+  reading: ひがい
+  pos: 名
+  meanings:
+  - 受到的损害
+  collocations:
+  - 被害を受ける
+- id: word-sound-114
+  surface: 災害
+  reading: さいがい
+  pos: 名
+  meanings:
+  - 灾害
+  collocations:
+  - 災害に備える
+- id: word-sound-115
+  surface: 害
+  reading: がい
+  pos: 名
+  meanings:
+  - 危害
+  collocations:
+  - 健康に害がある
+- id: word-sound-116
+  surface: 概要
+  reading: がいよう
+  pos: 名
+  meanings:
+  - 概要、概况
+  collocations:
+  - 計画の概要
+- id: word-sound-117
+  surface: 各地
+  reading: かくち
+  pos: 名
+  meanings:
+  - 各地
+  collocations:
+  - 全国各地
+- id: word-sound-118
+  surface: 各自
+  reading: かくじ
+  pos: 名
+  meanings:
+  - 各人、各自
+  collocations:
+  - 各自で用意する
+- id: word-sound-120
+  surface: 確実
+  reading: かくじつ
+  pos: 名・な形
+  meanings:
+  - 确实、可靠
+  collocations:
+  - 確実な方法
+- id: word-sound-121
+  surface: 正確
+  reading: せいかく
+  pos: 名・な形
+  meanings:
+  - 准确
+  collocations:
+  - 正確に伝える
+- id: word-sound-122
+  surface: 価格
+  reading: かかく
+  pos: 名
+  meanings:
+  - 价格
+  collocations:
+  - 価格を比べる
+- id: word-sound-123
+  surface: 資格
+  reading: しかく
+  pos: 名
+  meanings:
+  - 资格
+  collocations:
+  - 応募資格がある
+- id: word-sound-124
+  surface: 性格
+  reading: せいかく
+  pos: 名
+  meanings:
+  - 性格、性质
+  collocations:
+  - 性格が明るい
+- id: word-sound-125
+  surface: 四角
+  reading: しかく
+  pos: 名
+  meanings:
+  - 四边形、方形
+  collocations:
+  - 紙を四角に切る
+- id: word-sound-126
+  surface: 角
+  reading: かど
+  pos: 名
+  meanings:
+  - 拐角、棱角
+  collocations:
+  - 次の角を曲がる
+- id: word-sound-127
+  surface: 学生
+  reading: がくせい
+  pos: 名
+  meanings:
+  - 学生
+  collocations:
+  - 大学の学生
+- id: word-sound-128
+  surface: 学習
+  reading: がくしゅう
+  pos: 名・する
+  meanings:
+  - 学习
+  collocations:
+  - 日本語を学習する
+- id: word-sound-129
+  surface: 学校
+  reading: がっこう
+  pos: 名
+  meanings:
+  - 学校
+  collocations:
+  - 学校に通う
+- id: word-sound-130
+  surface: 学ぶ
+  reading: まなぶ
+  pos: 五段他
+  meanings:
+  - 学习、领会
+  collocations:
+  - 経験から学ぶ
+  conjugationClass: 五段
+- id: word-sound-131
+  surface: 金額
+  reading: きんがく
+  pos: 名
+  meanings:
+  - 金额
+  collocations:
+  - 金額を記入する
+- id: word-sound-132
+  surface: 全額
+  reading: ぜんがく
+  pos: 名
+  meanings:
+  - 全额
+  collocations:
+  - 全額を支払う
+- id: word-sound-133
+  surface: 入学
+  reading: にゅうがく
+  pos: 名・する
+  meanings:
+  - 入学
+  collocations:
+  - 大学に入学する
+- id: word-sound-134
+  surface: 通学
+  reading: つうがく
+  pos: 名・する
+  meanings:
+  - 上学、通学
+  collocations:
+  - 電車で通学する
+- id: word-sound-135
+  surface: 半額
+  reading: はんがく
+  pos: 名
+  meanings:
+  - 半价
+  collocations:
+  - 半額で買う
+- id: word-sound-136
+  surface: 交通
+  reading: こうつう
+  pos: 名
+  meanings:
+  - 交通
+  collocations:
+  - 交通の便がいい
+- id: word-sound-137
+  surface: 交換
+  reading: こうかん
+  pos: 名・する
+  meanings:
+  - 交换、更换
+  collocations:
+  - 連絡先を交換する
+- id: word-sound-138
+  surface: 交流
+  reading: こうりゅう
+  pos: 名・する
+  meanings:
+  - 交流、交往
+  collocations:
+  - 地元の人と交流する
+- id: word-sound-139
+  surface: 交代
+  reading: こうたい
+  pos: 名・する
+  meanings:
+  - 轮换、交替
+  collocations:
+  - 当番を交代する
+- id: word-sound-140
+  surface: 交番
+  reading: こうばん
+  pos: 名
+  meanings:
+  - 派出所、警察岗亭
+  collocations:
+  - 交番で道を聞く
+- id: word-sound-141
+  surface: 高校
+  reading: こうこう
+  pos: 名
+  meanings:
+  - 高中
+  collocations:
+  - 高校を卒業する
+- id: word-sound-142
+  surface: 校内
+  reading: こうない
+  pos: 名
+  meanings:
+  - 校内
+  collocations:
+  - 校内を案内する
+- id: word-sound-143
+  surface: 校長
+  reading: こうちょう
+  pos: 名
+  meanings:
+  - 校长
+  collocations:
+  - 校長に相談する
+- id: word-sound-144
+  surface: 高齢
+  reading: こうれい
+  pos: 名
+  meanings:
+  - 高龄
+  collocations:
+  - 高齢の方
+- id: word-sound-145
+  surface: 高速
+  reading: こうそく
+  pos: 名
+  meanings:
+  - 高速
+  collocations:
+  - 高速で移動する
+- id: word-sound-146
+  surface: 最高
+  reading: さいこう
+  pos: 名・な形
+  meanings:
+  - 最高、极好
+  collocations:
+  - 最高の気分
+- id: word-sound-147
+  surface: 高い
+  reading: たかい
+  pos: い形
+  meanings:
+  - 高；昂贵
+  collocations:
+  - 値段が高い
+- id: word-sound-148
+  surface: 公園
+  reading: こうえん
+  pos: 名
+  meanings:
+  - 公园
+  collocations:
+  - 公園を散歩する
+- id: word-sound-149
+  surface: 公開
+  reading: こうかい
+  pos: 名・する
+  meanings:
+  - 公开、公映
+  collocations:
+  - 作品を公開する
+- id: word-sound-150
+  surface: 公共
+  reading: こうきょう
+  pos: 名
+  meanings:
+  - 公共
+  collocations:
+  - 公共の施設
+- id: word-sound-151
+  surface: 公立
+  reading: こうりつ
+  pos: 名
+  meanings:
+  - 公立
+  collocations:
+  - 公立の学校
+- id: word-sound-152
+  surface: 公平
+  reading: こうへい
+  pos: 名・な形
+  meanings:
+  - 公平、公正
+  collocations:
+  - 公平に選ぶ
+- id: word-sound-153
+  surface: 工夫
+  reading: くふう
+  pos: 名・する
+  meanings:
+  - 动脑筋、想办法改进
+  collocations:
+  - 見せ方を工夫する
+- id: word-sound-154
+  surface: 工事
+  reading: こうじ
+  pos: 名・する
+  meanings:
+  - 工程、施工
+  collocations:
+  - 道路工事
+- id: word-sound-155
+  surface: 工場
+  reading: こうじょう
+  pos: 名
+  meanings:
+  - 工厂
+  collocations:
+  - 工場で働く
+- id: word-sound-156
+  surface: 加工
+  reading: かこう
+  pos: 名・する
+  meanings:
+  - 加工
+  collocations:
+  - 木材を加工する
+- id: word-sound-157
+  surface: 効果
+  reading: こうか
+  pos: 名
+  meanings:
+  - 效果
+  collocations:
+  - 効果がある
+- id: word-sound-158
+  surface: 有効
+  reading: ゆうこう
+  pos: 名・な形
+  meanings:
+  - 有效
+  collocations:
+  - 今日まで有効
+- id: word-sound-159
+  surface: 効率
+  reading: こうりつ
+  pos: 名
+  meanings:
+  - 效率
+  collocations:
+  - 効率を上げる
+- id: word-sound-160
+  surface: 旅行
+  reading: りょこう
+  pos: 名・する
+  meanings:
+  - 旅行
+  collocations:
+  - 旅行に出かける
+- id: word-sound-161
+  surface: 銀行
+  reading: ぎんこう
+  pos: 名
+  meanings:
+  - 银行
+  collocations:
+  - 銀行に寄る
+- id: word-sound-164
+  surface: 候補
+  reading: こうほ
+  pos: 名
+  meanings:
+  - 候选、人选或备选方案
+  collocations:
+  - 候補に挙がる
+- id: word-sound-165
+  surface: 気候
+  reading: きこう
+  pos: 名
+  meanings:
+  - 气候
+  collocations:
+  - 温暖な気候
+- id: word-sound-166
+  surface: 方向
+  reading: ほうこう
+  pos: 名
+  meanings:
+  - 方向
+  collocations:
+  - 方向を変える
+- id: word-sound-167
+  surface: 傾向
+  reading: けいこう
+  pos: 名
+  meanings:
+  - 倾向、趋势
+  collocations:
+  - 増える傾向がある
+- id: word-sound-168
+  surface: 参考
+  reading: さんこう
+  pos: 名
+  meanings:
+  - 参考
+  collocations:
+  - 参考にする
+- id: word-sound-169
+  surface: 考える
+  reading: かんがえる
+  pos: 一段他
+  meanings:
+  - 思考、考虑
+  collocations:
+  - 理由を考える
+  conjugationClass: 一段
+- id: word-sound-170
+  surface: 講演
+  reading: こうえん
+  pos: 名・する
+  meanings:
+  - 演讲
+  collocations:
+  - 講演を聞く
+- id: word-sound-171
+  surface: 合計
+  reading: ごうけい
+  pos: 名・する
+  meanings:
+  - 合计
+  collocations:
+  - 合計を出す
+- id: word-sound-172
+  surface: 都合
+  reading: つごう
+  pos: 名
+  meanings:
+  - 时间是否合适；情况
+  collocations:
+  - 都合がつく
+- id: word-sound-173
+  surface: 集合
+  reading: しゅうごう
+  pos: 名・する
+  meanings:
+  - 集合
+  collocations:
+  - 駅前に集合する
+- id: word-sound-174
+  surface: 合同
+  reading: ごうどう
+  pos: 名
+  meanings:
+  - 联合、共同举行
+  collocations:
+  - 合同で開催する
+- id: word-sound-175
+  surface: 合理的
+  reading: ごうりてき
+  pos: な形
+  meanings:
+  - 合乎情理、合理
+  collocations:
+  - 合理的な方法
+- id: word-sound-176
+  surface: 合う
+  reading: あう
+  pos: 五段自
+  meanings:
+  - 相合、合适
+  collocations:
+  - サイズが合う
+  conjugationClass: 五段
+- id: word-sound-177
+  surface: 番号
+  reading: ばんごう
+  pos: 名
+  meanings:
+  - 号码
+  collocations:
+  - 番号を確かめる
+- id: word-sound-178
+  surface: 信号
+  reading: しんごう
+  pos: 名
+  meanings:
+  - 信号；交通信号灯
+  collocations:
+  - 信号を渡る
+- id: word-sound-179
+  surface: 暗号化
+  reading: あんごうか
+  pos: 名・する
+  meanings:
+  - 加密
+  collocations:
+  - データを暗号化する
+- id: word-sound-180
+  surface: 記号
+  reading: きごう
+  pos: 名
+  meanings:
+  - 记号、符号
+  collocations:
+  - 地図の記号
+- id: word-sound-181
+  surface: 号室
+  reading: ごうしつ
+  pos: 接尾
+  meanings:
+  - ……号房间
+  collocations:
+  - 三号室
+- id: word-sound-182
+  surface: 豪華
+  reading: ごうか
+  pos: 名・な形
+  meanings:
+  - 豪华、丰盛
+  collocations:
+  - 豪華な食事
+- id: word-sound-183
+  surface: 豪雨
+  reading: ごうう
+  pos: 名
+  meanings:
+  - 暴雨
+  collocations:
+  - 豪雨で中止になる
+- id: word-sound-184
+  surface: 教師
+  reading: きょうし
+  pos: 名
+  meanings:
+  - 教师
+  collocations:
+  - 高校の教師
+- id: word-sound-185
+  surface: 教室
+  reading: きょうしつ
+  pos: 名
+  meanings:
+  - 教室；学习班
+  collocations:
+  - 教室に入る
+- id: word-sound-186
+  surface: 教育
+  reading: きょういく
+  pos: 名・する
+  meanings:
+  - 教育
+  collocations:
+  - 子どもの教育
+- id: word-sound-187
+  surface: 教える
+  reading: おしえる
+  pos: 一段他
+  meanings:
+  - 教；告诉
+  collocations:
+  - 道を教える
+  conjugationClass: 一段
+- id: word-sound-188
+  surface: 協力
+  reading: きょうりょく
+  pos: 名・する
+  meanings:
+  - 协助、配合
+  collocations:
+  - 準備に協力する
+- id: word-sound-189
+  surface: 協議
+  reading: きょうぎ
+  pos: 名・する
+  meanings:
+  - 协商、商议
+  collocations:
+  - 今後の対応を協議する
+- id: word-sound-190
+  surface: 協会
+  reading: きょうかい
+  pos: 名
+  meanings:
+  - 协会
+  collocations:
+  - 観光協会
+- id: word-sound-192
+  surface: 共通
+  reading: きょうつう
+  pos: 名・する
+  meanings:
+  - 共同、共通
+  collocations:
+  - 共通の話題
+- id: word-sound-193
+  surface: 強調
+  reading: きょうちょう
+  pos: 名・する
+  meanings:
+  - 强调
+  collocations:
+  - 違いを強調する
+- id: word-sound-194
+  surface: 強い
+  reading: つよい
+  pos: い形
+  meanings:
+  - 强；强烈
+  collocations:
+  - 風が強い
+- id: word-sound-195
+  surface: 競争
+  reading: きょうそう
+  pos: 名・する
+  meanings:
+  - 竞争
+  collocations:
+  - 価格で競争する
+- id: word-sound-196
+  surface: 強力
+  reading: きょうりょく
+  pos: 名・な形
+  meanings:
+  - 强有力
+  collocations:
+  - 強力な味方
+- id: word-sound-197
+  surface: 教科書
+  reading: きょうかしょ
+  pos: 名
+  meanings:
+  - 教科书
+  collocations:
+  - 教科書を開く
+- id: word-sound-198
+  surface: 競技
+  reading: きょうぎ
+  pos: 名・する
+  meanings:
+  - 竞技、比赛项目
+  collocations:
+  - 競技に出る
+- id: word-sound-199
+  surface: 環境
+  reading: かんきょう
+  pos: 名
+  meanings:
+  - 环境
+  collocations:
+  - 環境を整える
+- id: word-sound-200
+  surface: 上京
+  reading: じょうきょう
+  pos: 名・する
+  meanings:
+  - 前往东京
+  collocations:
+  - 進学のため上京する
+examples:
+- id: example-v003-usage-1
+  segments:
+  - text: この
+  - text: 猫
+    ruby: ねこ
+  - text: は「ハチ」という
+  - text: 愛称
+    ruby: あいしょう
+  - text: で
+  - text: 呼
+    ruby: よ
+  - text: ばれている。もう
+  - text: 一匹
+    ruby: いっぴき
+  - text: の
+  - text: 猫
+    ruby: ねこ
+  - text: とも
+  - text: 相性
+    ruby: あいしょう
+  - text: がいい。
+  translation: 这只猫的昵称叫“小八”。它跟另一只猫也很合得来。
+  explanation: ''
+- id: example-v003-usage-2
+  segments:
+  - text: 個人
+    ruby: こじん
+  - text: 情報
+    ruby: じょうほう
+  - text: が
+  - text: 悪用
+    ruby: あくよう
+  - text: された。
+  - text: 住所
+    ruby: じゅうしょ
+  - text: が
+  - text: 知
+    ruby: し
+  - text: られただけでなく、
+  - text: 本人
+    ruby: ほんにん
+  - text: の
+  - text: 名前
+    ruby: なまえ
+  - text: で
+  - text: 注文
+    ruby: ちゅうもん
+  - text: までされていた。
+  translation: 个人信息遭到了滥用。对方不仅知道了地址，还冒用本人的姓名下了订单。
+  explanation: ''
+- id: example-v003-usage-3
+  segments:
+  - text: 今日
+    ruby: きょう
+  - text: は
+  - text: 暑
+    ruby: あつ
+  - text: い。
+  - text: 熱
+    ruby: あつ
+  - text: いお
+  - text: 茶
+    ruby: ちゃ
+  - text: はあとにして、
+  - text: 冷
+    ruby: つめ
+  - text: たいものを
+  - text: 飲
+    ruby: の
+  - text: もう。
+  translation: 今天很热。热茶等会儿再喝，先喝点凉的吧。
+  explanation: ''
+- id: example-v003-usage-4
+  segments:
+  - text: この
+  - text: 本
+    ruby: ほん
+  - text: は
+  - text: 厚
+    ruby: あつ
+  - text: いけれど、
+  - text: 紙
+    ruby: かみ
+  - text: は
+  - text: 薄
+    ruby: うす
+  - text: い。
+  translation: 这本书很厚，但纸很薄。
+  explanation: ''
+- id: example-v003-usage-5
+  segments:
+  - text: 道
+    ruby: みち
+  - text: は
+  - text: 安全
+    ruby: あんぜん
+  - text: だと
+  - text: 分
+    ruby: わ
+  - text: かって、やっと
+  - text: 安心
+    ruby: あんしん
+  - text: した。
+  translation: 弄清那条路是安全的，我才放下心来。
+  explanation: ''
+- id: example-v004-usage-1
+  segments:
+  - text: 来月
+    ruby: らいげつ
+  - text: 、
+  - text: 説明
+    ruby: せつめい
+  - text: 会
+    ruby: かい
+  - text: を
+  - text: 開
+    ruby: ひら
+  - text: きます。
+  - text: 会場
+    ruby: かいじょう
+  - text: は
+  - text: 市民
+    ruby: しみん
+  - text: センターです。
+  - text: 参加
+    ruby: さんか
+  - text: するには、
+  - text: 会員
+    ruby: かいいん
+  - text: になる
+  - text: 必要
+    ruby: ひつよう
+  - text: がありますか。
+  translation: 下个月要开说明会，会场在市民中心。想参加的话，需要先成为会员吗？
+  explanation: ''
+- id: example-v004-usage-2
+  segments:
+  - text: アンケートの
+  - text: 回答
+    ruby: かいとう
+  - text: を
+  - text: 集
+    ruby: あつ
+  - text: めました。
+  - text: 試験
+    ruby: しけん
+  - text: の
+  - text: 解答
+    ruby: かいとう
+  - text: は、
+  - text: 問題
+    ruby: もんだい
+  - text: の
+  - text: 解説
+    ruby: かいせつ
+  - text: と
+  - text: 一緒
+    ruby: いっしょ
+  - text: に
+  - text: 配
+    ruby: くば
+  - text: ります。
+  translation: 问卷的答复已经收齐。试题答案会和题目讲解一起发。
+  explanation: ''
+- id: example-v004-usage-3
+  segments:
+  - text: 会員
+    ruby: かいいん
+  - text: 以外
+    ruby: いがい
+  - text: の
+  - text: 方
+    ruby: かた
+  - text: も
+  - text: 申
+    ruby: もう
+  - text: し
+  - text: 込
+    ruby: こ
+  - text: めます。
+  - text: 会員
+    ruby: かいいん
+  - text: の
+  - text: 家族
+    ruby: かぞく
+  - text: 以外
+    ruby: いがい
+  - text: は
+  - text: 入
+    ruby: はい
+  - text: れません。
+  translation: 非会员也可以报名。只有会员的家属可以进入。
+  explanation: ''
+- id: example-v004-usage-4
+  segments:
+  - text: 応募
+    ruby: おうぼ
+  - text: 資格
+    ruby: しかく
+  - text: は
+  - text: 確認
+    ruby: かくにん
+  - text: しましたか。／はい。
+  - text: 用紙
+    ruby: ようし
+  - text: の
+  - text: 右上
+    ruby: みぎうえ
+  - text: にある
+  - text: 四角
+    ruby: しかく
+  - text: の
+  - text: 中
+    ruby: なか
+  - text: に、
+  - text: 番号
+    ruby: ばんごう
+  - text: を
+  - text: 書
+    ruby: か
+  - text: けばいいんですね。
+  translation: 应征资格核对过了吗？／核对了。是在表格右上角的方框里写号码，对吗？
+  explanation: ''
+- id: example-v005-usage-1
+  segments:
+  - text: 高校
+    ruby: こうこう
+  - text: の
+  - text: 校長
+    ruby: こうちょう
+  - text: が、
+  - text: 公園
+    ruby: こうえん
+  - text: で
+  - text: 開
+    ruby: ひら
+  - text: かれる
+  - text: 交流
+    ruby: こうりゅう
+  - text: 会
+    ruby: かい
+  - text: に
+  - text: 出席
+    ruby: しゅっせき
+  - text: する。
+  - text: 生徒
+    ruby: せいと
+  - text: は
+  - text: 交代
+    ruby: こうたい
+  - text: で
+  - text: 受付
+    ruby: うけつけ
+  - text: を
+  - text: 担当
+    ruby: たんとう
+  - text: する。
+  translation: 高中校长要出席公园里的交流会。学生轮流负责接待。
+  explanation: ''
+- id: example-v005-usage-2
+  segments:
+  - text: 新
+    ruby: あたら
+  - text: しい
+  - text: 方法
+    ruby: ほうほう
+  - text: は
+  - text: 有効
+    ruby: ゆうこう
+  - text: でした。
+  - text: 効果
+    ruby: こうか
+  - text: はそのままで、
+  - text: 作業
+    ruby: さぎょう
+  - text: の
+  - text: 効率
+    ruby: こうりつ
+  - text: が
+  - text: 上
+    ruby: あ
+  - text: がりました。
+  translation: 新方法管用。效果跟以前一样，工作效率提高了。
+  explanation: ''
+- id: example-v005-usage-3
+  segments:
+  - text: 集合
+    ruby: しゅうごう
+  - text: 場所
+    ruby: ばしょ
+  - text: は、
+  - text: 駅前
+    ruby: えきまえ
+  - text: の
+  - text: 信号
+    ruby: しんごう
+  - text: を
+  - text: 渡
+    ruby: わた
+  - text: ったところです。
+  - text: 案内図
+    ruby: あんないず
+  - text: の
+  - text: 丸
+    ruby: まる
+  - text: い
+  - text: 記号
+    ruby: きごう
+  - text: を
+  - text: 目印
+    ruby: めじるし
+  - text: にしてください。
+  translation: 集合地点在车站前过了红绿灯的地方。请认示意图上的圆形标记。
+  explanation: ''
+- id: example-v005-usage-4
+  segments:
+  - text: この
+  - text: 教室
+    ruby: きょうしつ
+  - text: は
+  - text: 二
+    ruby: ふた
+  - text: つのクラスが
+  - text: 共同
+    ruby: きょうどう
+  - text: で
+  - text: 使
+    ruby: つか
+  - text: います。
+  - text: 片付
+    ruby: かたづ
+  - text: けにご
+  - text: 協力
+    ruby: きょうりょく
+  - text: ください。
+  translation: 这间教室由两个班共用。请帮忙收拾。
+  explanation: ''
+exercises:
+- id: exercise-v003-sound-1
+  type: multiple_choice
+  prompt: 猫の名前はモモ。近所では「ももちゃん」という（　）で呼ばれている。
+  options:
+  - id: a
+    text: 愛称
+  - id: b
+    text: 相性
+  - id: c
+    text: 合図
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: word
+    id: word-sound-008
+    role: review
+  - kind: word
+    id: word-sound-010
+    role: review
+  explanation: ももちゃん是邻居对猫的称呼。愛称和相性都读あいしょう，相性说两个对象合不合得来。
+- id: exercise-v003-sound-2
+  type: multiple_choice
+  prompt: 天气预报说「天気が悪化する」。悪化怎么读？
+  options:
+  - id: a
+    text: あくか
+  - id: b
+    text: あっか
+  - id: c
+    text: わるか
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: word
+    id: word-sound-024
+    role: review
+  - kind: word
+    id: word-sound-018
+    role: review
+  explanation: 悪化读あっか。小っ占一拍，下一拍是か。
+- id: exercise-v004-sound-1
+  type: multiple_choice
+  prompt: 调查表问通勤通常用哪几种交通工具。「複数（　）可」里填哪个词？
+  options:
+  - id: a
+    text: 解説
+  - id: b
+    text: 解答
+  - id: c
+    text: 回答
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - c
+  knowledgeRefs:
+  - kind: word
+    id: word-sound-083
+    role: review
+  - kind: word
+    id: word-sound-100
+    role: review
+  explanation: 複数回答可表示可以选多项。调查问个人情况，用回答。
+- id: exercise-v004-sound-2
+  type: multiple_choice
+  prompt: 入場できるのは会員だけです。会員（　）の方は、入口でお待ちください。
+  options:
+  - id: a
+    text: 以外
+  - id: b
+    text: 意外
+  - id: c
+    text: 海外
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: word
+    id: word-sound-105
+    role: review
+  - kind: word
+    id: word-sound-106
+    role: review
+  explanation: 会員以外指会员以外的人。意外指事情出乎意料。
+- id: exercise-v005-sound-1
+  type: multiple_choice
+  prompt: 同じ人数で、前の二倍の仕事ができるようになった。「作業の（　）が上がった」。
+  options:
+  - id: a
+    text: 公立
+  - id: b
+    text: 効率
+  - id: c
+    text: 効果
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: word
+    id: word-sound-159
+    role: review
+  - kind: word
+    id: word-sound-151
+    role: review
+  explanation: 同样的人手完成两倍的工作，说的是效率。公立与効率都读こうりつ。
+- id: exercise-v005-sound-2
+  type: multiple_choice
+  prompt: 下周几家商店要坐下来讨论营业时间。通知里的「きょうぎ」该写成哪个词？
+  options:
+  - id: a
+    text: 競争
+  - id: b
+    text: 競技
+  - id: c
+    text: 協議
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - c
+  knowledgeRefs:
+  - kind: word
+    id: word-sound-198
+    role: review
+  - kind: word
+    id: word-sound-189
+    role: review
+  explanation: 商议营业时间用協議。競技也读きょうぎ，指竞技。

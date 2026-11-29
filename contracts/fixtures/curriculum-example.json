@@ -1,0 +1,3088 @@
+{
+  "schemaVersion": 1,
+  "packageId": "jp-foundations-unit-01",
+  "courses": [
+    {
+      "id": "course-jp-foundations",
+      "title": "日本語：从规则到表达",
+      "description": "面向中文母语者的现代日语课程，以可推导的语法、词族和反复输出逐步建立表达体系。示例单元假定学习过て形、た形、ない形及基础助词。"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-reason-contrast",
+      "courseId": "course-jp-foundations",
+      "order": 1,
+      "title": "连接两件事：原因与转折",
+      "description": "学习から、ので、けど、のに，结合日常计划、工作与沟通的词汇，八课内完成输入、输出、复习、测试。"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson-reason-01",
+      "unitId": "unit-reason-contrast",
+      "order": 1,
+      "type": "grammar",
+      "title": "给一句话接上理由：から・ので",
+      "objectives": [
+        "从两个独立句推导原因从句",
+        "理解から和ので的口语使用差异",
+        "复习た形与ない形"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "prose",
+          "markdown": "把:quote[今日は:ruby[疲]{reading=つか}れたから、もう:ruby[寝]{reading=ね}る]拆开看。前半句描述 **状态**:aside[今天累了]，后半句说明 **决定**:aside[接下来就睡]。在第一个事件后加:term[から]{id=grammar-kara}，就可以把它作为第二个事件的理由。\n\n*先读整句，再检查连接处*。如果碰到的是名词或な形容词，可以直接跳到[接续速查表](#formation)核对。"
+        },
+        {
+          "id": "rule",
+          "type": "heading",
+          "level": 2,
+          "text": "理由从句如何构造"
+        },
+        {
+          "id": "kara",
+          "type": "grammar_card",
+          "grammarId": "grammar-kara"
+        },
+        {
+          "id": "example-kara",
+          "type": "example",
+          "exampleId": "example-tired"
+        },
+        {
+          "id": "node",
+          "type": "grammar_card",
+          "grammarId": "grammar-node"
+        },
+        {
+          "id": "example-node",
+          "type": "example",
+          "exampleId": "example-leave"
+        },
+        {
+          "id": "compare",
+          "type": "comparison",
+          "title": "同一个理由的两种语气",
+          "items": [
+            {
+              "title": "から",
+              "text": "用事（ようじ）があるから、帰（かえ）る。",
+              "meaning": "有事，所以回去。直接说明自己的理由。"
+            },
+            {
+              "title": "ので",
+              "text": "用事（ようじ）があるので、帰（かえ）ります。",
+              "meaning": "因为有事，我先回去了。常用来较柔和地解释。"
+            }
+          ]
+        },
+        {
+          "id": "formation",
+          "type": "table",
+          "headers": [
+            "前接谓语",
+            "から",
+            "ので"
+          ],
+          "rows": [
+            [
+              "動詞：行（い）く",
+              "行くから",
+              "行くので"
+            ],
+            [
+              "い形容詞：高（たか）い",
+              "高いから",
+              "高いので"
+            ],
+            [
+              "な形容詞：静（しず）か",
+              "静かだから",
+              "静かなので"
+            ],
+            [
+              "名詞：学生（がくせい）",
+              "学生だから",
+              "学生なので"
+            ]
+          ]
+        },
+        {
+          "id": "tip",
+          "type": "callout",
+          "variant": "tip",
+          "title": "复习：变形与连接分层",
+          "markdown": "疲（つか）れる → 疲れた → 疲れたから。先决定谓语的时态，再接理由标记。から 和 ので 也可以接否定形。"
+        },
+        {
+          "id": "exercise-one",
+          "type": "exercise",
+          "exerciseId": "ex-kara-connect"
+        },
+        {
+          "id": "exercise-two",
+          "type": "exercise",
+          "exerciseId": "ex-node-noun"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "AからB / AのでB：A说明B的原因。",
+            "から常用于直接表达理由；ので常使解释显得柔和。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-kara-connect",
+        "ex-node-noun"
+      ],
+      "entityRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "blockId": "kara",
+          "role": "teach"
+        },
+        {
+          "kind": "example",
+          "id": "example-tired",
+          "blockId": "example-kara",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "blockId": "example-kara",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "blockId": "example-kara",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "blockId": "example-kara",
+          "role": "mention"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "node",
+          "role": "teach"
+        },
+        {
+          "kind": "example",
+          "id": "example-leave",
+          "blockId": "example-node",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "example-node",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "blockId": "example-node",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "example-node",
+          "role": "mention"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-kara-connect",
+          "blockId": "exercise-one",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "blockId": "exercise-one",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-node-noun",
+          "blockId": "exercise-two",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "exercise-two",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-02",
+      "unitId": "unit-reason-contrast",
+      "order": 2,
+      "type": "vocabulary",
+      "title": "日常生活：予定、用事、都合",
+      "objectives": [
+        "记住六个高频词的整词读音",
+        "区分计划、事务和时间方便程度",
+        "通过搭配记忆词汇"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "role": "teach"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "prose",
+          "markdown": "中文已经给了你大量语义线索。这一课的重点是把汉字意义绑定到日语整词读音和母语者常用搭配。每组先读一遍假名，遮住释义再回忆。"
+        },
+        {
+          "id": "plans",
+          "type": "vocabulary_group",
+          "title": "安排与时间",
+          "wordIds": [
+            "word-yotei",
+            "word-youji",
+            "word-tsugou"
+          ]
+        },
+        {
+          "id": "spotlight",
+          "type": "word_card",
+          "wordId": "word-yotei"
+        },
+        {
+          "id": "memory",
+          "type": "callout",
+          "variant": "memory",
+          "title": "以字为索引，以词为记忆单位",
+          "markdown": "予定（よてい）的 定（てい）也见于決定（けってい）、安定（あんてい）。可以把这些词放进同一读音组；单字其他读法需要结合词汇确认。"
+        },
+        {
+          "id": "life",
+          "type": "vocabulary_group",
+          "title": "身体与状态",
+          "wordIds": [
+            "word-isogashii",
+            "word-tsukareru",
+            "word-neru"
+          ]
+        },
+        {
+          "id": "example",
+          "type": "example",
+          "exampleId": "example-schedule"
+        },
+        {
+          "id": "reading",
+          "type": "exercise",
+          "exerciseId": "ex-read-yotei"
+        },
+        {
+          "id": "meaning",
+          "type": "exercise",
+          "exerciseId": "ex-youji-meaning"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "予定がある：有安排。",
+            "用事がある：有事情要办。",
+            "都合がいい：时间或条件方便。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-read-yotei",
+        "ex-youji-meaning"
+      ],
+      "entityRefs": [
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "plans",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "blockId": "plans",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "blockId": "plans",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "spotlight",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "blockId": "life",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "blockId": "life",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "blockId": "life",
+          "role": "teach"
+        },
+        {
+          "kind": "example",
+          "id": "example-schedule",
+          "blockId": "example",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "example",
+          "role": "mention"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-read-yotei",
+          "blockId": "reading",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "reading",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-youji-meaning",
+          "blockId": "meaning",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "blockId": "meaning",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-03",
+      "unitId": "unit-reason-contrast",
+      "order": 3,
+      "type": "reading",
+      "title": "读一段下班后的聊天",
+      "objectives": [
+        "无需先看译文读懂短消息",
+        "判断原因从句与省略的主语",
+        "复习口语ている→てる"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "role": "mention"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "prose",
+          "markdown": "场景：下班后发给朋友的四条常见短消息。第一遍隐藏译文，先抓句末谓语，再看前面的理由和时间。"
+        },
+        {
+          "id": "passage",
+          "type": "passage",
+          "title": "退勤後（たいきんご）のメッセージ",
+          "exampleIds": [
+            "example-leave",
+            "example-tired",
+            "example-schedule",
+            "example-thinking"
+          ]
+        },
+        {
+          "id": "analysis",
+          "type": "accordion",
+          "title": "阅读后的分析",
+          "children": [
+            {
+              "id": "analysis-body",
+              "type": "prose",
+              "markdown": "帰（かえ）ります和寝（ね）る分别表示回去和睡觉，两者前面的从句负责解释原因。決（き）めてない来自決めていない；考（かんが）えてる来自考えている。日常会话常省略い。"
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "type": "exercise",
+          "exerciseId": "ex-reading-reason"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "先定位句末动作，再解析原因、时间等信息。",
+            "省略主语很常见，由语境补全。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-reading-reason"
+      ],
+      "entityRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "role": "mention"
+        },
+        {
+          "kind": "example",
+          "id": "example-leave",
+          "blockId": "passage",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "example",
+          "id": "example-tired",
+          "blockId": "passage",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsukareru",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-neru",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "example",
+          "id": "example-schedule",
+          "blockId": "passage",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "example",
+          "id": "example-thinking",
+          "blockId": "passage",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "blockId": "passage",
+          "role": "mention"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-reading-reason",
+          "blockId": "check",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "check",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "blockId": "check",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "check",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-04",
+      "unitId": "unit-reason-contrast",
+      "order": 4,
+      "type": "grammar",
+      "title": "转折与预期落差：けど・のに",
+      "objectives": [
+        "辨别一般转折与违反预期",
+        "掌握名词、形容词和动词的接续",
+        "识别句末けど的铺垫作用"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-takai",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-oishii",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-shiken",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-ochiru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-benkyou-suru",
+          "role": "review"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "prose",
+          "markdown": "把两件事连起来时，可以给出理由，也可以标记它们之间的反差。けど 比较宽泛；のに 往往暗示说话人觉得结果违反预期。"
+        },
+        {
+          "id": "side-by-side",
+          "type": "columns",
+          "children": [
+            {
+              "id": "kedo",
+              "type": "grammar_card",
+              "grammarId": "grammar-kedo"
+            },
+            {
+              "id": "noni",
+              "type": "grammar_card",
+              "grammarId": "grammar-noni"
+            }
+          ]
+        },
+        {
+          "id": "kedo-example",
+          "type": "example",
+          "exampleId": "example-expensive"
+        },
+        {
+          "id": "noni-example",
+          "type": "example",
+          "exampleId": "example-exam"
+        },
+        {
+          "id": "compare",
+          "type": "comparison",
+          "title": "从母语者预期理解",
+          "items": [
+            {
+              "title": "事实并置",
+              "text": "勉強（べんきょう）したけど、落（お）ちた。",
+              "meaning": "学习了，但没通过。"
+            },
+            {
+              "title": "预期落差",
+              "text": "勉強したのに、落ちた。",
+              "meaning": "明明学习了，却没通过。"
+            }
+          ]
+        },
+        {
+          "id": "note",
+          "type": "callout",
+          "variant": "info",
+          "title": "句末けど",
+          "markdown": "ちょっと聞（き）きたいことがあるんだけど……（我有点事想问……）。后半句可以省略，给对方回应的空间。"
+        },
+        {
+          "id": "check",
+          "type": "exercise",
+          "exerciseId": "ex-noni-choice"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "けど用于转折或开启需要对方回应的话题。",
+            "のに突出实际结果与预期的落差。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-noni-choice"
+      ],
+      "entityRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-takai",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-oishii",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-shiken",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-ochiru",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-benkyou-suru",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "blockId": "kedo",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "blockId": "noni",
+          "role": "teach"
+        },
+        {
+          "kind": "example",
+          "id": "example-expensive",
+          "blockId": "kedo-example",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "blockId": "kedo-example",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-takai",
+          "blockId": "kedo-example",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-oishii",
+          "blockId": "kedo-example",
+          "role": "mention"
+        },
+        {
+          "kind": "example",
+          "id": "example-exam",
+          "blockId": "noni-example",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "blockId": "noni-example",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-benkyou-suru",
+          "blockId": "noni-example",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-shiken",
+          "blockId": "noni-example",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-ochiru",
+          "blockId": "noni-example",
+          "role": "mention"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-noni-choice",
+          "blockId": "check",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "blockId": "check",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-05",
+      "unitId": "unit-reason-contrast",
+      "order": 5,
+      "type": "vocabulary",
+      "title": "决定、思考与联系：词族与读音",
+      "objectives": [
+        "积累四个沟通常用词",
+        "建立定（てい）读音词族",
+        "从文字辨别促音和浊音"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "review"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "words",
+          "type": "vocabulary_group",
+          "title": "做决定与交流",
+          "wordIds": [
+            "word-kangaeru",
+            "word-kimeru",
+            "word-kettei",
+            "word-renraku"
+          ]
+        },
+        {
+          "id": "family",
+          "type": "vocabulary_group",
+          "title": "定（てい）词族",
+          "wordIds": [
+            "word-yotei",
+            "word-kettei"
+          ]
+        },
+        {
+          "id": "pronunciation",
+          "type": "callout",
+          "variant": "memory",
+          "title": "促音与浊音",
+          "markdown": "決定（けってい）读 ke・Q・te・i（Q为促音的一拍闭塞），注意小っ。都合（つごう）的 ご 有浊点；つこう 和 つごう 不应混读。这里先练假名，真正听辨以后由音频练习完成。"
+        },
+        {
+          "id": "example",
+          "type": "example",
+          "exampleId": "example-thinking"
+        },
+        {
+          "id": "example-contact",
+          "type": "example",
+          "exampleId": "example-contact"
+        },
+        {
+          "id": "read-one",
+          "type": "exercise",
+          "exerciseId": "ex-read-kettei"
+        },
+        {
+          "id": "read-two",
+          "type": "exercise",
+          "exerciseId": "ex-read-tsugou"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "考える：思考；決める：作决定；決定：决定。",
+            "連絡する：联系。",
+            "预计与决定共享定（てい）的读音；决的读音会随词变化。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-read-kettei",
+        "ex-read-tsugou"
+      ],
+      "entityRefs": [
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "blockId": "words",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "blockId": "words",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "blockId": "words",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "blockId": "words",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "family",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "blockId": "family",
+          "role": "teach"
+        },
+        {
+          "kind": "example",
+          "id": "example-thinking",
+          "blockId": "example",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kimeru",
+          "blockId": "example",
+          "role": "mention"
+        },
+        {
+          "kind": "word",
+          "id": "word-kangaeru",
+          "blockId": "example",
+          "role": "mention"
+        },
+        {
+          "kind": "example",
+          "id": "example-contact",
+          "blockId": "example-contact",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "blockId": "example-contact",
+          "role": "mention"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-read-kettei",
+          "blockId": "read-one",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "blockId": "read-one",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-read-tsugou",
+          "blockId": "read-two",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "blockId": "read-two",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-06",
+      "unitId": "unit-reason-contrast",
+      "order": 6,
+      "type": "practice",
+      "title": "输出：变形、造句与改错",
+      "objectives": [
+        "先变形再连接从句",
+        "主动构造理由和转折句",
+        "复习曾混淆的五段动词与不规则动词"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "review"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "prose",
+          "markdown": "这一次尝试不看笔记。先确定词类和时态，再选择句子的逻辑连接。完成翻译后对照参考答案，并用自评标记遗漏。"
+        },
+        {
+          "id": "conjugation-table",
+          "type": "table",
+          "headers": [
+            "原形",
+            "分类",
+            "て形",
+            "た形",
+            "ない形"
+          ],
+          "rows": [
+            [
+              "帰（かえ）る",
+              "五段",
+              "帰って",
+              "帰った",
+              "帰らない"
+            ],
+            [
+              "来（く）る",
+              "不规则",
+              "来（き）て",
+              "来（き）た",
+              "来（こ）ない"
+            ]
+          ]
+        },
+        {
+          "id": "past",
+          "type": "exercise",
+          "exerciseId": "ex-past-kaeru"
+        },
+        {
+          "id": "te",
+          "type": "exercise",
+          "exerciseId": "ex-te-kuru"
+        },
+        {
+          "id": "translation-one",
+          "type": "exercise",
+          "exerciseId": "ex-output-kara"
+        },
+        {
+          "id": "translation-two",
+          "type": "exercise",
+          "exerciseId": "ex-output-kedo"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "五段动词以る结尾时：る→って／った。帰る属于五段动词。",
+            "来る的て形是来（き）て，ない形是来（こ）ない。",
+            "翻译题允许多种自然答案。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-past-kaeru",
+        "ex-te-kuru",
+        "ex-output-kara",
+        "ex-output-kedo"
+      ],
+      "entityRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-past-kaeru",
+          "blockId": "past",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "past",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-te-kuru",
+          "blockId": "te",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "blockId": "te",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-output-kara",
+          "blockId": "translation-one",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "blockId": "translation-one",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "blockId": "translation-one",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "translation-one",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-output-kedo",
+          "blockId": "translation-two",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "blockId": "translation-two",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "blockId": "translation-two",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "blockId": "translation-two",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-07",
+      "unitId": "unit-reason-contrast",
+      "order": 7,
+      "type": "review",
+      "title": "复习：重建四种连接方式",
+      "objectives": [
+        "从语义推回四种接续",
+        "复现词汇读音和变形错误",
+        "能独立查回本循环知识点"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "role": "review"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "warmup",
+          "type": "prose",
+          "markdown": "先不看下面的回顾表，回答两个问题：为什么可以同时说疲れたから和疲れているから？表达‘明明……却……’时选哪个连接方式？"
+        },
+        {
+          "id": "recall",
+          "type": "accordion",
+          "title": "展开语法速查表",
+          "children": [
+            {
+              "id": "overview",
+              "type": "table",
+              "headers": [
+                "连接",
+                "作用",
+                "名词接续"
+              ],
+              "rows": [
+                [
+                  "から",
+                  "说明原因",
+                  "学生だから"
+                ],
+                [
+                  "ので",
+                  "说明原因，常较柔和",
+                  "学生なので"
+                ],
+                [
+                  "けど",
+                  "一般转折、铺垫",
+                  "学生だけど"
+                ],
+                [
+                  "のに",
+                  "实际违反预期",
+                  "学生なのに"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vocab",
+          "type": "vocabulary_group",
+          "title": "遮住释义，回忆读音",
+          "wordIds": [
+            "word-yotei",
+            "word-youji",
+            "word-tsugou",
+            "word-kettei"
+          ]
+        },
+        {
+          "id": "repeat-one",
+          "type": "exercise",
+          "exerciseId": "ex-past-kaeru"
+        },
+        {
+          "id": "repeat-two",
+          "type": "exercise",
+          "exerciseId": "ex-te-kuru"
+        },
+        {
+          "id": "repeat-three",
+          "type": "exercise",
+          "exerciseId": "ex-node-noun"
+        },
+        {
+          "id": "repeat-four",
+          "type": "exercise",
+          "exerciseId": "ex-read-tsugou"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "接续形式与语句逻辑要分别记忆。",
+            "复习历史题时应记录新一次答案，保留之前的误答。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-past-kaeru",
+        "ex-te-kuru",
+        "ex-node-noun",
+        "ex-read-tsugou"
+      ],
+      "entityRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "blockId": "vocab",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "blockId": "vocab",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "blockId": "vocab",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "blockId": "vocab",
+          "role": "teach"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-past-kaeru",
+          "blockId": "repeat-one",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "repeat-one",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-te-kuru",
+          "blockId": "repeat-two",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "blockId": "repeat-two",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-node-noun",
+          "blockId": "repeat-three",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "repeat-three",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-read-tsugou",
+          "blockId": "repeat-four",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "blockId": "repeat-four",
+          "role": "review"
+        }
+      ]
+    },
+    {
+      "id": "lesson-reason-08",
+      "unitId": "unit-reason-contrast",
+      "order": 8,
+      "type": "assessment",
+      "title": "小测：从理解到自主表达",
+      "objectives": [
+        "综合考查接续、读音、理解和输出",
+        "根据答题历史确认下轮复习重点"
+      ],
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "review"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "type": "prose",
+          "markdown": "独立完成题目。选择、读音、变形题由程序判分，翻译题按参考答案自评。请在提交后才查看解析。"
+        },
+        {
+          "id": "test-one",
+          "type": "exercise",
+          "exerciseId": "ex-test-noni"
+        },
+        {
+          "id": "test-two",
+          "type": "exercise",
+          "exerciseId": "ex-test-yasumi"
+        },
+        {
+          "id": "test-three",
+          "type": "exercise",
+          "exerciseId": "ex-read-kettei"
+        },
+        {
+          "id": "test-four",
+          "type": "exercise",
+          "exerciseId": "ex-test-kaeru"
+        },
+        {
+          "id": "test-five",
+          "type": "exercise",
+          "exerciseId": "ex-output-kedo"
+        },
+        {
+          "id": "end",
+          "type": "summary",
+          "points": [
+            "通过阅读、确认读音、回忆变形与主动表达四个维度审视学习效果。",
+            "若某类题反复出错，在下一单元优先复习；统计区保留本轮结果。"
+          ]
+        }
+      ],
+      "exerciseIds": [
+        "ex-test-noni",
+        "ex-test-yasumi",
+        "ex-read-kettei",
+        "ex-test-kaeru",
+        "ex-output-kedo"
+      ],
+      "entityRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "review"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-test-noni",
+          "blockId": "test-one",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "blockId": "test-one",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-test-yasumi",
+          "blockId": "test-two",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "blockId": "test-two",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-read-kettei",
+          "blockId": "test-three",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "blockId": "test-three",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-test-kaeru",
+          "blockId": "test-four",
+          "role": "teach"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "blockId": "test-four",
+          "role": "review"
+        },
+        {
+          "kind": "exercise",
+          "id": "ex-output-kedo",
+          "blockId": "test-five",
+          "role": "teach"
+        },
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "blockId": "test-five",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "blockId": "test-five",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "blockId": "test-five",
+          "role": "review"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "word-yotei",
+      "surface": "予定",
+      "reading": "よてい",
+      "meanings": [
+        "计划",
+        "安排"
+      ],
+      "pos": "noun",
+      "kanjiRefs": [
+        {
+          "kanji": "予",
+          "reading": "よ",
+          "baseReading": "よ",
+          "readingType": "on"
+        },
+        {
+          "kanji": "定",
+          "reading": "てい",
+          "baseReading": "てい",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "予定がある",
+        "予定を立（た）てる",
+        "明日（あした）の予定"
+      ],
+      "tags": [
+        "时间",
+        "定-てい"
+      ]
+    },
+    {
+      "id": "word-youji",
+      "surface": "用事",
+      "reading": "ようじ",
+      "meanings": [
+        "要办的事情",
+        "事务"
+      ],
+      "pos": "noun",
+      "kanjiRefs": [
+        {
+          "kanji": "用",
+          "reading": "よう",
+          "readingType": "on"
+        },
+        {
+          "kanji": "事",
+          "reading": "じ",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "用事がある",
+        "用事を済（す）ませる"
+      ],
+      "tags": [
+        "生活",
+        "长音"
+      ]
+    },
+    {
+      "id": "word-tsugou",
+      "surface": "都合",
+      "reading": "つごう",
+      "meanings": [
+        "情况",
+        "方便程度"
+      ],
+      "pos": "noun",
+      "kanjiRefs": [
+        {
+          "kanji": "都",
+          "reading": "つ",
+          "readingType": "on"
+        },
+        {
+          "kanji": "合",
+          "reading": "ごう",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "都合がいい",
+        "都合が悪（わる）い"
+      ],
+      "tags": [
+        "时间",
+        "浊音",
+        "长音"
+      ]
+    },
+    {
+      "id": "word-isogashii",
+      "surface": "忙しい",
+      "reading": "いそがしい",
+      "meanings": [
+        "忙碌的"
+      ],
+      "pos": "i_adjective",
+      "kanjiRefs": [
+        {
+          "kanji": "忙",
+          "reading": "いそが",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "仕事（しごと）が忙しい"
+      ],
+      "tags": [
+        "状态"
+      ]
+    },
+    {
+      "id": "word-tsukareru",
+      "surface": "疲れる",
+      "reading": "つかれる",
+      "meanings": [
+        "累",
+        "疲倦"
+      ],
+      "pos": "verb",
+      "conjugationClass": "ichidan",
+      "kanjiRefs": [
+        {
+          "kanji": "疲",
+          "reading": "つか",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "疲れた",
+        "仕事で疲れる"
+      ],
+      "notes": "疲れた常用于表示现在感到累。",
+      "tags": [
+        "状态",
+        "一段"
+      ]
+    },
+    {
+      "id": "word-neru",
+      "surface": "寝る",
+      "reading": "ねる",
+      "meanings": [
+        "睡觉",
+        "躺下"
+      ],
+      "pos": "verb",
+      "conjugationClass": "ichidan",
+      "kanjiRefs": [
+        {
+          "kanji": "寝",
+          "reading": "ね",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "早（はや）く寝る",
+        "もう寝る"
+      ],
+      "tags": [
+        "生活",
+        "一段"
+      ]
+    },
+    {
+      "id": "word-kaeru",
+      "surface": "帰る",
+      "reading": "かえる",
+      "meanings": [
+        "回去",
+        "回家"
+      ],
+      "pos": "verb",
+      "conjugationClass": "godan",
+      "kanjiRefs": [
+        {
+          "kanji": "帰",
+          "reading": "かえ",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "家（いえ）に帰る",
+        "先（さき）に帰る"
+      ],
+      "notes": "帰る属于五段，虽然以える结尾。帰って／帰った／帰らない。",
+      "tags": [
+        "移动",
+        "五段"
+      ]
+    },
+    {
+      "id": "word-kangaeru",
+      "surface": "考える",
+      "reading": "かんがえる",
+      "meanings": [
+        "思考",
+        "考虑"
+      ],
+      "pos": "verb",
+      "conjugationClass": "ichidan",
+      "kanjiRefs": [
+        {
+          "kanji": "考",
+          "reading": "かんが",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "よく考える",
+        "ちょっと考えてる"
+      ],
+      "tags": [
+        "认知",
+        "一段"
+      ]
+    },
+    {
+      "id": "word-kimeru",
+      "surface": "決める",
+      "reading": "きめる",
+      "meanings": [
+        "决定",
+        "确定"
+      ],
+      "pos": "verb",
+      "conjugationClass": "ichidan",
+      "kanjiRefs": [
+        {
+          "kanji": "決",
+          "reading": "き",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "予定を決める",
+        "まだ決めてない"
+      ],
+      "tags": [
+        "决策",
+        "一段"
+      ]
+    },
+    {
+      "id": "word-kettei",
+      "surface": "決定",
+      "reading": "けってい",
+      "meanings": [
+        "决定",
+        "确定"
+      ],
+      "pos": "noun",
+      "kanjiRefs": [
+        {
+          "kanji": "決",
+          "reading": "けっ",
+          "baseReading": "けつ",
+          "readingType": "on"
+        },
+        {
+          "kanji": "定",
+          "reading": "てい",
+          "baseReading": "てい",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "決定する",
+        "最終（さいしゅう）決定"
+      ],
+      "notes": "決定する可构成サ变动词。決的けつ在这个组合中表现为けっ。",
+      "tags": [
+        "决策",
+        "促音",
+        "定-てい"
+      ]
+    },
+    {
+      "id": "word-renraku",
+      "surface": "連絡",
+      "reading": "れんらく",
+      "meanings": [
+        "联系",
+        "联络"
+      ],
+      "pos": "noun",
+      "kanjiRefs": [
+        {
+          "kanji": "連",
+          "reading": "れん",
+          "readingType": "on"
+        },
+        {
+          "kanji": "絡",
+          "reading": "らく",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "連絡する",
+        "後（あと）で連絡する",
+        "連絡先（れんらくさき）"
+      ],
+      "tags": [
+        "交流"
+      ]
+    },
+    {
+      "id": "word-takai",
+      "surface": "高い",
+      "reading": "たかい",
+      "meanings": [
+        "高的",
+        "贵的"
+      ],
+      "pos": "i_adjective",
+      "kanjiRefs": [
+        {
+          "kanji": "高",
+          "reading": "たか",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "値段（ねだん）が高い",
+        "背（せ）が高い"
+      ],
+      "tags": [
+        "程度"
+      ]
+    },
+    {
+      "id": "word-oishii",
+      "surface": "おいしい",
+      "reading": "おいしい",
+      "meanings": [
+        "美味的",
+        "好吃的"
+      ],
+      "pos": "i_adjective",
+      "kanjiRefs": [],
+      "collocations": [
+        "おいしい料理（りょうり）"
+      ],
+      "tags": [
+        "饮食"
+      ]
+    },
+    {
+      "id": "word-shiken",
+      "surface": "試験",
+      "reading": "しけん",
+      "meanings": [
+        "考试",
+        "测试"
+      ],
+      "pos": "noun",
+      "kanjiRefs": [
+        {
+          "kanji": "試",
+          "reading": "し",
+          "readingType": "on"
+        },
+        {
+          "kanji": "験",
+          "reading": "けん",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "試験を受（う）ける",
+        "試験に落ちる"
+      ],
+      "tags": [
+        "学习"
+      ]
+    },
+    {
+      "id": "word-ochiru",
+      "surface": "落ちる",
+      "reading": "おちる",
+      "meanings": [
+        "掉落",
+        "考试未通过"
+      ],
+      "pos": "verb",
+      "conjugationClass": "ichidan",
+      "kanjiRefs": [
+        {
+          "kanji": "落",
+          "reading": "お",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "試験に落ちる"
+      ],
+      "tags": [
+        "学习",
+        "一段"
+      ]
+    },
+    {
+      "id": "word-benkyou-suru",
+      "surface": "勉強する",
+      "reading": "べんきょうする",
+      "meanings": [
+        "学习",
+        "用功"
+      ],
+      "pos": "verb",
+      "conjugationClass": "irregular",
+      "kanjiRefs": [
+        {
+          "kanji": "勉",
+          "reading": "べん",
+          "readingType": "on"
+        },
+        {
+          "kanji": "強",
+          "reading": "きょう",
+          "readingType": "on"
+        }
+      ],
+      "collocations": [
+        "日本語（にほんご）を勉強する",
+        "勉強した"
+      ],
+      "tags": [
+        "学习",
+        "サ变"
+      ]
+    },
+    {
+      "id": "word-kuru",
+      "surface": "来る",
+      "reading": "くる",
+      "meanings": [
+        "来",
+        "到来"
+      ],
+      "pos": "verb",
+      "conjugationClass": "irregular",
+      "kanjiRefs": [
+        {
+          "kanji": "来",
+          "reading": "く",
+          "readingType": "kun"
+        }
+      ],
+      "collocations": [
+        "明日来（く）る",
+        "学校（がっこう）に来る"
+      ],
+      "notes": "来て（きて）、来た（きた）、来ない（こない）。",
+      "tags": [
+        "移动",
+        "カ变"
+      ]
+    }
+  ],
+  "grammarPoints": [
+    {
+      "id": "grammar-kara",
+      "pattern": "Aから、B",
+      "meanings": [
+        "因为A，所以B"
+      ],
+      "connection": [
+        "普通形 + から（名词/な形容词非过去肯定用だ）",
+        "也可接です/ます形"
+      ],
+      "explanation": "A是B的理由；可以接命令、邀请、意愿等表达。句末也可用から说明理由。",
+      "nativeIntuition": "常直接给出判断或决定的理由，语气取决于上下文。",
+      "prerequisiteIds": [],
+      "relatedIds": [
+        "grammar-node"
+      ],
+      "tags": [
+        "连接",
+        "原因"
+      ]
+    },
+    {
+      "id": "grammar-node",
+      "pattern": "Aので、B",
+      "meanings": [
+        "由于A，所以B"
+      ],
+      "connection": [
+        "动词/い形容词普通形 + ので",
+        "名词/な形容词非过去肯定 + なので",
+        "也可接です/ます形"
+      ],
+      "explanation": "把A作为解释B的背景或原因。和から意义常重叠，ので常使理由听起来较柔和。",
+      "nativeIntuition": "解释安排、请假、道歉时很常见；不必机械区分主观和客观。",
+      "prerequisiteIds": [],
+      "relatedIds": [
+        "grammar-kara"
+      ],
+      "tags": [
+        "连接",
+        "原因"
+      ]
+    },
+    {
+      "id": "grammar-kedo",
+      "pattern": "Aけど、B",
+      "meanings": [
+        "虽然A，但是B",
+        "用于铺垫话题"
+      ],
+      "connection": [
+        "普通形 + けど（名词/な形容词非过去肯定用だ）",
+        "也可接です/ます形"
+      ],
+      "explanation": "连接有反差的两个内容，也可以在句末留下请求或话题，让对方继续回应。",
+      "nativeIntuition": "会话中用途宽广，未必真有转折。较正式可用けれども。",
+      "prerequisiteIds": [],
+      "relatedIds": [
+        "grammar-noni"
+      ],
+      "tags": [
+        "连接",
+        "转折",
+        "口语"
+      ]
+    },
+    {
+      "id": "grammar-noni",
+      "pattern": "Aのに、B",
+      "meanings": [
+        "明明A，却B"
+      ],
+      "connection": [
+        "动词/い形容词普通形 + のに",
+        "名词/な形容词非过去肯定 + なのに"
+      ],
+      "explanation": "A通常让人预期另一种结果，但实际发生了B；常带惊讶、遗憾或不满，也可用于正面的意外结果。",
+      "nativeIntuition": "重点是实际情况和预期的落差。此处只讨论让步用法。",
+      "prerequisiteIds": [],
+      "relatedIds": [
+        "grammar-kedo"
+      ],
+      "tags": [
+        "连接",
+        "转折",
+        "预期"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "example-tired",
+      "segments": [
+        {
+          "text": "今日",
+          "ruby": "きょう"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "疲",
+          "ruby": "つか",
+          "wordId": "word-tsukareru"
+        },
+        {
+          "text": "れた",
+          "wordId": "word-tsukareru"
+        },
+        {
+          "text": "から",
+          "grammarIds": [
+            "grammar-kara"
+          ]
+        },
+        {
+          "text": "、もう"
+        },
+        {
+          "text": "寝",
+          "ruby": "ね",
+          "wordId": "word-neru"
+        },
+        {
+          "text": "る。"
+        }
+      ],
+      "translation": "今天累了，所以这就睡了。",
+      "explanation": "疲れる→疲れた（现在感觉累了）→疲れたから；もう在这里表达接下来就睡。",
+      "grammarIds": [
+        "grammar-kara"
+      ]
+    },
+    {
+      "id": "example-leave",
+      "segments": [
+        {
+          "text": "用事",
+          "ruby": "ようじ",
+          "wordId": "word-youji"
+        },
+        {
+          "text": "がある"
+        },
+        {
+          "text": "ので",
+          "grammarIds": [
+            "grammar-node"
+          ]
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "先",
+          "ruby": "さき"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "帰",
+          "ruby": "かえ",
+          "wordId": "word-kaeru"
+        },
+        {
+          "text": "ります。"
+        }
+      ],
+      "translation": "因为有点事情，我先回去了。",
+      "explanation": "用事がある是原因从句；先に修饰帰ります。",
+      "grammarIds": [
+        "grammar-node"
+      ]
+    },
+    {
+      "id": "example-schedule",
+      "segments": [
+        {
+          "text": "明日",
+          "ruby": "あした"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "予定",
+          "ruby": "よてい",
+          "wordId": "word-yotei"
+        },
+        {
+          "text": "がある。"
+        }
+      ],
+      "translation": "明天有安排。",
+      "explanation": "は设置讨论的时间范围，が标记ある的主体。",
+      "grammarIds": []
+    },
+    {
+      "id": "example-thinking",
+      "segments": [
+        {
+          "text": "まだ"
+        },
+        {
+          "text": "決",
+          "ruby": "き",
+          "wordId": "word-kimeru"
+        },
+        {
+          "text": "めてない。ちょっと"
+        },
+        {
+          "text": "考",
+          "ruby": "かんが",
+          "wordId": "word-kangaeru"
+        },
+        {
+          "text": "えてる。"
+        }
+      ],
+      "translation": "还没决定。我正在考虑。",
+      "explanation": "決めてない=決めていない；考えてる=考えている。口语省略い。",
+      "grammarIds": []
+    },
+    {
+      "id": "example-expensive",
+      "segments": [
+        {
+          "text": "この"
+        },
+        {
+          "text": "店",
+          "ruby": "みせ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "高",
+          "ruby": "たか",
+          "wordId": "word-takai"
+        },
+        {
+          "text": "い"
+        },
+        {
+          "text": "けど",
+          "grammarIds": [
+            "grammar-kedo"
+          ]
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "おいしい",
+          "wordId": "word-oishii"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      "translation": "这家店虽然贵，但好吃。",
+      "explanation": "高い表达价格，けど连接评价中的反差。",
+      "grammarIds": [
+        "grammar-kedo"
+      ]
+    },
+    {
+      "id": "example-exam",
+      "segments": [
+        {
+          "text": "たくさん"
+        },
+        {
+          "text": "勉強",
+          "ruby": "べんきょう",
+          "wordId": "word-benkyou-suru"
+        },
+        {
+          "text": "した"
+        },
+        {
+          "text": "のに",
+          "grammarIds": [
+            "grammar-noni"
+          ]
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "試験",
+          "ruby": "しけん",
+          "wordId": "word-shiken"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "落",
+          "ruby": "お",
+          "wordId": "word-ochiru"
+        },
+        {
+          "text": "ちた。"
+        }
+      ],
+      "translation": "明明学习了很多，却没通过考试。",
+      "explanation": "勉強した是过去形；試験に落ちる是常见搭配。",
+      "grammarIds": [
+        "grammar-noni"
+      ]
+    },
+    {
+      "id": "example-contact",
+      "segments": [
+        {
+          "text": "後",
+          "ruby": "あと"
+        },
+        {
+          "text": "で"
+        },
+        {
+          "text": "連絡",
+          "ruby": "れんらく",
+          "wordId": "word-renraku"
+        },
+        {
+          "text": "するね。"
+        }
+      ],
+      "translation": "之后联系你哦。",
+      "explanation": "後で表示之后；連絡する是名词加する构成的常用动词表达。",
+      "grammarIds": []
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-kara-connect",
+      "type": "fill_blank",
+      "prompt": "使用から连接理由：疲（つか）れた___、もう寝（ね）る。填入连接词。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "から"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        }
+      ],
+      "explanation": "疲れたから：因为累了。た形保留，再添加から。"
+    },
+    {
+      "id": "ex-node-noun",
+      "type": "fill_blank",
+      "prompt": "使用ので：今日（きょう）は休（やす）み___、家（いえ）にいる。补全名词后的整个接续。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "なので"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        }
+      ],
+      "explanation": "名词休み的非过去肯定接なの＋で，即休みなので。"
+    },
+    {
+      "id": "ex-read-yotei",
+      "type": "reading",
+      "prompt": "予定的完整平假名是什么？",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "よてい"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-yotei",
+          "role": "review"
+        }
+      ],
+      "explanation": "予（よ）＋定（てい）。"
+    },
+    {
+      "id": "ex-youji-meaning",
+      "type": "multiple_choice",
+      "prompt": "「用事（ようじ）がある」通常是什么意思？",
+      "options": [
+        {
+          "id": "a",
+          "text": "有事情要办"
+        },
+        {
+          "id": "b",
+          "text": "时间很方便"
+        },
+        {
+          "id": "c",
+          "text": "已经决定了"
+        }
+      ],
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "a"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "review"
+        }
+      ],
+      "explanation": "用事表示需要处理的事情。时间方便用都合がいい。"
+    },
+    {
+      "id": "ex-reading-reason",
+      "type": "comprehension",
+      "prompt": "阅读「用事（ようじ）があるので、先（さき）に帰（かえ）ります。」说话人为什么提前回去？用中文回答。",
+      "grading": {
+        "mode": "self",
+        "referenceAnswers": [
+          "因为有事情要办，所以先回去了。"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-youji",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        }
+      ],
+      "explanation": "ので前面是理由：用事がある。"
+    },
+    {
+      "id": "ex-noni-choice",
+      "type": "multiple_choice",
+      "prompt": "想特别强调‘明明学习了很多，却没通过考试’，哪种连接词最符合预期落差？",
+      "options": [
+        {
+          "id": "a",
+          "text": "から"
+        },
+        {
+          "id": "b",
+          "text": "ので"
+        },
+        {
+          "id": "c",
+          "text": "のに"
+        }
+      ],
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "c"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "review"
+        }
+      ],
+      "explanation": "のに常标记预期和现实不一致。"
+    },
+    {
+      "id": "ex-read-kettei",
+      "type": "reading",
+      "prompt": "決定的完整平假名是什么？",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "けってい"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-kettei",
+          "role": "review"
+        }
+      ],
+      "explanation": "決（けっ）＋定（てい），小っ不能省略。"
+    },
+    {
+      "id": "ex-read-tsugou",
+      "type": "reading",
+      "prompt": "都合的完整平假名是什么？",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "つごう"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-tsugou",
+          "role": "review"
+        }
+      ],
+      "explanation": "都（つ）＋合（ごう）。注意ご的浊点和末尾う。"
+    },
+    {
+      "id": "ex-past-kaeru",
+      "type": "conjugation",
+      "prompt": "帰（かえ）る → た形（汉字或假名均可）。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "帰った",
+          "かえった"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        }
+      ],
+      "explanation": "帰る是五段动词：帰る→帰った。"
+    },
+    {
+      "id": "ex-te-kuru",
+      "type": "conjugation",
+      "prompt": "来（く）る → て形（汉字或假名均可）。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "来て",
+          "きて"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-kuru",
+          "role": "review"
+        }
+      ],
+      "explanation": "来る是不规则动词。て形为来（き）て。"
+    },
+    {
+      "id": "ex-output-kara",
+      "type": "translation",
+      "prompt": "用から翻译：我今天很忙，所以先回去了。",
+      "grading": {
+        "mode": "self",
+        "referenceAnswers": [
+          "今日（きょう）は忙（いそが）しいから、先（さき）に帰（かえ）るね。",
+          "今日は忙しいから、先に帰ります。"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kara",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        }
+      ],
+      "explanation": "场景为告别时说明将先离开；忙しい可以直接接から。已离开的叙事可用帰った。"
+    },
+    {
+      "id": "ex-output-kedo",
+      "type": "translation",
+      "prompt": "用けど翻译：今天很忙，但之后会联系你。",
+      "grading": {
+        "mode": "self",
+        "referenceAnswers": [
+          "今日（きょう）は忙（いそが）しいけど、後（あと）で連絡（れんらく）するね。",
+          "今日は忙しいけど、後で連絡します。"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-kedo",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-isogashii",
+          "role": "review"
+        },
+        {
+          "kind": "word",
+          "id": "word-renraku",
+          "role": "review"
+        }
+      ],
+      "explanation": "忙しいけど连接背景与后续动作；日语按语境省略你、我。"
+    },
+    {
+      "id": "ex-test-noni",
+      "type": "fill_blank",
+      "prompt": "强调‘明明休息了，却还是很累’。休（やす）んだ___、まだ疲（つか）れている。填连接词。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "のに"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-noni",
+          "role": "review"
+        }
+      ],
+      "explanation": "休んだ的预期结果是不再累，现实却仍疲れている。"
+    },
+    {
+      "id": "ex-test-yasumi",
+      "type": "fill_blank",
+      "prompt": "使用ので：明日（あした）は休（やす）み___、ゆっくり寝（ね）る。填完整接续。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "なので"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "grammar",
+          "id": "grammar-node",
+          "role": "review"
+        }
+      ],
+      "explanation": "休み是名词，非过去肯定接なので。"
+    },
+    {
+      "id": "ex-test-kaeru",
+      "type": "conjugation",
+      "prompt": "帰（かえ）る → ない形（汉字或假名均可）。",
+      "grading": {
+        "mode": "exact",
+        "acceptedAnswers": [
+          "帰らない",
+          "かえらない"
+        ]
+      },
+      "knowledgeRefs": [
+        {
+          "kind": "word",
+          "id": "word-kaeru",
+          "role": "review"
+        }
+      ],
+      "explanation": "五段动词词尾る变ら再接ない。"
+    }
+  ]
+}

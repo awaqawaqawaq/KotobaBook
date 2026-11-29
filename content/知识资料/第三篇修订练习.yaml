@@ -1,0 +1,597 @@
+exercises:
+  - id: exercise-part3-overview-preparation
+    type: fill_blank
+    prompt: 「読む」的て形为「読んで」。补全“事先读好”（読んで＿＿），使用普通基本形式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - おく
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-2
+        role: review
+    explanation: 动词て形后接「おく」表示预先做某事。
+  - id: exercise-part3-overview-experience
+    type: multiple_choice
+    prompt: 哪句表达“以前读过这本书”的经历？
+    options:
+      - id: a
+        text: この本を読んでみる。
+      - id: b
+        text: この本を読んだことがある。
+      - id: c
+        text: この本を読み始める。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-1
+        role: review
+    explanation: た形接「ことがある」表示曾经有过的经历。
+  - id: exercise-part3-overview-combination
+    type: fill_blank
+    prompt: 「読んでおく」表示事先读好。补全请求“请事先读好”（読んで＿＿ください）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - おいて
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-2
+        role: review
+    explanation: 「おく」变成て形「おいて」后接「ください」，得到「読んでおいてください」。
+  - id: exercise-u11-nagara-form
+    type: fill_blank
+    prompt: 把「聞く」（听）变形，补全“一边听广播一边做饭”（ラジオを＿＿ながら料理します）。只填动词部分。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 聞き
+        - きき
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u11-2
+        role: review
+    explanation: 「聞きます」去掉「ます」后接「ながら」，得到「聞きながら」。
+  - id: exercise-u11-negative-connect
+    type: multiple_choice
+    prompt: 补全“没有看说明就组装了”（説明を読ま＿＿、組み立てました）。「組み立てる」表示组装。
+    options:
+      - id: a
+        text: ないで
+      - id: b
+        text: なくて
+      - id: c
+        text: ずで
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u11-3
+        role: review
+    explanation: 「ないで」表示未做前一动作而做后面的动作。
+  - id: exercise-u11-tari-form
+    type: fill_blank
+    prompt: 把「読む」变为列举形式，补全“休息日读读书、散散步”（休みの日は、本を＿＿、散歩したりします）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 読んだり
+        - よんだり
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u11-2
+        role: review
+    explanation: 「読む」的た形是「読んだ」，后接「り」得到「読んだり」。
+  - id: exercise-u11-zuni-form
+    type: fill_blank
+    prompt: 用「ずに」补全“未核对就发送了”（確認＿＿送信しました）。「確認する」表示核对。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - せずに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u11-3
+        role: review
+    explanation: 「する」接「ずに」时使用特殊形式「せずに」，因此是「確認せずに」。
+  - id: exercise-u12-progress-result
+    type: multiple_choice
+    prompt: “工作人员正在贴示意图”应使用哪句？「貼る」表示贴。
+    options:
+      - id: a
+        text: 案内図が貼ってあります。
+      - id: b
+        text: 案内図を貼っておきました。
+      - id: c
+        text: 係の人が案内図を貼っています。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-1
+        role: review
+    explanation: 他动词「貼る」的「貼っています」在这里描述正在进行的动作。
+  - id: exercise-u12-preparation-form
+    type: fill_blank
+    prompt: 使用「ておく」的礼貌过去形式，补全“提前打印好了资料”（資料を印刷して＿＿）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - おきました
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-2
+        role: review
+    explanation: 「ておく」表示事前准备，「おく」的礼貌过去形式为「おきました」。
+  - id: exercise-u12-negative-choice
+    type: multiple_choice
+    prompt: 数字还会变，要表达“现在先不打印”，选哪句？
+    options:
+      - id: a
+        text: 今は印刷しないでおきます。
+      - id: b
+        text: 今は印刷してあります。
+      - id: c
+        text: 今は印刷してしまいます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-2
+        role: review
+    explanation: 「しないでおく」把不做作为有意的暂时安排。
+  - id: exercise-u12-contraction
+    type: fill_blank
+    prompt: 把「飲んでしまった」改为常见口语缩约，写完整形式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 飲んじゃった
+        - のんじゃった
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-3
+        role: review
+    explanation: 「でしまった」缩约为「じゃった」，因此「飲んでしまった」变为「飲んじゃった」。
+  - id: exercise-u13-start-form
+    type: fill_blank
+    prompt: 「書く」表示写。补全礼貌表达“开始写”（＿＿始めます），只填「始めます」前面的部分。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 書き
+        - かき
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u13-1
+        role: review
+    explanation: 复合动词「書き始める」由「書きます」去掉「ます」后接「始める」构成。
+  - id: exercise-u13-tokoro-stage
+    type: multiple_choice
+    prompt: 补全“正要吃午饭”（これから昼ご飯を＿＿ところです）。
+    options:
+      - id: a
+        text: 食べた
+      - id: b
+        text: 食べる
+      - id: c
+        text: 食べている
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u13-2
+        role: review
+    explanation: 辞书形＋ところ表示正要做。
+  - id: exercise-u13-kake-noun
+    type: fill_blank
+    prompt: 用「かけ」补全“没写完的信”（書き＿＿手紙）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - かけの
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u13-2
+        role: review
+    explanation: 「書きかけ」表示开始写而尚未完成，修饰名词时接「の」。
+  - id: exercise-u13-bakari-choice
+    type: multiple_choice
+    prompt: 希望表达“上个月才入职，还不熟悉工作”。哪句最自然？
+    options:
+      - id: a
+        text: 先月入社しているところです。
+      - id: b
+        text: 先月入社するところです。
+      - id: c
+        text: 先月入社したばかりです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u13-3
+        role: review
+    explanation: 「たばかり」表示说话人认为距今不久，可以与「先月」搭配。
+  - id: exercise-u13-totan-request
+    type: multiple_choice
+    prompt: 补全操作要求“读完稿子后，请关麦克风”（原稿を読み終わっ＿＿、マイクを切ってください）。
+    options:
+      - id: a
+        text: たら
+      - id: b
+        text: たとたん
+      - id: c
+        text: ている最中に
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u13-3
+        role: review
+    explanation: 「たら」可以规定完成后的行动。「たとたん」常叙述紧接发生的情况，通常不接请求。
+  - id: exercise-u14-return-choice
+    type: multiple_choice
+    prompt: 暂时离开同伴，去买饮料然后回来，哪句话最合适？
+    options:
+      - id: a
+        text: 飲み物を買っていきます。
+      - id: b
+        text: 飲み物を買ってきます。
+      - id: c
+        text: 飲み物が買ってあります。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-1
+        role: review
+    explanation: 「買ってきます」常表示离开当前位置去购买，然后回来。
+  - id: exercise-u14-change-ability
+    type: fill_blank
+    prompt: 用「読む」的可能形式补全“现在能读日语书了”（日本語の本が＿＿ようになりました）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 読める
+        - よめる
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-1
+        role: review
+    explanation: 表示能力变化时使用可能形式。「読む」的可能形式是「読める」。
+  - id: exercise-u14-uchini-connection
+    type: fill_blank
+    prompt: 「元気」是な形容词。补全“趁身体还好”（元気＿＿うちに）。只填一个假名。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - な
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-2
+        role: review
+    explanation: な形容词接「うちに」时加「な」，构成「元気なうちに」。
+  - id: exercise-u14-leave-prepared
+    type: multiple_choice
+    prompt: 希望家人暂时把箱子保留在门口，不涉及放下后离开的动作，应选哪句？
+    options:
+      - id: a
+        text: 箱を玄関に置いていってください。
+      - id: b
+        text: 箱を玄関から持っていってください。
+      - id: c
+        text: 箱を玄関に置いておいてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-2
+        role: review
+    explanation: 「置いておいてください」要求暂时保持放置状态，「置いていってください」包含放下后离开的动作。
+  - id: exercise-u14-tomoni-meaning
+    type: multiple_choice
+    prompt: 「地域の人とともに活動を続けます」中，「とともに」表示什么？
+    options:
+      - id: a
+        text: 与当地居民共同开展
+      - id: b
+        text: 活动开始后才出现居民
+      - id: c
+        text: 居民人数不断增加
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-3
+        role: review
+    explanation: 「とともに」接表示人的名词时，可以表示与某人一起。
+  - id: exercise-u15-trial-form
+    type: fill_blank
+    prompt: 用「使う」构成试用的礼貌过去形式，补全「このソフトを＿＿みました」。只填「みました」前面的部分。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 使って
+        - つかって
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-1
+        role: review
+    explanation: 「使う」的て形是「使って」，接「みました」构成「使ってみました」。
+  - id: exercise-u15-experience-negative
+    type: fill_blank
+    prompt: 补全“从未去过京都”（京都に行ったことが＿＿）。使用正式礼貌否定形式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ありません
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-1
+        role: review
+    explanation: 经历的礼貌否定形式为「たことがありません」。
+  - id: exercise-u15-frequency-choice
+    type: multiple_choice
+    prompt: 哪句表达“有时不吃早饭”，而不是“没吃过早饭”？
+    options:
+      - id: a
+        text: 朝ご飯を食べたことがありません。
+      - id: b
+        text: 朝ご飯を食べないことがあります。
+      - id: c
+        text: 朝ご飯を食べてみたいです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-2
+        role: review
+    explanation: ない形接「ことがある」表示有时不做。「食べたことがない」表示没有吃过的经历。
+  - id: exercise-u15-habit-negative
+    type: fill_blank
+    prompt: 把「食べる」变形，补全“尽量不在深夜吃东西”（夜遅く食べ＿＿ようにしています）。只填食べ后面的部分。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ない
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-2
+        role: review
+    explanation: ない形接「ようにしている」表示有意识地避免某种行为。
+  - id: exercise-u15-tendency-state
+    type: multiple_choice
+    prompt: 要表达“今天进度稍微有些落后”，补全「今日は作業が遅れ＿＿です」。
+    options:
+      - id: a
+        text: がち
+      - id: b
+        text: ところ
+      - id: c
+        text: 気味
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-3
+        role: review
+    explanation: 「気味」表示轻微状态。「遅れ気味」表示进度稍有落后。
+  - id: exercise-u16-redo-negative
+    type: fill_blank
+    prompt: 把「書き直す」（重写）变成普通过去否定形式，写出完整词形。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 書き直さなかった
+        - かきなおさなかった
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u16-1
+        role: review
+    explanation: 后项「直す」按五段动词变化，过去否定为「直さなかった」，前项「書き」不变。
+  - id: exercise-u16-addition-choice
+    type: multiple_choice
+    prompt: 原地址正确，只漏写门牌号。要明确要求补写门牌号，应选哪项？
+    options:
+      - id: a
+        text: 住所を全部書き直してください。
+      - id: b
+        text: 番地を書き足してください。
+      - id: c
+        text: 住所を読み終えてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u16-1
+        role: review
+    explanation: 「書き足す」表示在已有文字中添加内容。
+  - id: exercise-u16-komu-meaning
+    type: multiple_choice
+    prompt: 电脑操作说明「ファイルを読み込んでください」表示什么？
+    options:
+      - id: a
+        text: 请反复研读纸质文件。
+      - id: b
+        text: 请把文件删除。
+      - id: c
+        text: 请载入文件。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u16-2
+        role: review
+    explanation: 「読み込む」与文件、数据搭配时，常表示读取或载入。
+  - id: exercise-u16-mutual-form
+    type: fill_blank
+    prompt: 用「話し合う」（商量）的礼貌进行形式，补全「二人で話し合＿＿います」。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - って
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u16-3
+        role: review
+    explanation: 「合う」的て形为「合って」，因此「話し合う」变为「話し合っています」。
+  - id: exercise-u16-endpoint-choice
+    type: multiple_choice
+    prompt: 哪句话明确表达“纸用光了”？
+    options:
+      - id: a
+        text: 紙を使い切りました。
+      - id: b
+        text: 紙を使い始めました。
+      - id: c
+        text: 紙を使い続けました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u16-3
+        role: review
+    explanation: 「使い切る」表示把资源全部用尽。
+  - id: exercise-part3-synthesis-state
+    type: multiple_choice
+    prompt: 要描述“墙上已经写好了编号”的现有状态，选哪句？
+    options:
+      - id: a
+        text: 壁に番号を書いているところです。
+      - id: b
+        text: 壁に番号を書いておきます。
+      - id: c
+        text: 壁に番号が書いてあります。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-2
+        role: review
+    explanation: 他动词て形接「ある」表示人为安排后保留的状态。
+  - id: exercise-part3-synthesis-combination
+    type: fill_blank
+    prompt: 「差し直す」表示重新插接。补全“试着重新插接了”（ケーブルを差し直して＿＿）。使用普通过去形式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - みた
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-1
+        role: review
+    explanation: 复合动词「差し直す」变为て形后接「みる」，过去形式为「差し直してみた」。
+  - id: exercise-part3-synthesis-process
+    type: multiple_choice
+    prompt: 补全“对照照片看着看着，发现了道路形状”（写真を見比べている＿＿、道の形に気づきました）。
+    options:
+      - id: a
+        text: までに
+      - id: b
+        text: うちに
+      - id: c
+        text: ばかり
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-2
+        role: review
+    explanation: 「ているうちに」表示在持续某项活动的过程中发生变化或形成认识。
+  - id: exercise-part3-synthesis-future
+    type: multiple_choice
+    prompt: 哪句表达“打算今后继续拍摄”，而不是过去已经进行的拍摄？
+    options:
+      - id: a
+        text: これからも撮り続けていくつもりです。
+      - id: b
+        text: これまで何度も撮ってきました。
+      - id: c
+        text: さっき撮り終わったところです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-1
+        role: review
+    explanation: 「ていく」与「つもり」组合，表示打算今后延续。
+  - id: exercise-part3-synthesis-sequence
+    type: fill_blank
+    prompt: 使用「てから」补全“核对编号以后，再放回照片”（番号を確認＿＿、写真を戻してください）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - してから
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u11-1
+        role: review
+    explanation: 「確認する」变为て形「確認して」，接「から」明确前项完成后再做后项。
+  - id: exercise-u14-preparation-contraction
+    type: fill_blank
+    prompt: 将「読んでおく」写成完整的口语缩约形式，使用平假名。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - よんどく
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-2
+        role: review
+    explanation: 「でおく」缩约为「どく」，因此「読んでおく」变为「読んどく」。
+  - id: exercise-u14-uchini-process
+    type: multiple_choice
+    prompt: 哪一句用「うちに」表达在持续交谈的过程中，心情变得轻松？
+    options:
+      - id: a
+        text: 友達と話す前に、気持ちが楽になった。
+      - id: b
+        text: 友達と話しているうちに、気持ちが楽になった。
+      - id: c
+        text: 友達と話したあとで、気持ちが楽になった。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-2
+        role: review
+    explanation: 「話しているうちに」用ている形表示持续交谈的过程，后面接「気持ちが楽になった」，说明过程中发生的变化。

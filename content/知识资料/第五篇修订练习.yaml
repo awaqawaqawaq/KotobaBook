@@ -1,0 +1,661 @@
+exercises:
+  - id: exercise-u24-revision-formation
+    type: fill_blank
+    prompt: 用「買う」补全“昨天买的书”，只填写动词：昨日＿＿本。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 買った
+        - かった
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-1
+        role: review
+    explanation: 已经发生的购买使用普通体过去式「買った」，直接修饰「本」，中间不加「の」。
+  - id: exercise-u24-revision-subject
+    type: multiple_choice
+    prompt: 「私の友人が撮った写真」准确对应哪一个意思？
+    options:
+      - id: a
+        text: 我的朋友拍的照片
+      - id: b
+        text: 我拍的朋友的照片
+      - id: c
+        text: 我和朋友一起出现在其中的照片
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-2
+        role: review
+    explanation: 「私の友人」表示我的朋友，「友人が撮った」以朋友为拍照者。这里的「の」连接名词，表示所属关系。
+  - id: exercise-u24-revision-content
+    type: fill_blank
+    prompt: 表达“明天休息的通知”，用本课介绍的内容引用形式填空：明日は休みだ＿＿連絡。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - という
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-3
+        role: review
+    explanation: 「普通形＋という＋名词」说明通知的内容。名词作非过去肯定谓语时保留「だ」，构成「休みだという連絡」。
+  - id: exercise-u24-revision-time
+    type: multiple_choice
+    prompt: “昨天收到了明天要用的资料”应该怎样表达？
+    options:
+      - id: a
+        text: 昨日使った資料を、明日受け取ります。
+      - id: b
+        text: 明日使う資料を、昨日受け取りました。
+      - id: c
+        text: 明日使いました資料を、昨日受け取りました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-1
+        role: review
+    explanation: 「明日使う」修饰资料，使用普通形，表示明天要用。主句「昨日受け取りました」表示昨天收到。
+  - id: exercise-u25-revision-particle
+    type: fill_blank
+    prompt: 表达“整理工具花了三十分钟”，补全助词：道具を片付けるの＿＿、三十分かかりました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - に
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u25-1
+        role: review
+    explanation: “动词原形＋のに＋时间＋かかる”说明做某事所需时间，使用「片付けるのに」。
+  - id: exercise-u25-revision-experience
+    type: fill_blank
+    prompt: 用「泳ぐ」表达“在这里游过泳”，补全动词：ここで＿＿ことがあります。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 泳いだ
+        - およいだ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u25-2
+        role: review
+    explanation: 表示经历使用“动词た形＋ことがある”。「泳ぐ」的た形为「泳いだ」。
+  - id: exercise-u25-revision-perception
+    type: fill_blank
+    prompt: 亲眼看到孩子正在唱歌，使用本课的感知句型补全：子どもが歌っている＿＿を見ました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - の
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u25-1
+        role: review
+    explanation: “从句＋のを見る”用于直接看到动作或情景。「子どもが歌っている」通过「の」名词化，作为观看的对象。
+  - id: exercise-u25-revision-memory
+    type: multiple_choice
+    prompt: 要表达“我已经还过钥匙，但忘记了自己还过”，哪一句符合这个意思？
+    options:
+      - id: a
+        text: 鍵を返すのを忘れました。
+      - id: b
+        text: 鍵を返したかどうか、覚えていません。
+      - id: c
+        text: 鍵を返したことを忘れていました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u25-2
+        role: review
+    explanation: 「返したこと」表示已经归还的事实。「返すのを忘れた」表示漏做归还，「返したかどうか覚えていない」表示不记得是否归还。
+  - id: exercise-u26-revision-quote
+    type: fill_blank
+    prompt: 用「と思います」表达“我想明天休息”，补全名词谓语后的形式：明日は休み＿＿思います。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - だと
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u26-1
+        role: review
+    explanation: 名词的非过去肯定判断在引用助词「と」前保留「だ」，使用「休みだと思います」。
+  - id: exercise-u26-revision-question
+    type: multiple_choice
+    prompt: “请确认会场在哪里”的正确表达是哪一句？
+    options:
+      - id: a
+        text: 会場がどこか確認してください。
+      - id: b
+        text: 会場がどこだと確認してください。
+      - id: c
+        text: 会場がどこかが確認してください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u26-2
+        role: review
+    explanation: 地点疑问「会場がどこか」可以直接作为「確認する」的内容，名词性疑问谓语在「か」前不加「だ」。
+  - id: exercise-u26-revision-instruction
+    type: fill_blank
+    prompt: 转述“老师叫学生最迟九点来”，用本课的指示句型填空：先生は学生に、九時までに来る＿＿言いました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ように
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u26-3
+        role: review
+    explanation: “行动者に＋动词原形＋ように言う”表示要求对方做事。单用「来ると言う」引用的是陈述内容。
+  - id: exercise-u26-revision-negative
+    type: multiple_choice
+    prompt: “哥哥没有说他要去”否定的是说过这句话。哪句准确？
+    options:
+      - id: a
+        text: 兄は行かないと言いました。
+      - id: b
+        text: 兄は行くとは言いませんでした。
+      - id: c
+        text: 兄は行くと言いました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u26-1
+        role: review
+    explanation: 「行くとは言わなかった」否定说过“要去”。「行かないと言った」表示已经说了“不去”，否定在引述内容中。
+  - id: exercise-u27-revision-connection
+    type: fill_blank
+    prompt: 使用「ので」表达“因为明天休息”，补全接续：明日は休み＿＿、出かけます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - なので
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u27-1
+        role: review
+    explanation: 名词的非过去肯定形式接「ので」时使用「なので」，构成「休みなので」。
+  - id: exercise-u27-revision-evidence
+    type: multiple_choice
+    prompt: 报告根据留下的脚印推测有人进入，哪种表达适合引出判断依据？「足跡が残っていた＿＿、誰かが入ったと考えられます。」
+    options:
+      - id: a
+        text: ために入る
+      - id: b
+        text: 結果を
+      - id: c
+        text: ことから
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u27-3
+        role: review
+    explanation: 「普通形＋ことから」可以引出作判断的事实依据。「考えられる」表示可以认为，与这里的推断用法相配。
+  - id: exercise-u27-revision-evaluation
+    type: multiple_choice
+    prompt: 选择表达感谢的形式：“多亏你帮忙，很快就做完了。”「手伝ってくれた＿＿、早く終わりました。」
+    options:
+      - id: a
+        text: おかげで
+      - id: b
+        text: せいで
+      - id: c
+        text: ばかりに
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u27-2
+        role: review
+    explanation: 「おかげで」通常肯定原因的帮助，适合表示感谢。「せいで」「ばかりに」通常与不利后果及归咎、遗憾搭配。
+  - id: exercise-u27-revision-result
+    type: fill_blank
+    prompt: 用「確認する」表达“核对记录后发现日期写错了”，补全「結果」前的动词：記録を＿＿結果、日付の間違いが見つかりました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 確認した
+        - かくにんした
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u27-3
+        role: review
+    explanation: “动词た形＋結果”表示行动或调查所得的结果。「確認する」的た形为「確認した」。
+  - id: exercise-u28-revision-purpose
+    type: fill_blank
+    prompt: 用「借りる」表达“去图书馆借书”，补全移动目的：図書館へ本を＿＿に行きます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 借り
+        - かり
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-1
+        role: review
+    explanation: 移动目的使用“动词ます形去掉ます＋に行く”。「借りる」的ます形为「借ります」，使用「借りに行く」。
+  - id: exercise-u28-revision-basis
+    type: multiple_choice
+    prompt: 表达“根据记录更正了日期”，应选哪个形式？「記録＿＿、日付を訂正しました。」
+    options:
+      - id: a
+        text: を通じて
+      - id: b
+        text: に基づいて
+      - id: c
+        text: のために読む
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-2
+        role: review
+    explanation: 「に基づいて」表示根据资料、记录等采取措施。这里的记录提供更正日期的依据。
+  - id: exercise-u28-revision-formal
+    type: fill_blank
+    prompt: 正式通知“受理于今日结束”，补全本课所学的郑重表达：本日＿＿、受付を終了します。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - をもって
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-3
+        role: review
+    explanation: “时间＋をもって”用于正式说明结束界限，常与「終了する」等表达搭配。
+  - id: exercise-u28-revision-combination
+    type: multiple_choice
+    prompt: “改善したかどうかを確かめるため、もう一度調査します”准确对应哪种意思？
+    options:
+      - id: a
+        text: 已经确认改善，因此停止调查。
+      - id: b
+        text: 是否调查，取决于能否改善。
+      - id: c
+        text: 为了确认是否改善，再调查一次。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-1
+        role: review
+    explanation: 「改善したかどうか」是是否改善这个问题，「確かめるため」表示为了核实，后句是要进行的调查。
+  - id: exercise-u29-revision-baai
+    type: fill_blank
+    prompt: 用「場合は」表达“下雨时在体育馆举行”，补全名词后的接续：雨＿＿、体育館で行います。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - の場合は
+        - のばあいは
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u29-1
+        role: review
+    explanation: 「場合」是名词，前面的名词通过「の」连接，使用「雨の場合は」。
+  - id: exercise-u29-revision-kagiri
+    type: multiple_choice
+    prompt: “据我所知，没有变更”应使用哪句话？
+    options:
+      - id: a
+        text: 私が知る限りでは、変更はありません。
+      - id: b
+        text: 私に限り、変更はありません。
+      - id: c
+        text: 私である限り、変更はありません。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u29-1
+        role: review
+    explanation: 「知る限りでは」限定自己所知道的信息范围。「に限り」限定对象，「である限り」表示某身份持续时的条件。
+  - id: exercise-u29-revision-shidai
+    type: fill_blank
+    prompt: 用「届く」补全“卡片一到就给您打电话”：カードが＿＿次第、お電話します。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 届き
+        - とどき
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u29-2
+        role: review
+    explanation: 表示一发生就采取行动，使用ます形去掉「ます」后接「次第」。「届きます」构成「届き次第」。
+  - id: exercise-u29-revision-premise
+    type: multiple_choice
+    prompt: 哪组接续分别表达“确认内容后再签名”和“既然接下工作，就负责到底”？
+    options:
+      - id: a
+        text: 内容を確認した上は、署名します。引き受けるとしたら、最後まで担当しました。
+      - id: b
+        text: 内容を確認した上で、署名します。引き受けた以上、最後まで担当します。
+      - id: c
+        text: 内容に限り、署名します。引き受けた次第で、最後まで担当します。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u29-2
+        role: review
+    explanation: 「た上で」表示先完成必要步骤，再采取行动。「以上」以接受任务这一既定前提说明责任。
+  - id: exercise-u30-revision-connection
+    type: fill_blank
+    prompt: 用「のに」补全“明明是星期日，店却关着”：日曜日＿＿、店が閉まっています。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - なのに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u30-1
+        role: review
+    explanation: 名词的肯定非过去形式用「なのに」，如「日曜日なのに」。
+  - id: exercise-u30-revision-factual
+    type: multiple_choice
+    prompt: 哪句话表示“明明预约了，却没能进去”，并带有不满或意外？
+    options:
+      - id: a
+        text: 予約しても、入れないことがあります。
+      - id: b
+        text: 予約したら、入れます。
+      - id: c
+        text: 予約したのに、入れませんでした。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u30-1
+        role: review
+    explanation: 「のに」表示实际结果与预期不符。「ても」表示让步条件，「たら」表示假设条件。
+  - id: exercise-u30-revision-concession
+    type: multiple_choice
+    prompt: 哪组表达分别表示“不论年龄大小”和“尽管年事已高”？
+    options:
+      - id: a
+        text: 年齢にかかわらず／高齢にもかかわらず
+      - id: b
+        text: 年齢にもかかわらず／高齢にかかわらず
+      - id: c
+        text: 年齢のものの／高齢だけどもに
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u30-2
+        role: review
+    explanation: 「にかかわらず」表示不论某种差异；「にもかかわらず」表示尽管存在某种情况，结果仍超出预期。
+  - id: exercise-u30-revision-combination
+    type: fill_blank
+    prompt: 使用「にせよ」表达“无论去还是不去，都请联系”：行くにせよ、行かない＿＿、連絡してください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - にせよ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u30-3
+        role: review
+    explanation: 「AにせよBにせよ」列举两种选择，说明同一要求适用于两者。动词使用普通形。
+  - id: exercise-u31-revision-regret
+    type: multiple_choice
+    prompt: 已经买了这件物品，现在后悔买了，应当怎样表达？
+    options:
+      - id: a
+        text: 買わなくてよかった。
+      - id: b
+        text: 買わなければよかった。
+      - id: c
+        text: 買えばよかった。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u31-1
+        role: review
+    explanation: 「買わなければよかった」表示早知道就不买了。「買わなくてよかった」庆幸没买，「買えばよかった」后悔没买。
+  - id: exercise-u31-revision-necessity
+    type: fill_blank
+    prompt: 用「見る」补全“不看实物就无法决定”：実物を＿＿ことには、決められません。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 見ない
+        - みない
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u31-2
+        role: review
+    explanation: 「ないことには」接动词ない形，强调不满足前项就无法进行后项。
+  - id: exercise-u31-revision-futile
+    type: multiple_choice
+    prompt: “今から急いだところで、間に合わない”的含义是哪项？
+    options:
+      - id: a
+        text: 刚赶过去，就没赶上。
+      - id: b
+        text: 不赶过去就无法按时到达。
+      - id: c
+        text: 即使现在赶过去，也来不及。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u31-2
+        role: review
+    explanation: 这里的「たところで」表示让步，否定赶过去的效果；其中的「た」不表示已经赶过去。
+  - id: exercise-u31-revision-choice
+    type: fill_blank
+    prompt: 补全“不论去还是不去，星期五之前都要回复”：行こうが行く＿＿が、金曜日までに返事をしてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - まい
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u31-3
+        role: review
+    explanation: 「行こうが行くまいが」用肯定意向形和否定形式表示无论去还是不去。
+  - id: exercise-reason-revision-purpose
+    type: multiple_choice
+    prompt: 补全“为了让后面的人也能读清楚，把字放大了”：後ろの人にも読める＿＿、字を大きくしました。
+    options:
+      - id: a
+        text: ように
+      - id: b
+        text: ことから
+      - id: c
+        text: の結果
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-1
+        role: review
+    explanation: 「可能形＋ように」表示希望达到的能力或状态，使用「読めるように」。
+  - id: exercise-reason-revision-source
+    type: multiple_choice
+    prompt: 哪句话表示消息来自家人，而不是说话人自己观察后的推测？
+    options:
+      - id: a
+        text: 写真が残っていることから、旅行に行ったと考えられます。
+      - id: b
+        text: 家族によると、旅行に行ったそうです。
+      - id: c
+        text: 旅行に行くために、家族に連絡しました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u27-3
+        role: review
+    explanation: 「によると～そうです」标明来源并转述消息。「ことから」说明判断依据，「ために」表示目的。
+  - id: exercise-reason-revision-connection
+    type: fill_blank
+    prompt: 将「調査に基づいて作った提案」改为「に基づく」直接修饰名词的形式：調査に＿＿提案。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 基づく
+        - もとづく
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-2
+        role: review
+    explanation: 「に基づいて」修饰动作，「に基づく」直接修饰名词。
+  - id: exercise-condition-revision-sequence
+    type: multiple_choice
+    prompt: 去京都之前，建议对方现在预约旅馆，哪句话最合适？
+    options:
+      - id: a
+        text: 京都へ行ったら、今予約してください。
+      - id: b
+        text: 京都へ行くと、予約してください。
+      - id: c
+        text: 京都へ行くなら、今のうちに予約したほうがいいです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-nara
+        role: review
+    explanation: 「なら」承接去京都的打算，所提建议可以先于出行实施。「たら」在这里会把预约安排在抵达之后。
+  - id: exercise-condition-revision-notice
+    type: fill_blank
+    prompt: 补全“日程一确定就立即通知”，使用「次第」：日程が決まり＿＿、お知らせします。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 次第
+        - しだい
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u29-2
+        role: review
+    explanation: ます形去掉「ます」接「次第」，表示一发生就采取后续行动。
+  - id: exercise-condition-revision-regret
+    type: multiple_choice
+    prompt: 「予約しておいてよかった」与「予約しておけばよかった」分别表示什么？
+    options:
+      - id: a
+        text: 庆幸提前预约了／后悔没有提前预约
+      - id: b
+        text: 后悔预约了／庆幸没有预约
+      - id: c
+        text: 提议现在预约／拒绝预约
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u31-1
+        role: review
+    explanation: 「ておいてよかった」肯定实际做过的准备，「ておけばよかった」后悔当时没有做准备。
+  - id: exercise-clause-revision-role
+    type: multiple_choice
+    prompt: “父亲拍的照片”应使用哪个名词短语？
+    options:
+      - id: a
+        text: 父を撮った人
+      - id: b
+        text: 父が撮った写真
+      - id: c
+        text: 父が写っている人
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-1
+        role: review
+    explanation: 「父が撮った」用普通形修饰「写真」，「父が」标记拍摄动作的主语。
+  - id: exercise-clause-revision-question
+    type: fill_blank
+    prompt: 补全“请告诉我照片是什么时候拍的”：写真をいつ撮った＿＿、教えてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - か
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u26-2
+        role: review
+    explanation: 含疑问词「いつ」的间接疑问用普通形加「か」，询问具体时间。
+  - id: exercise-clause-revision-perception
+    type: multiple_choice
+    prompt: 哪句话表示亲眼看见父亲正在拍照？
+    options:
+      - id: a
+        text: 父が写真を撮ったと聞きました。
+      - id: b
+        text: 父が写真を撮ったか聞きました。
+      - id: c
+        text: 父が写真を撮っているのを見ました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u25-1
+        role: review
+    explanation: 「普通形＋のを見た」表示直接看见动作。「と聞いた」表示听说，「か聞いた」表示询问。
+  - id: exercise-clause-revision-register
+    type: fill_blank
+    prompt: 用尊敬表达「ご存じ」补全“知道剧作者的人”：脚本を書いた人をご存じ＿＿方。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - の
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-1
+        role: review
+    explanation: 「ご存じ」是「知っている」的尊敬表达，修饰名词时用「ご存じの方」。

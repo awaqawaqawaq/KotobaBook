@@ -1,0 +1,339 @@
+exercises:
+  - id: exercise-part8-overview-connective
+    type: multiple_choice
+    prompt: 表示看到现场拥挤后采取分流办法，选择合适的接续词：入口が混んでいた。（　）、別の入口を開けた。
+    options:
+      - id: a
+        text: ところが
+      - id: b
+        text: そこで
+      - id: c
+        text: つまり
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u42-1
+        role: review
+    explanation: 「そこで」引出针对前述情况采取的办法；「ところが」表示出乎预期的事实，「つまり」用于解释或概括。
+  - id: exercise-part8-overview-hearsay
+    type: fill_blank
+    prompt: 转述听来的信息“听说星期三是休息日”：水曜日は定休日（　）。填入「だ」和表示传闻的「そうだ」。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - だそうだ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u42-3
+        role: review
+    explanation: 名词接传闻「そうだ」时保留「だ」，组成「定休日だそうだ」。
+  - id: exercise-part8-overview-written
+    type: multiple_choice
+    prompt: “正在考虑恢复服务”适合写成哪一句？
+    options:
+      - id: a
+        text: サービスの再開を検討している。
+      - id: b
+        text: サービスの再開が完了した。
+      - id: c
+        text: サービスを再開した。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u43-1
+        role: review
+    explanation: 「再開を検討している」表示正在研究恢复服务的方案；「完了した」「再開した」都表示已经完成相应行动。
+  - id: exercise-part8-overview-before
+    type: multiple_choice
+    prompt: 「内容を確認したうえで、署名してください」要求怎样做？
+    options:
+      - id: a
+        text: 签字后再核实内容
+      - id: b
+        text: 核实内容后再签字
+      - id: c
+        text: 只核实内容，不签字
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u43-3
+        role: review
+    explanation: 「た形＋うえで」表示先完成前项，再做后项。
+  - id: exercise-u42-revision-connective
+    type: multiple_choice
+    prompt: 叙述开门后发现室内有人，选择合适的接续词：ドアを開けた。（　）、中に先生がいた。
+    options:
+      - id: a
+        text: なお
+      - id: b
+        text: ただし
+      - id: c
+        text: すると
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u42-1
+        role: review
+    explanation: 「すると」用于叙述前一动作之后出现或发现的新情况。
+  - id: exercise-u42-revision-reference
+    type: multiple_choice
+    prompt: 「会議は来週に延期された。そのことを鈴木さんにも伝えてください」中的「そのこと」指什么？
+    options:
+      - id: a
+        text: 铃木先生也参加会议
+      - id: b
+        text: 会议推迟到下周这件事
+      - id: c
+        text: 会议室这个地点
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u42-2
+        role: review
+    explanation: 「そのこと」承接前一句所说的整件事，即会议推迟到下周。
+  - id: exercise-u42-revision-quotation
+    type: multiple_choice
+    prompt: 「姉は『私は明日帰る』と言った」中，引语里的「私」指谁？
+    options:
+      - id: a
+        text: 叙述这句话的人
+      - id: b
+        text: 姐姐
+      - id: c
+        text: 听姐姐说话的人
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u42-3
+        role: review
+    explanation: 直接引语保留原说话人的人称，因此这里的「私」指姐姐。
+  - id: exercise-u42-revision-notice
+    type: multiple_choice
+    prompt: 选择用于规定例外的接续词：どなたでも入れます。（　）、十二歳以下のお子様には保護者の付き添いが必要です。
+    options:
+      - id: a
+        text: つまり
+      - id: b
+        text: それから
+      - id: c
+        text: ただし
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u42-1
+        role: review
+    explanation: 「ただし」为前述一般规定补充限制或例外，这里规定十二岁以下儿童需要监护人陪同。
+  - id: exercise-u43-revision-nominal
+    type: fill_blank
+    prompt: 把「予約を確認する」改成动作名词短语，补全「予約（　）確認」。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - の
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u43-1
+        role: review
+    explanation: 动作对象可以通过「の」连接动作名词，「予約の確認」表示核对预约。
+  - id: exercise-u43-revision-tomonau
+    type: fill_blank
+    prompt: 补全“因设备更新带来的费用”：「設備の更新に（　）費用」。填入「伴う」的正确形式，使用平假名。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ともなう
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u43-2
+        role: review
+    explanation: 修饰名词「費用」时用「に伴う」；后接分句时常用「に伴い」。
+  - id: exercise-u43-revision-tekini
+    type: fill_blank
+    prompt: 请具体说明：「具体的（　）説明してください」。填一个假名。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - に
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u43-1
+        role: review
+    explanation: 「具体的な」修饰名词，「具体的に」修饰动词。这里修饰「説明する」，使用「に」。
+  - id: exercise-u43-revision-clause
+    type: multiple_choice
+    prompt: 「大学のチームは、市が新設した停留所の利用状況を調べた」中，谁新设了站点，谁调查了使用情况？
+    options:
+      - id: a
+        text: 市政府新设，大学团队调查
+      - id: b
+        text: 大学团队新设，市政府调查
+      - id: c
+        text: 两项工作都由市政府完成
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u43-3
+        role: review
+    explanation: 「市が新設した」是修饰「停留所」的名词修饰句；主句「大学のチームは～を調べた」介绍调查者。
+  - id: exercise-u44-revision-qualification
+    type: multiple_choice
+    prompt: 「この案には賛成だ。（　）、費用については再検討が必要だ」中，选择补充保留意见的接续词。
+    options:
+      - id: a
+        text: すなわち
+      - id: b
+        text: もっとも
+      - id: c
+        text: したがって
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u44-2
+        role: review
+    explanation: 「もっとも」接受前述内容后补充限制或保留意见。
+  - id: exercise-u44-revision-claim
+    type: multiple_choice
+    prompt: 将「市長は『来年、調査したい』と話した」转述为书面报告，哪一句保持原意？
+    options:
+      - id: a
+        text: 市長は来年の調査を完了した。
+      - id: b
+        text: 市長は来年調査する意向を示した。
+      - id: c
+        text: 市長は来年の調査結果を発表した。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u44-3
+        role: review
+    explanation: 「意向を示した」表示表达了意愿，与「調査したい」相应；原文没有说调查已经完成或结果已经发表。
+  - id: exercise-u44-revision-inference
+    type: multiple_choice
+    prompt: 「値段が安いからといって、品質が悪いとは限らない」表示什么？
+    options:
+      - id: a
+        text: 只要便宜，质量就差
+      - id: b
+        text: 便宜的东西质量都好
+      - id: c
+        text: 价格便宜，质量未必差
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u44-1
+        role: review
+    explanation: 「からといって～とは限らない」表示不能由前项直接断定后项成立。
+  - id: exercise-u44-revision-summary
+    type: multiple_choice
+    prompt: 「窓口を増やすべきだとの意見もある」中，作者怎样介绍这项主张？
+    options:
+      - id: a
+        text: 报告有人提出增设窗口的意见
+      - id: b
+        text: 宣布窗口已经增设
+      - id: c
+        text: 断言所有人都赞成增设窗口
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u44-3
+        role: review
+    explanation: 「との意見もある」引述一种意见，表示“也有人认为……”。
+  - id: exercise-u45-revision-help
+    type: multiple_choice
+    prompt: “请朋友帮忙完成了搬家”应选哪一句？
+    options:
+      - id: a
+        text: 友達に手を抜いて引っ越した。
+      - id: b
+        text: 友達の手を借りて引っ越した。
+      - id: c
+        text: 友達に顔を出して引っ越した。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u45-1
+        role: review
+    explanation: 「人の手を借りる」表示借助某人的帮助，て形连接后项动作。
+  - id: exercise-u45-revision-collocation
+    type: fill_blank
+    prompt: 表示“喜悦表现在脸上”：「うれしさが顔（　）出ている」。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - に
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u45-1
+        role: review
+    explanation: 感情显露在脸上用「感情が顔に出る」；「地点に顔を出す」表示到某地露面，是另一组搭配。
+  - id: exercise-u45-revision-metaphor
+    type: fill_blank
+    prompt: 补全“像孩子一样笑”：「子どもの（　）笑う」。填入「よう」的正确接续形式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ように
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u45-3
+        role: review
+    explanation: 「名词＋のように」修饰动词；修饰名词时用「のような」。
+  - id: exercise-u45-revision-manner
+    type: multiple_choice
+    prompt: 要表示“花时间仔细讨论”，选择合适的副词：「この問題は（　）話し合いたい」。
+    options:
+      - id: a
+        text: ざっと
+      - id: b
+        text: やっと
+      - id: c
+        text: じっくり
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u45-3
+        role: review
+    explanation: 「じっくり」表示花充分时间仔细进行；「ざっと」表示粗略，「やっと」表示终于或勉强达到。

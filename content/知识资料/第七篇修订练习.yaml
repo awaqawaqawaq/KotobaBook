@@ -1,0 +1,389 @@
+exercises:
+  - id: exercise-part7-overview-permission
+    type: multiple_choice
+    prompt: 希望自己打开窗户，先征求许可。哪句符合意思？
+    options:
+      - id: a
+        text: 窓を開けてもいいですか。
+      - id: b
+        text: 窓を開けていただけますか。
+      - id: c
+        text: 窓を開けましたか。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-1
+        role: review
+    explanation: 「てもいいですか」询问自己的行动是否被允许。
+  - id: exercise-part7-overview-honorific
+    type: multiple_choice
+    prompt: 「私が先生に写真をお送りしました」中，发送照片的人是谁？
+    options:
+      - id: a
+        text: 老师
+      - id: b
+        text: 说话人自己
+      - id: c
+        text: 还没有人发送
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-2
+        role: review
+    explanation: 「お送りする」是己方行为的谦让形式，主语「私が」明确发送者。
+  - id: exercise-part7-overview-topic
+    type: fill_blank
+    prompt: 补全“钥匙由森拿着”（鍵は森さん＿＿持っています）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - が
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-1
+        role: review
+    explanation: 「鍵は」提出宾语话题，「森さんが」标记持有者。
+  - id: exercise-u38-object-topic
+    type: fill_blank
+    prompt: 把「この本を読みました」中的书设为话题，补全「この本＿＿読みました」。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - は
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-1
+        role: review
+    explanation: 宾语话题化时，「を」通常由「は」替换。
+  - id: exercise-u38-focus-construction
+    type: multiple_choice
+    prompt: 要突出“森负责的是接待”，哪句话合适？
+    options:
+      - id: a
+        text: 森さんを担当するのは受付です。
+      - id: b
+        text: 森さんは担当するが受付です。
+      - id: c
+        text: 森さんが担当するのは受付です。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-1
+        role: review
+    explanation: 「森さんが担当するの」名词化动作，后接「は受付です」说明负责的工作。
+  - id: exercise-u38-particle-preserve
+    type: fill_blank
+    prompt: 保留目的地关系并对照两个城市，补全「京都＿＿行きましたが、奈良＿＿行っていません」。两处填同一形式，只写一次。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - には
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-2
+        role: review
+    explanation: 目的地的「に」保留，后接「は」形成对照。
+  - id: exercise-u38-scope-contrast
+    type: multiple_choice
+    prompt: 哪句明确表达“只有上午能去”？
+    options:
+      - id: a
+        text: 午前は行けます。
+      - id: b
+        text: 午前だけ行けます。
+      - id: c
+        text: 午前も行けます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-2
+        role: review
+    explanation: 「だけ」明确限定范围；「は」主要提出话题或对照。
+  - id: exercise-u38-everyone-form
+    type: fill_blank
+    prompt: 用「誰もが」的句型补全“每个人都在等”（誰も＿＿待っています）。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - が
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-2
+        role: review
+    explanation: 「誰もが」与肯定形式搭配，表示人人。
+  - id: exercise-u39-contraction-preparation
+    type: multiple_choice
+    prompt: 「予約しといたよ」展开后是哪一种形式？
+    options:
+      - id: a
+        text: 予約していたよ。
+      - id: b
+        text: 予約しておいたよ。
+      - id: c
+        text: 予約してしまったよ。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u39-2
+        role: review
+    explanation: 「しといた」由「しておいた」缩约而来，保留预先完成某事的含义。
+  - id: exercise-u39-memory-question
+    type: multiple_choice
+    prompt: 想确认自己之前知道、现在记不清的集合时间，哪一句最合适？
+    options:
+      - id: a
+        text: 明日の集合は何時かも。
+      - id: b
+        text: 明日の集合は何時だぞ。
+      - id: c
+        text: 明日の集合は何時だったっけ。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u39-1
+        role: review
+    explanation: 「っけ」用于回想原本知道的信息。「明日の集合は何時だったっけ」询问明天的安排，だった不表示集合已经结束。
+  - id: exercise-u39-quote-noun
+    type: fill_blank
+    prompt: 用「って」转述「明日は休みだ」。填入一个假名：明日は休み＿って。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - だ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u39-2
+        role: review
+    explanation: 引用名词谓语时保留普通形的「だ」：「休みだって」表示听说休息。
+  - id: exercise-u39-jyan-positive
+    type: multiple_choice
+    prompt: 「その服、いいじゃん」中的「じゃん」表达什么？
+    options:
+      - id: a
+        text: 那件衣服挺不错嘛。
+      - id: b
+        text: 那件衣服不好。
+      - id: c
+        text: 那件衣服不能穿。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u39-2
+        role: review
+    explanation: 「いいじゃん」用于赞赏或表示发现，肯定衣服不错；这里没有否定「いい」。
+  - id: exercise-u39-prohibition-contraction
+    type: multiple_choice
+    prompt: 「ここで遊んじゃいけない」的完整形式是哪一句？
+    options:
+      - id: a
+        text: ここで遊んでしまわない。
+      - id: b
+        text: ここで遊んではいけない。
+      - id: c
+        text: ここで遊んでおかない。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u39-2
+        role: review
+    explanation: 「遊んではいけない」中的「では」缩约为「じゃ」，构成禁止表达。
+  - id: exercise-u40-form-masu
+    type: fill_blank
+    prompt: 将「いらっしゃる」变为ます形，用假名填写整个词。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - いらっしゃいます
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-1
+        role: review
+    explanation: 「いらっしゃる」接ます时，る变为い，构成「いらっしゃいます」。
+  - id: exercise-u40-self-explanation
+    type: multiple_choice
+    prompt: 要礼貌地表示“我向老师作说明”，选择适合的表达。
+    options:
+      - id: a
+        text: 先生にご説明いただきます。
+      - id: b
+        text: 先生にご説明します。
+      - id: c
+        text: 先生が説明なさいます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-2
+        role: review
+    explanation: 「ご説明します」谦称自己一方向老师作说明。「ご説明いただきます」表示接受老师的说明。
+  - id: exercise-u40-uchi-soto
+    type: multiple_choice
+    prompt: 公司前台向外部客户说明本公司的山田科长正在外出，哪一句符合本课的内外关系用法？
+    options:
+      - id: a
+        text: 山田はただいま外出しております。
+      - id: b
+        text: 山田様はただいま外出なさっています。
+      - id: c
+        text: 山田課長様はただいまいらっしゃいません。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-3
+        role: review
+    explanation: 对外说明己方人员的状态时，通常省去敬称，并使用「外出しております」等郑重形式。
+  - id: exercise-u40-ukagau-information
+    type: multiple_choice
+    prompt: 「水曜はお休みだと伺いました」中的「伺いました」表示什么？
+    options:
+      - id: a
+        text: 到某处拜访。
+      - id: b
+        text: 向对方作了说明。
+      - id: c
+        text: 从对方那里听说。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-2
+        role: review
+    explanation: 「消息内容＋と伺う」表示听说该消息；「地点に伺う」才表示前去拜访。
+  - id: exercise-u40-listener-level
+    type: multiple_choice
+    prompt: 「先生はもうお帰りになったよ」使用了哪一种组合？
+    options:
+      - id: a
+        text: 对老师的谦让语，句末使用礼貌体。
+      - id: b
+        text: 对老师的尊敬语，句末使用普通体。
+      - id: c
+        text: 只使用了礼貌体，没有尊敬语。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-1
+        role: review
+    explanation: 「お帰りになる」尊敬地描述老师的动作，句末「なったよ」采用普通体，可用于和熟人交谈。
+  - id: exercise-u41-request-permission
+    type: multiple_choice
+    prompt: 请选择“请求允许自己拍摄”的礼貌表达。
+    options:
+      - id: a
+        text: 撮影していただけますか。
+      - id: b
+        text: 撮影しましょうか。
+      - id: c
+        text: 撮影してもよろしいでしょうか。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-1
+        role: review
+    explanation: 「てもよろしいでしょうか」征求允许自己做某事；「ていただけますか」请求对方行动。
+  - id: exercise-u41-kaneru-form
+    type: fill_blank
+    prompt: 用「応じる」接「かねます」表示难以满足要求。只填入かねます前的假名：ご要望には＿＿かねます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - おうじ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-2
+        role: review
+    explanation: 一段动词「応じる」去る，得到「応じ」，接「かねます」构成「応じかねます」。
+  - id: exercise-u41-condition-agent
+    type: multiple_choice
+    prompt: 供货方希望客户允许自己分两次交货，哪一种条件表达合适？
+    options:
+      - id: a
+        text: 二回に分けていただければ
+      - id: b
+        text: 二回に分けさせていただければ
+      - id: c
+        text: 二回に分けてくだされば
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-1
+        role: review
+    explanation: 「分けさせていただければ」使用使役形，表示如果能获得许可由自己分批；「分けていただければ」请求对方来分。
+  - id: exercise-u41-confirmation
+    type: multiple_choice
+    prompt: 确认双方是否约定“资料由我方印刷”，哪一句直接请求确认这一安排？
+    options:
+      - id: a
+        text: 資料はこちらで印刷するということでよろしいでしょうか。
+      - id: b
+        text: 資料はこちらで印刷していただけますか。
+      - id: c
+        text: 資料はこちらで印刷しかねます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-3
+        role: review
+    explanation: 「普通形＋ということでよろしいでしょうか」请求对方确认自己对安排的理解。
+  - id: exercise-u41-limited-judgment
+    type: multiple_choice
+    prompt: 「全員が賛成しているとは言い切れません」表达什么判断？
+    options:
+      - id: a
+        text: 可以断言所有人都反对。
+      - id: b
+        text: 还不能断言所有人都赞成。
+      - id: c
+        text: 所有人已经明确表示赞成。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-2
+        role: review
+    explanation: 「とは言い切れない」否定能够断言，表示无法确定全员赞成，没有断言所有人都反对。

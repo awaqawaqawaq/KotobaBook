@@ -1,0 +1,267 @@
+grammarPoints:
+  - id: grammar-u08-1
+    pattern: 数字＋助数词
+    meanings:
+      - 说明数的对象和份量
+    connection:
+      - 数量＋の＋名词／名词を＋数量＋动词
+    explanation: 助数词与数字组合，表示人或物的数量。常用结构包括「数量＋の＋名词」和「名词＋を＋数量＋动词」。
+  - id: grammar-u08-2
+    pattern: 日期／时刻／时长
+    meanings:
+      - 确定日历上的一天、钟点或持续多久
+    connection:
+      - 日期＋に；数量＋時間
+    explanation: 具体日期和时刻后常接「に」。持续时间直接修饰动词，如「二時間待つ」；小时数使用「時間」。
+  - id: grammar-u08-3
+    pattern: 間／間に・まで／までに・ずつ／当たり
+    meanings:
+      - 区别持续、期限和实际分配
+    connection:
+      - 区间、终点或数量后接相应形式
+    explanation: 「間」表示某状态持续的期间，「間に」表示某事在该期间发生。「まで」表示持续的终点，「までに」表示完成期限。「ずつ」表示等量分配或反复。
+  - id: grammar-u09-1
+    pattern: ～が始まる／～を始める
+    meanings:
+      - 选取变化或造成变化的动作
+    connection:
+      - 变化对象＋が＋自动词；操作对象＋を＋他动词
+    explanation: 自动词表示事物发生的动作或变化，变化的对象通常用「が」标记。他动词表示对对象实施动作，宾语通常用「を」标记。
+  - id: grammar-u09-2
+    pattern: 開く／開ける・ている／てある
+    meanings:
+      - 变化是否已发生、留下什么状态
+    connection:
+      - 自动词て形＋いる；他动词て形＋ある
+    explanation: 「開いている」表示打开后保持的状态。「開けてある」表示有人有意打开后留下的状态。「開けておく」表示提前打开或保持打开。
+  - id: grammar-u09-3
+    pattern: ～く／～になる・～く／～にする・させる
+    meanings:
+      - 事物变化、主动改变、促使他人行动
+    connection:
+      - 性质＋なる／する；动词使役形
+    explanation: い形容词使用「～くなる／～くする」，な形容词和名词使用「～になる／～にする」。「なる」表示变化，「する」表示主动改变。使役形表示让某人行动。
+  - id: grammar-u10-1
+    pattern: より／ほう／ほど／一番／最も
+    meanings:
+      - 读清两方或全组的比较关系
+    connection:
+      - 基准＋より；基准＋ほど＋否定；范围＋で
+    explanation: 「AよりBのほうが～」表示B比A更……。「AはBほど～ない」表示A不如B……。比较范围可用「～の中で」表示。
+  - id: grammar-u10-2
+    pattern: くらい／ほど／すぎる
+    meanings:
+      - 近似量、具体程度和超限评价
+    connection:
+      - 数量或普通形＋くらい；形容词词干或动词连用形＋すぎる
+    explanation: 数量后接「くらい／ほど」表示约数；动词普通形后接「ほど」可表示程度。「すぎる」接动词ます形去掉ます后的部分或形容词词干，表示程度过高。
+  - id: grammar-u10-3
+    pattern: 少なくとも／せいぜい／も／しか
+    meanings:
+      - 区别上下限与实际人数评价
+    connection:
+      - 数量前的限定与数量后的助词
+    explanation: 「少なくとも」表示至少，「せいぜい」表示估计的上限。数量后接「も」可强调数量多，接「しか～ない」常强调数量少。
+examples:
+  - id: example-u08-1
+    segments:
+      - text: 傘
+        ruby: かさ
+      - text: を
+      - text: 一本
+        ruby: いっぽん
+      - text: 、
+      - text: 切符
+        ruby: きっぷ
+      - text: を
+      - text: 二枚
+        ruby: にまい
+      - text: 買
+        ruby: か
+      - text: いました。
+    translation: 买了一把伞和两张票。
+    grammarIds:
+      - grammar-u08-1
+    explanation: ""
+  - id: example-u08-2
+    segments:
+      - text: 来月
+        ruby: らいげつ
+      - text: の
+      - text: 一日
+        ruby: ついたち
+      - text: に、
+      - text: 一日
+        ruby: いちにち
+      - text: だけ
+      - text: 休
+        ruby: やす
+      - text: みます。
+    translation: 下月一号只休息一天。
+    explanation: 日期「一日」读ついたち，时长「一日」读いちにち。
+    grammarIds:
+      - grammar-u08-2
+  - id: example-u08-3
+    segments:
+      - text: 昼休
+        ruby: ひるやす
+      - text: みの
+      - text: 間
+        ruby: あいだ
+      - text: に、
+      - text: 申込書
+        ruby: もうしこみしょ
+      - text: を
+      - text: 出
+        ruby: だ
+      - text: しました。
+    translation: 我在午休期间交了申请表。
+    explanation: 「申込書」表示申请表。「出す」可表示提交，礼貌体过去式为「出しました」。
+    grammarIds:
+      - grammar-u08-3
+  - id: example-u09-4
+    segments:
+      - text: 会議
+        ruby: かいぎ
+      - text: が
+      - text: 始
+        ruby: はじ
+      - text: まったので、
+      - text: 部屋
+        ruby: へや
+      - text: が
+      - text: 静
+        ruby: しず
+      - text: かになった。
+    translation: 因为会议开始了，房间里安静了下来。
+    grammarIds:
+      - grammar-u09-1
+    explanation: ""
+  - id: example-u09-5
+    segments:
+      - text: 明日
+        ruby: あした
+      - text: は
+      - text: 暑
+        ruby: あつ
+      - text: くなるので、
+      - text: 窓
+        ruby: まど
+      - text: を
+      - text: 少
+        ruby: すこ
+      - text: し
+      - text: 開
+        ruby: あ
+      - text: けておきます。
+    translation: 明天会热，我先把窗户开一点。
+    explanation: 「ておく」表示提前做好准备，礼貌形式为「ておきます」。
+    grammarIds:
+      - grammar-u09-2
+  - id: example-u10-6
+    segments:
+      - text: バスより
+      - text: 電車
+        ruby: でんしゃ
+      - text: のほうが
+      - text: 速
+        ruby: はや
+      - text: いです。
+    translation: 坐电车比坐公交快。
+    grammarIds:
+      - grammar-u10-1
+    explanation: ""
+  - id: example-u10-7
+    segments:
+      - text: もう
+      - text: 少
+        ruby: すこ
+      - text: し
+      - text: 大
+        ruby: おお
+      - text: きい
+      - text: 字
+        ruby: じ
+      - text: にできますか。
+      - text: 今
+        ruby: いま
+      - text: の字は
+      - text: 小
+        ruby: ちい
+      - text: さすぎて
+      - text: 読
+        ruby: よ
+      - text: めません。
+    translation: 能把字再放大一点吗？现在字太小，读不了。
+    explanation: 「名词＋にする」表示调整为某种状态，可能形式为「名词＋にできる」。「にできますか」可以礼貌地请求调整。
+    grammarIds:
+      - grammar-u10-2
+exercises:
+  - id: exercise-u08
+    type: multiple_choice
+    prompt: 「受付は四時までです。三時半までにお越しください」。お越しください是请来。按通知几点来符合要求？
+    options:
+      - id: a
+        text: 三点二十分
+      - id: b
+        text: 三点四十分
+      - id: c
+        text: 四点整
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-3
+        role: review
+    explanation: 「までに」表示完成期限，要求最迟三点半到；「四時まで」表示接待持续到四点。
+  - id: exercise-u09
+    type: multiple_choice
+    prompt: 看见门已经开着，但不知道谁开的。哪句话只描述你看到的状态？
+    options:
+      - id: a
+        text: ドアを開けさせた。
+      - id: b
+        text: ドアが開いていた。
+      - id: c
+        text: ドアを開けておいた。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-2
+        role: review
+    explanation: 「開いていた」是「開いている」的过去式，表示当时门开着。「開けておいた」表示事先开了门。
+  - id: exercise-u10
+    type: multiple_choice
+    prompt: 对方说「少なくとも二時間はかかります」。哪项与原话相容？
+    options:
+      - id: a
+        text: 一定恰好两小时
+      - id: b
+        text: 最多两小时
+      - id: c
+        text: 也可能需要三小时
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-3
+        role: review
+    explanation: 至少两小时（少なくとも二時間）规定下限，三小时也符合这个估计。
+  - id: exercise-world-route-allocation
+    type: multiple_choice
+    prompt: 观察会结束后，哪一项可登记为当天实际发生的事？
+    options:
+      - { id: a, text: 二十四人由南门入园，每人各借了一台望远镜。 }
+      - { id: b, text: 二十一名参加者分成三队，共领二十一张地图、借三台望远镜。 }
+      - { id: c, text: 九点二十分已到齐二十一人，按四人一队出发。 }
+    grading: { mode: exact, acceptedAnswers: [ b ] }
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-u08-1, role: review }
+    explanation: 二十人按时签到，一人迟到后随队出发。地图每人一张，望远镜每队一台，共发二十一张地图、借出三台望远镜。

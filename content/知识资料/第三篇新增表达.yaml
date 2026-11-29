@@ -1,0 +1,497 @@
+grammarPoints:
+  - id: grammar-u11-1
+    pattern: ～て／～てから
+    meanings:
+      - 连接动作或规定先后
+    connection:
+      - 动词て形；て形＋から
+    explanation: て形连接动作或状态，てから明确前一动作完成后再做后一动作。时态由句末谓语和时间词表达。
+  - id: grammar-u11-2
+    pattern: ながら／つつ／たり～たり
+    meanings:
+      - 区分并行、让步与举例
+    connection:
+      - ます前的形式＋ながら・つつ；た形＋り
+    explanation: ながら、つつ可表示同时进行，也有让步用法。たり列举代表性活动或反复交替的变化，不规定顺序。
+  - id: grammar-u11-3
+    pattern: ないで／なくて／连用中止
+    meanings:
+      - 说明未做而做、缺少的原因或衔接步骤
+    connection:
+      - ない形＋で；否定なくて；动词连用形＋逗号
+    explanation: ないで表示未做前一动作而做后一动作，なくて常连接否定原因与结果。书面连用形也可连接分句。
+  - id: grammar-u12-1
+    pattern: ～ている／～ていた
+    meanings:
+      - 观察进行、习惯或前一次变化留下的状态
+    connection:
+      - 动词て形＋いる／いた
+    explanation: ている随动词与语境表示进行、结果状态或习惯。ていた描述过去某时的进行或状态。
+  - id: grammar-u12-2
+    pattern: ～てある／～ておく
+    meanings:
+      - 观察已有安排或事先处理、维持原状
+    connection:
+      - 他动词て形＋ある；动词て形＋おく
+    explanation: ておく表示预先做或暂时保持，てある表示有意做过某事后保留的状态。
+  - id: grammar-u12-3
+    pattern: ～てしまう／ちゃう／じゃう
+    meanings:
+      - 动作完成及随情境出现的态度
+    connection:
+      - て形＋しまう；て／で的口语缩约
+    explanation: てしまう可强调完成，也可表达遗憾或意外。ちゃう、じゃう分别是てしまう、でしまう的口语缩约。
+  - id: grammar-u13-1
+    pattern: ～始める／～出す／～続ける／～終わる／～切る
+    meanings:
+      - 标出开始、持续和不同的终点
+    connection:
+      - 动词ます前的形式＋后项动词
+    explanation: 始める表示开始，出す常表示动作或声音开始出现，続ける表示持续，終わる表示完成，切る强调全部做完。
+  - id: grammar-u13-2
+    pattern: ～ところ／～かける
+    meanings:
+      - 定位眼前阶段或未完成的开端
+    connection:
+      - 辞书形、ている、た形＋ところ；连用形＋かける
+    explanation: 辞书形、ている、た形接ところ，分别表示正要做、正在做、刚做完。かける表示刚开始、未完成或接近发生。
+  - id: grammar-u13-3
+    pattern: ～たばかり／～たとたん／～最中に
+    meanings:
+      - 区分主观的近、紧接和进行期间
+    connection:
+      - た形＋ばかり・とたん；名词の或ている＋最中に
+    explanation: たばかり表示说话人认为发生不久，たとたん表示紧接发生的情况，最中に表示正在某项活动中。
+  - id: grammar-u14-1
+    pattern: ～ていく／～てくる・ようになる
+    meanings:
+      - 动作的来去方向、变化过程、能力与习惯的变化
+    connection:
+      - 动词て形＋くる／いく
+      - 动词辞书形、可能形式或ない形＋ようになる
+    explanation: 「てくる／ていく」表示移动方向，也表示变化向某一时刻发展或从某一时刻继续发展。「ようになる」表示能力、习惯或状态发生变化；能力变化使用「読めるようになる」等可能形式。
+  - id: grammar-u14-2
+    pattern: ～うちに／～ておく
+    meanings:
+      - 趁某种状态持续时做事、过程中出现变化、提前准备与保持状态
+    connection:
+      - 动词辞书形／ている形／ない形＋うちに
+      - い形容词＋うちに；な形容词词干＋な＋うちに；名词＋の＋うちに
+      - 动词て形＋おく
+    explanation: 「うちに」表示趁某种状态持续时做事，或在持续过程中发生变化。「ておく」表示为后续需要事先做某事，也表示暂时保持状态；口语中「ておく／でおく」常缩约为「とく／どく」。
+  - id: grammar-u14-3
+    pattern: につれて／とともに／に伴って
+    meanings:
+      - 两项变化相伴发展、共同进行、同时发生及相应调整
+    connection:
+      - 动词辞书形／变化名词＋につれて
+      - 人物名词＋とともに；动词辞书形／事件名词＋とともに
+      - 动词辞书形／名词＋に伴って；修饰名词用「に伴う」
+    explanation: 「につれて」连接逐渐发展的变化。「とともに」可以表示共同进行、同时发生或伴随变化。「に伴って」常用于通知、新闻和报告，说明伴随某项变化发生的事情或采取的措施。
+  - id: grammar-u15-1
+    pattern: ～てみる／～たことがある
+    meanings:
+      - 试行与过往经历
+    connection:
+      - て形＋みる；过去普通形＋ことがある
+    explanation: てみる表示尝试实行，たことがある表示过去有过某种经历，两者可以组合成てみたことがある。
+  - id: grammar-u15-2
+    pattern: ～こともある／ことが多い／ようにしている
+    meanings:
+      - 频率、常态与着意实行的区别
+    connection:
+      - 非过去普通形＋ことがある；动词＋ようにする
+    explanation: 非过去形式接ことがある表示偶尔发生，ことが多い表示经常发生。ようにしている表示有意识地保持或避免某种做法。
+  - id: grammar-u15-3
+    pattern: ～がち／～気味
+    meanings:
+      - 区分反复倾向与眼前轻微状态
+    connection:
+      - 名词或动词连用形＋がち・気味
+    explanation: がち表示容易出现的倾向，気味表示轻微状态。两者都可接部分名词和动词ます形去掉ます的形式。
+  - id: grammar-u16-1
+    pattern: ～直す／～続ける／～終える
+    meanings:
+      - 重做、持续或完成同一动作
+    connection:
+      - 动词连用形＋后项
+    explanation: 复合动词常以前一动词ます形去掉ます后接后一动词，活用由后项决定。直す表示重做，続ける表示持续，終える表示完成。
+  - id: grammar-u16-2
+    pattern: ～込む
+    meanings:
+      - 读出空间方向、深度或词汇化的意义
+    connection:
+      - 动词连用形＋込む
+    explanation: 込む可以表示进入、深入或充分进行。読み込む、思い込む等还具有固定词义，需要结合搭配学习。
+  - id: grammar-u16-3
+    pattern: ～合う／～抜く／～切る
+    meanings:
+      - 相互关系、坚持到底及资源耗尽
+    connection:
+      - 连用形＋合う・抜く・切る
+    explanation: 合う常表示相互或共同活动，抜く强调坚持或充分进行，切る常表示全部完成或耗尽，也有言い切る等固定用法。
+examples:
+  - id: example-u11-1
+    segments:
+      - text: 本
+        ruby: ほん
+      - text: を
+      - text: 閉
+        ruby: と
+      - text: じて、
+      - text: 窓
+        ruby: まど
+      - text: を
+      - text: 開
+        ruby: あ
+      - text: けた。
+    translation: 合上书，打开了窗。
+    explanation: 「閉じる」的て形为「閉じて」。て形连接动作，句末「開けた」采用过去形式。
+    grammarIds:
+      - grammar-u11-1
+  - id: example-u11-2
+    segments:
+      - text: 音楽
+        ruby: おんがく
+      - text: を
+      - text: 聞
+        ruby: き
+      - text: きながら、
+      - text: 夕飯
+        ruby: ゆうはん
+      - text: を
+      - text: 作
+        ruby: つく
+      - text: った。
+    translation: 边听音乐边做晚饭。
+    explanation: 「聞きます」去掉「ます」后接「ながら」，表示伴随做饭而进行的活动，两个动作由同一个人完成。
+    grammarIds:
+      - grammar-u11-2
+  - id: example-u12-3
+    segments:
+      - text: 今
+        ruby: いま
+      - text: 、
+      - text: 手紙
+        ruby: てがみ
+      - text: を
+      - text: 書
+        ruby: か
+      - text: いています。
+      - text: 封筒
+        ruby: ふうとう
+      - text: にはもう
+      - text: 名前
+        ruby: なまえ
+      - text: が
+      - text: 書
+        ruby: か
+      - text: いてあります。
+    translation: 我正在写信。信封上已经写好了姓名。
+    explanation: 「書いている」描述书写的过程，「書いてある」描述有意写好后保留的状态。
+    grammarIds:
+      - grammar-u12-1
+      - grammar-u12-2
+  - id: example-u12-4
+    segments:
+      - text: 今日
+        ruby: きょう
+      - text: のうちに
+      - text: 全部
+        ruby: ぜんぶ
+      - text: 読
+        ruby: よ
+      - text: んでしまおう。
+    translation: 趁今天把它全读完吧。
+    explanation: 「しまう」的意志形为「しまおう」。「読んでしまおう」表示打算或建议把阅读全部完成。
+    grammarIds:
+      - grammar-u12-3
+  - id: example-u13-5
+    segments:
+      - text: 途中
+        ruby: とちゅう
+      - text: で
+      - text: 何度
+        ruby: なんど
+      - text: も
+      - text: 休
+        ruby: やす
+      - text: んだけれど、
+      - text: 最後
+        ruby: さいご
+      - text: まで
+      - text: 歩
+        ruby: ある
+      - text: き
+      - text: 切
+        ruby: き
+      - text: った。
+    translation: 中间歇了好几次，还是把全程走完了。
+    explanation: 「歩き切る」强调走完全程。过去形式为「歩き切った」，途中有过休息也可使用。
+    grammarIds:
+      - grammar-u13-1
+  - id: example-u13-6
+    segments:
+      - text: 去年
+        ruby: きょねん
+      - text: 引
+        ruby: ひ
+      - text: っ
+      - text: 越
+        ruby: こ
+      - text: してきたばかりで、この
+      - text: 町
+        ruby: まち
+      - text: の
+      - text: 祭
+        ruby: まつ
+      - text: りは
+      - text: 初
+        ruby: はじ
+      - text: めてです。
+    translation: 我是去年才搬来的，第一次参加这个镇的庆典。
+    explanation: 「たばかり」采用说话人的时间判断，可以与「去年」等时间词搭配，不限于刚刚发生的几分钟。
+    grammarIds:
+      - grammar-u13-3
+  - id: example-u14-7
+    segments:
+      - text: 前
+        ruby: まえ
+      - text: は
+      - text: 読
+        ruby: よ
+      - text: めなかった
+      - text: 字
+        ruby: じ
+      - text: が、
+      - text: 少
+        ruby: すこ
+      - text: しずつ読めるようになってきました。
+    translation: 以前认不出的字，现在渐渐能读出来了。
+    explanation: 可能形式「読める」接「ようになる」表示能力变化，再接「てきた」表示这种变化逐渐发展到现在。
+    grammarIds:
+      - grammar-u14-1
+  - id: example-u14-8
+    segments:
+      - text: 駅
+        ruby: えき
+      - text: に
+      - text: 近
+        ruby: ちか
+      - text: づくにつれて、
+      - text: 人通
+        ruby: ひとどお
+      - text: りが
+      - text: 増
+        ruby: ふ
+      - text: えてきた。
+    translation: 越靠近车站，路上的行人越多了。
+    explanation: 「につれて」连接前后逐步发展的变化，接在动词辞书形「近づく」后。
+    grammarIds:
+      - grammar-u14-3
+  - id: example-u15-9
+    segments:
+      - text: この
+      - text: 靴
+        ruby: くつ
+      - text: を
+      - text: 履
+        ruby: は
+      - text: いてみてもいいですか。
+    translation: 我可以试穿一下这双鞋吗？
+    explanation: 「履いてみる」的て形为「履いてみて」，再接「もいいですか」，组成试穿的许可问句。
+    grammarIds:
+      - grammar-u15-1
+  - id: example-u15-10
+    segments:
+      - text: 最近
+        ruby: さいきん
+      - text: は
+      - text: 座
+        ruby: すわ
+      - text: ってばかりで、
+      - text: 運動不足
+        ruby: うんどうぶそく
+      - text: 気味
+        ruby: ぎみ
+      - text: です。
+    translation: 最近老是坐着，有点缺乏运动。
+    explanation: 「気味」在这里读作「ぎみ」，接名词「運動不足」表示有些运动不足。
+    grammarIds:
+      - grammar-u15-3
+  - id: example-u16-11
+    segments:
+      - text: 住所
+        ruby: じゅうしょ
+      - text: を
+      - text: 間違
+        ruby: まちが
+      - text: えたので、
+      - text: 封筒
+        ruby: ふうとう
+      - text: を
+      - text: 書
+        ruby: か
+      - text: き
+      - text: 直
+        ruby: なお
+      - text: しました。
+    translation: 地址写错了，所以重新写了信封。
+    explanation: 「書き直す」按后项「直す」的五段规则变化，礼貌过去形式为「書き直しました」。
+    grammarIds:
+      - grammar-u16-1
+  - id: example-u16-12
+    segments:
+      - text: 納得
+        ruby: なっとく
+      - text: できるまで
+      - text: 二人
+        ruby: ふたり
+      - text: で
+      - text: 話
+        ruby: はな
+      - text: し
+      - text: 合
+        ruby: あ
+      - text: った。
+    translation: 两个人一直商量到都能接受为止。
+    explanation: 「話し合う」表示讨论，「納得できるまで」表示讨论持续到能够接受为止。
+    grammarIds:
+      - grammar-u16-3
+exercises:
+  - id: exercise-u11
+    type: multiple_choice
+    prompt: 「説明を読んでから送信してください」。哪种做法符合指示？
+    options:
+      - id: a
+        text: 边发送边读
+      - id: b
+        text: 只在发送失败后读
+      - id: c
+        text: 读完说明再发送
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u11-1
+        role: review
+    explanation: 「てから」明确前一动作完成后再进行后一动作。
+  - id: exercise-u12
+    type: multiple_choice
+    prompt: 「昨日伺ったときには、もう玄関に靴が並べてありました」。其中「伺った」表示到访，「玄関」是门厅。哪项有根据？
+    options:
+      - id: a
+        text: 说话人看见了摆鞋的全过程
+      - id: b
+        text: 到访时鞋已经摆好
+      - id: c
+        text: 到访之后鞋才摆好
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u12-2
+        role: review
+    explanation: 「並べてありました」描述过去到访时已经摆好的状态。
+  - id: exercise-u13
+    type: multiple_choice
+    prompt: 同事回复「資料を作っているところです」。你能向别人确认什么？
+    options:
+      - id: a
+        text: 资料已可分发
+      - id: b
+        text: 资料正在制作
+      - id: c
+        text: 同事尚未开始
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u13-2
+        role: review
+    explanation: 「ているところ」表示动作正在进行。
+  - id: exercise-u14
+    type: multiple_choice
+    prompt: 将「移転に伴って費用が発生します」改为名词短语“搬迁产生的费用”，应选哪一项？
+    options:
+      - id: a
+        text: 移転に伴って費用
+      - id: b
+        text: 移転に伴い費用
+      - id: c
+        text: 移転に伴う費用
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u14-3
+        role: review
+    explanation: 修饰名词「費用」使用「に伴う」；「に伴って／に伴い」用于连接后面的分句。
+  - id: exercise-u15
+    type: multiple_choice
+    prompt: 「一人で昼ご飯を食べることもあります」。能推出什么？
+    options:
+      - id: a
+        text: 有时独自吃午饭
+      - id: b
+        text: 从不独自吃饭
+      - id: c
+        text: 每次都独自吃饭
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-2
+        role: review
+    explanation: 非过去形式「食べる」接「こともある」，表示也有独自吃午饭的时候。
+  - id: exercise-u16
+    type: multiple_choice
+    prompt: 「内容を確認してから申請書を書き直した」。能确定哪一项？
+    options:
+      - id: a
+        text: 从来没有写过申请
+      - id: b
+        text: 写过之后又重写了
+      - id: c
+        text: 已经用完了申请表
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u16-1
+        role: review
+    explanation: 「直す」接在「書きます」去掉「ます」的形式后，构成表示重写的「書き直す」。
+  - id: exercise-time-playback
+    type: multiple_choice
+    prompt: 「字幕を直してから、最初の一分だけ再生してみました。全編の確認はこれからです」。放映前，下一班应当接手哪项工作？
+    options:
+      - id: a
+        text: 等字幕开始修改后再试播第一分钟。
+      - id: b
+        text: 从头到尾检查整段片子。
+      - id: c
+        text: 宣布整段片子的字幕和播放效果已全部确认。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u15-1
+        role: review
+      - kind: grammar
+        id: grammar-u11-1
+        role: review
+    explanation: 「最初の一分だけ」限定试播范围，「全編の確認はこれから」表示整段的检查尚未进行。

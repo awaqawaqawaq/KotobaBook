@@ -1,0 +1,647 @@
+grammarPoints:
+  - id: grammar-u24-1
+    pattern: 普通形＋名词
+    meanings:
+      - 用动作或状态说明人和事物
+    connection:
+      - 动词、い形容词普通形直接接名词；な形容词接な，名词接の
+    explanation: 动词从句直接放在名词前，不加「の」。例如「父が買った本」表示父亲买的书，从句主语用「が」，被修饰的名词按主句需要搭配助词。
+  - id: grammar-u24-2
+    pattern: 从句主语が／の
+    meanings:
+      - 名词修饰从句中的主语标记
+    connection:
+      - 从句主语＋が／の＋谓语＋名词
+    explanation: 名词修饰从句里的主语「が」常可换成「の」，如「私が買った本／私の買った本」。表示所有关系的「私の本」则由名词直接修饰名词。
+  - id: grammar-u24-3
+    pattern: 从句＋关系名词
+    meanings:
+      - 说明声音、气味、原因等的内容
+    connection:
+      - 普通形＋音／匂い／理由等名词
+    explanation: 「パンを焼く匂い」表示烤面包的气味。此类从句说明声音、气味或理由所涉及的内容，不一定能把后面的名词还原成从句的主语或宾语。
+  - id: grammar-u25-1
+    pattern: のが／のを／のは
+    meanings:
+      - 将动作或状态名词化
+    connection:
+      - 普通形＋の＋が／を／は；名词和な形容词用な
+    explanation: 「の」使动作或状态能够充当主语、宾语或话题。例如「泳ぐのが好き」「歌うのを聞く」「来たのは田中さんだ」。
+  - id: grammar-u25-2
+    pattern: こと／ということ
+    meanings:
+      - 将事项、决定和消息作为名词成分
+    connection:
+      - 普通形＋こと；普通形＋ということ
+    explanation: 「こと」用于谈论事项或抽象内容，如「毎日練習することが大切だ」。「ということ」概括或引用内容，如「会場が変わったということを伝える」。
+  - id: grammar-u25-3
+    pattern: もの／ところ／ため／よう
+    meanings:
+      - 表示对象、阶段、原因目的或相似性
+    connection:
+      - 动词普通形＋形式名词；具体接续依表达确定
+    explanation: 形式名词与前面的从句组成固定或常用表达。「食べるもの」表示吃的东西，「食べているところ」表示正在吃，「行くため」表示目的，「夢のようだ」表示相似。
+  - id: grammar-u26-1
+    pattern: と言う／と思う／って／という
+    meanings:
+      - 引用发言、想法和名称
+    connection:
+      - 普通形＋と；名词和な形容词保留だ；名称＋という＋名词
+    explanation: 「と言う」转述发言，「と思う」表达判断。「って」常用于口语引用或提出话题。「という」可连接名称与类别，如「京都という町」。
+  - id: grammar-u26-2
+    pattern: 疑问词＋か／～かどうか
+    meanings:
+      - 将具体问题或是否问题放入句子
+    connection:
+      - 疑问词＋普通形＋か；普通形＋かどうか；名词和な形容词去だ
+    explanation: 「誰が来るか」询问谁来，「来るかどうか」询问是否来。间接疑问可以接「聞く」「確かめる」「わからない」等；「誰か」单独使用则表示某个人。
+  - id: grammar-u26-3
+    pattern: ように言う／とのこと
+    meanings:
+      - 转述指示或间接消息
+    connection:
+      - 辞书形／ない形＋ように言う；普通形＋とのことだ
+    explanation: 「早く来るように言う」表示让别人早点来，「遅れないように言う」表示嘱咐不要迟到。「とのことです」用于正式转述收到的消息。
+  - id: grammar-u27-1
+    pattern: から／ので
+    meanings:
+      - 说明原因或理由
+    connection:
+      - 普通形＋から／ので；名词、な形容词用だから／なので
+    explanation: 「から」常直接说明理由，「ので」常用于较柔和的解释。二者均可用于会话；接在礼貌形式后，可构成「ますから」「ますので」。
+  - id: grammar-u27-2
+    pattern: ため／おかげで／せいで／あまり／ばかりに
+    meanings:
+      - 说明原因并表达肯定、不满或遗憾
+    connection:
+      - 修饰名词的形式＋ため／おかげで／せいで／あまり；普通形＋ばかりに
+    explanation: 「ため」较中性，「おかげで」常肯定原因，「せいで」常责怪原因。「あまり」表示程度过强而引起结果；「ばかりに」常表达因某项原因招致坏结果的遗憾。
+  - id: grammar-u27-3
+    pattern: によって／ことから／結果
+    meanings:
+      - 表示致因、判断依据或行动结果
+    connection:
+      - 名词＋によって；普通形＋ことから；动词た形＋結果／名词＋の結果
+    explanation: 「地震によって」说明事件原因；「床がぬれていることから」引出判断依据；「調べた結果」说明调查后得到的发现。
+  - id: grammar-u28-1
+    pattern: ために／ように／～に行く
+    meanings:
+      - 说明目标动作、希望状态和移动目的
+    connection:
+      - 辞书形＋ために；辞书形／可能形／ない形＋ように；ます形去ます＋に行く
+    explanation: 「ために」常用于主动实施的目标，「ように」常用于能力、状态或避免的结果。「本を買いに行く」以买书为移动目的。
+  - id: grammar-u28-2
+    pattern: によって／を通じて／に基づいて／に沿って
+    meanings:
+      - 说明方法、渠道、依据和遵循的要求
+    connection:
+      - 名词＋によって／を通じて／に基づいて／に沿って
+    explanation: 「によって」可表示方法，「を通じて」表示渠道，「に基づいて」表示依据，「に沿って」表示遵循。修饰名词时可用「に基づく提案」「に沿った計画」。
+  - id: grammar-u28-3
+    pattern: をもって
+    meanings:
+      - 在正式说明中表示方式或终止时点
+    connection:
+      - 名词＋をもって
+    explanation: 「本日をもって終了します」表示到今天为止结束。「書面をもって通知する」表示以书面形式通知，常见于正式文件。
+  - id: grammar-u29-1
+    pattern: 場合／限り
+    meanings:
+      - 表示适用情况、持续条件和限定范围
+    connection:
+      - 修饰名词的形式＋場合；普通形＋限り；名词＋に限り
+    explanation: 「雨の場合」表示下雨时，「続いている限り」表示状态持续期间，「知らない限り」表示除非知道，否则……。「知る限りでは」限定知识范围，「会員に限り」限定对象。
+  - id: grammar-u29-2
+    pattern: 次第／以上／上は／にあたって
+    meanings:
+      - 表示立即行动、取决于某项条件、既定前提和行动时机
+    connection:
+      - ます形去ます＋次第；名词＋次第；普通形＋以上／上は；辞书形／名词＋にあたって
+    explanation: 「届き次第」表示一到就行动，「天気次第」表示取决于天气。「引き受けた以上」说明既然接受任务所应承担的责任；「参加にあたって」表示参加之际。
+  - id: grammar-u29-3
+    pattern: 仮に／としたら／とすれば
+    meanings:
+      - 暂以一种情况为前提作判断
+    connection:
+      - 普通形＋としたら／とすれば／とすると；名词和な形容词保留だ
+    explanation: 这些表达表示假设某种情况成立。「仮に」可在句首明确假设。「としたら」常用于设想和建议，「とすると」常用于由前提推测结果。
+  - id: grammar-u30-1
+    pattern: が／けど／のに／ても
+    meanings:
+      - 一般转折、反预期和让步条件
+    connection:
+      - 普通形＋が／けど／のに；动词て形＋も；名词和な形容词用なのに／でも
+    explanation: 「けど」一般表示转折，也能引出问题或请求。「のに」表示明明如此却出现相反结果。「ても」表示即使如此，后项仍然成立。
+  - id: grammar-u30-2
+    pattern: ものの／にもかかわらず／一方で／反面
+    meanings:
+      - 书面转折、反预期和两方面对照
+    connection:
+      - 修饰名词的形式＋ものの／一方で／反面；普通形／名词＋にもかかわらず
+    explanation: 「ものの」承认前项并补充限制，「にもかかわらず」突出结果违背预期。「一方で」对照不同方面或对象，「反面」常比较同一事物的两面。
+  - id: grammar-u30-3
+    pattern: とはいえ／にしても／にせよ
+    meanings:
+      - 承认事实后补充限制，或暂按某种选择提出意见
+    connection:
+      - 普通形＋とはいえ／にしても／にせよ；名词、な形容词可直接接
+    explanation: 「とはいえ」表示虽说如此，但需补充限制。「にしても」「にせよ」表示即使如此；重复使用可表达无论A还是B，如「行くにせよ行かないにせよ」。
+  - id: grammar-u31-1
+    pattern: ～ばよかった／～たらよかった（のに）
+    meanings:
+      - 后悔没有采取某种做法
+    connection:
+      - 动词ば形／た形＋ら＋よかった；否定用なければよかった
+    explanation: 「予約すればよかった」后悔没预约；「予約しなければよかった」后悔预约了。「予約してよかった」则庆幸已经预约。
+  - id: grammar-u31-2
+    pattern: ～たところで／ものを／ないことには
+    meanings:
+      - 无效的假设、未实现的遗憾与必要条件
+    connection:
+      - 动词た形＋ところで；普通形＋ものを；ない形＋ことには
+    explanation: 「急いだところで間に合わない」表示即使赶也来不及。「聞かないことには決められない」表示不听说明就无法决定。「ものを」常用于反事实结果后的遗憾或责备。
+  - id: grammar-u31-3
+    pattern: ～ようが／～まいが／にしても
+    meanings:
+      - 无论做不做都维持同一判断
+    connection:
+      - 意向形＋が／と＋否定形式まい＋が／と
+    explanation: 「行こうが行くまいが」表示无论去不去。五段动词辞书形接「まい」，一段动词可以去「る」接「まい」，也可保留辞书形。
+examples:
+  - id: example-u24-1
+    segments:
+      - text: 昨日
+        ruby: きのう
+      - text: 来
+        ruby: き
+      - text: た
+      - text: 人
+        ruby: ひと
+      - text: が、
+      - text: 私
+        ruby: わたし
+      - text: の
+      - text: 買
+        ruby: か
+      - text: った
+      - text: 本
+        ruby: ほん
+      - text: を
+      - text: 借
+        ruby: か
+      - text: りた。
+    translation: 昨天来的人借走了我买的书。
+    explanation: 名词修饰从句中的主语「が」可以换成「の」，如「私が買った本／私の買った本」。动词从句直接接名词，不添加表示所有关系的「の」。
+    grammarIds:
+      - grammar-u24-1
+  - id: example-u24-2
+    segments:
+      - text: パンを
+      - text: 焼
+        ruby: や
+      - text: く
+      - text: 匂
+        ruby: にお
+      - text: いが、
+      - text: 廊下
+        ruby: ろうか
+      - text: まで
+      - text: 漂
+        ruby: ただよ
+      - text: ってきた。
+    translation: 烤面包的香味飘到了走廊。
+    explanation: 「パンを焼く匂い」用动作从句说明气味的来源。「匂い」表示气味，「漂う」表示气味、烟等飘散。
+    grammarIds:
+      - grammar-u24-3
+  - id: example-u25-3
+    segments:
+      - text: 階段
+        ruby: かいだん
+      - text: を
+      - text: 上
+        ruby: のぼ
+      - text: るのが
+      - text: 大変
+        ruby: たいへん
+      - text: です。
+    translation: 上楼梯很费劲。
+    explanation: 「普通形＋のが＋形容词」可以评价做某事的感受或难度。「階段を上るのが大変です」表示上楼梯费劲。
+    grammarIds:
+      - grammar-u25-1
+  - id: example-u25-4
+    segments:
+      - text: 会場
+        ruby: かいじょう
+      - text: が
+      - text: 変
+        ruby: か
+      - text: わったということを、
+      - text: 全員
+        ruby: ぜんいん
+      - text: に
+      - text: 伝
+        ruby: つた
+      - text: えてください。
+    translation: 请把会场已经变更这件事通知所有人。
+    explanation: 「普通形＋ということを＋伝える」用于转告一项消息。「変わった」是「変わる」的过去式，表示已经发生变更。
+    grammarIds:
+      - grammar-u25-2
+  - id: example-u26-5
+    segments:
+      - text: 田中
+        ruby: たなか
+      - text: さんは「
+      - text: 明日
+        ruby: あした
+      - text: 、
+      - text: 私
+        ruby: わたし
+      - text: が
+      - text: 行
+        ruby: い
+      - text: きます」と
+      - text: 言
+        ruby: い
+      - text: いました。
+    translation: 田中说“明天我去”。
+    explanation: 直接引用保留原说话人的人称和时间表达。「私」指田中，「明日」以田中发言当天为基准。
+    grammarIds:
+      - grammar-u26-1
+  - id: example-u26-6
+    segments:
+      - text: 参加
+        ruby: さんか
+      - text: できるかどうか、
+      - text: 金曜日
+        ruby: きんようび
+      - text: までに
+      - text: 知
+        ruby: し
+      - text: らせてください。
+    translation: 能否参加，请在周五前告诉我。
+    explanation: 「参加できるかどうか」用可能形接「かどうか」，表示能否参加。「金曜までに」表示星期五之前这一截止时间。
+    grammarIds:
+      - grammar-u26-2
+  - id: example-u27-7
+    segments:
+      - text: 道
+        ruby: みち
+      - text: が
+      - text: 混
+        ruby: こ
+      - text: んでいるので、
+      - text: 少
+        ruby: すこ
+      - text: し
+      - text: 遅
+        ruby: おく
+      - text: れます。
+    translation: 路上堵车，我会晚一点到。
+    explanation: 「ので」接在普通形后说明理由。「混んでいる」表示拥挤、堵塞的状态，「遅れる」表示迟到、晚到。
+    grammarIds:
+      - grammar-u27-1
+  - id: example-u27-8
+    segments:
+      - text: 一文字
+        ruby: ひともじ
+      - text: 間違
+        ruby: まちが
+      - text: えたばかりに、
+      - text: 荷物
+        ruby: にもつ
+      - text: が
+      - text: 届
+        ruby: とど
+      - text: かなかった。
+    translation: 就因为写错了一个字，包裹没能送到。
+    explanation: 「普通形＋ばかりに」常表示某项原因造成不利结果，带有懊恼。「間違えた」是「間違える」的过去式。
+    grammarIds:
+      - grammar-u27-2
+  - id: example-u28-9
+    segments:
+      - text: 忘
+        ruby: わす
+      - text: れないように、
+      - text: 締切
+        ruby: しめきり
+      - text: を
+      - text: 手帳
+        ruby: てちょう
+      - text: に
+      - text: 書
+        ruby: か
+      - text: いた。
+    translation: 为了不忘记，我把截止日期记在了手账上。
+    explanation: 「ない形＋ように」表示避免某种结果。「忘れないように」表示以免忘记，「手帳に書く」表示记在手账上。
+    grammarIds:
+      - grammar-u28-1
+  - id: example-u28-10
+    segments:
+      - text: 実際
+        ruby: じっさい
+      - text: の
+      - text: 利用状況
+        ruby: りようじょうきょう
+      - text: に
+      - text: 基
+        ruby: もと
+      - text: づいて、
+      - text: 時間割
+        ruby: じかんわり
+      - text: を
+      - text: 見直
+        ruby: みなお
+      - text: します。
+    translation: 我们将根据实际使用情况重新审视时间表。
+    explanation: 「名词＋に基づいて」表示根据某项资料或事实采取行动。「見直す」表示重新检查并调整。
+    grammarIds:
+      - grammar-u28-2
+  - id: example-u29-11
+    segments:
+      - text: 雨
+        ruby: あめ
+      - text: の
+      - text: 場合
+        ruby: ばあい
+      - text: は、
+      - text: 会場
+        ruby: かいじょう
+      - text: を
+      - text: 体育館
+        ruby: たいいくかん
+      - text: に
+      - text: 変更
+        ruby: へんこう
+      - text: します。
+    translation: 如遇下雨，场地改到体育馆。
+    explanation: 「場合」前的名词用「の」连接，构成「雨の場合」；「場所を体育館に変更する」表示把地点改为体育馆。
+    grammarIds:
+      - grammar-u29-1
+  - id: example-u29-12
+    segments:
+      - text: 引
+        ruby: ひ
+      - text: き
+      - text: 受
+        ruby: う
+      - text: けた
+      - text: 以上
+        ruby: いじょう
+      - text: 、
+      - text: 最後
+        ruby: さいご
+      - text: まで
+      - text: 担当
+        ruby: たんとう
+      - text: します。
+    translation: 既然接下了，我会负责到底。
+    explanation: 「普通形＋以上」表示既然接受某个前提，就应采取相应行动。「最後まで」表示一直到最后。
+    grammarIds:
+      - grammar-u29-2
+  - id: example-u30-13
+    segments:
+      - text: 雨
+        ruby: あめ
+      - text: なのに、
+      - text: 広場
+        ruby: ひろば
+      - text: には
+      - text: 大勢
+        ruby: おおぜい
+      - text: の
+      - text: 人
+        ruby: ひと
+      - text: が
+      - text: 集
+        ruby: あつ
+      - text: まっていた。
+    translation: 明明在下雨，广场上却聚了很多人。
+    explanation: 「のに」接名词时用「なのに」，表示明明是某种情况，却出现反预期的结果。
+    grammarIds:
+      - grammar-u30-1
+  - id: example-u30-14
+    segments:
+      - text: 予約
+        ruby: よやく
+      - text: したものの、まだ
+      - text: 支払
+        ruby: しはら
+      - text: いは
+      - text: 済
+        ruby: す
+      - text: んでいない。
+    translation: 虽然订了，钱还没付。
+    explanation: 「ものの」接动词普通形，表示虽然如此却仍有不足或限制；「払っていない」表示尚未付款。
+    grammarIds:
+      - grammar-u30-2
+  - id: example-u31-15
+    segments:
+      - text: 出
+        ruby: で
+      - text: る
+      - text: 前
+        ruby: まえ
+      - text: に
+      - text: 地図
+        ruby: ちず
+      - text: を
+      - text: 保存
+        ruby: ほぞん
+      - text: しておけばよかった。
+    translation: 早知道出发前该把地图存好。
+    explanation: 「ておく」表示事先准备，其ば形「ておけば」接「よかった」，表示后悔当时没有做好准备。
+    grammarIds:
+      - grammar-u31-1
+  - id: example-u31-16
+    segments:
+      - text: 説明
+        ruby: せつめい
+      - text: を
+      - text: 聞
+        ruby: き
+      - text: かないことには、
+      - text: 賛成
+        ruby: さんせい
+      - text: も
+      - text: 反対
+        ruby: はんたい
+      - text: もできません。
+    translation: 没听过说明，我没法说赞成还是反对。
+    explanation: 「ない形＋ことには」常与不能、无法判断等表达搭配，表示不满足前项就无法进行后项。
+    grammarIds:
+      - grammar-u31-2
+exercises:
+  - id: exercise-u24
+    type: multiple_choice
+    prompt: 「先生が書いた本を紹介した学生が来た」。来的到底是谁？
+    options:
+      - id: a
+        text: 写书的老师
+      - id: b
+        text: 做介绍的学生
+      - id: c
+        text: 书中人物
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-1
+        role: review
+    explanation: 「先生が書いた」修饰「本」，「本を紹介した」修饰「学生」，整个名词短语作「来た」的主语。
+  - id: exercise-u25
+    type: multiple_choice
+    prompt: 「電気が消えるのを見ました」。说话人明确报告什么？
+    options:
+      - id: a
+        text: 亲眼看到灯熄灭
+      - id: b
+        text: 听说停电
+      - id: c
+        text: 决定关灯
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u25-1
+        role: review
+    explanation: 「普通形＋のを見た」表示直接看见动作或变化；「消える」表示灯熄灭。
+  - id: exercise-u26
+    type: multiple_choice
+    prompt: 「いつ出発するか聞いてください」。听者要做什么？
+    options:
+      - id: a
+        text: 立刻出发
+      - id: b
+        text: 替人决定时间
+      - id: c
+        text: 去问出发时间
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u26-2
+        role: review
+    explanation: 「いつ出発するか」是含疑问词的间接疑问，「聞いてください」请求对方询问。
+  - id: exercise-u27
+    type: multiple_choice
+    prompt: 「窓が開いていることから、誰か来たのではないかと思った」。窗开着是什么？
+    options:
+      - id: a
+        text: 猜测有人来过的依据
+      - id: b
+        text: 已经证明是谁开的
+      - id: c
+        text: 来访者到来的目的
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u27-3
+        role: review
+    explanation: 「ことから」引出判断依据，「のではないかと思った」表示据此产生的猜测。
+  - id: exercise-u28
+    type: multiple_choice
+    prompt: 「誰でも使えるように説明を短くした」。谁需要能够使用？
+    options:
+      - id: a
+        text: 只有写说明的人
+      - id: b
+        text: 任何使用者
+      - id: c
+        text: 已经读完说明的人
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u28-1
+        role: review
+    explanation: 「ように」接可能形表示目标能力，「誰でも」表示任何人。
+  - id: exercise-u29
+    type: multiple_choice
+    prompt: 「入荷次第発送します」。未到货时，商家明确承诺了什么？
+    options:
+      - id: a
+        text: 现在已发货
+      - id: b
+        text: 一定明早到货
+      - id: c
+        text: 到货后即发货
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u29-2
+        role: review
+    explanation: 「入荷次第」表示货物一到就立即采取后续行动，「発送します」表示将发货。
+  - id: exercise-u30
+    type: multiple_choice
+    prompt: 「雨でも実施します」通知发出时，能确定哪一点？
+    options:
+      - id: a
+        text: 已经下雨
+      - id: b
+        text: 即使下雨仍举行
+      - id: c
+        text: 取消了雨天方案
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u30-1
+        role: review
+    explanation: 名词后接「でも」表示即使如此，后项仍然成立。「雨でも実施します」表示即使下雨也举行。
+  - id: exercise-u31
+    type: multiple_choice
+    prompt: 客人得知已经满房，说「先に予約しておけばよかった」。他是在说什么？
+    options:
+      - id: a
+        text: 已预订，满意
+      - id: b
+        text: 不希望预订
+      - id: c
+        text: 当初没订，现在后悔
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u31-1
+        role: review
+    explanation: 「予約しておく」表示提前预约，「ておけばよかった」表示后悔当时没有做准备。
+  - id: exercise-clause-source
+    type: multiple_choice
+    prompt: 编辑写道「曲を書いた人が誰か、歌った方に聞きましたが、ご存じありませんでした」。哪一项可以登记为已核实？
+    options:
+      - id: a
+        text: 演唱者亲自创作了这首曲子。
+      - id: b
+        text: 编辑向演唱者问过作者是谁，但演唱者不知道。
+      - id: c
+        text: 编辑询问作曲者是谁演唱的，作曲者没有回答。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u24-1
+        role: review
+      - kind: grammar
+        id: grammar-u26-2
+        role: review
+    explanation: 「誰か」在「曲を書いた人が誰か」中构成间接疑问；「歌った方に聞きました」表示向演唱者询问。「ご存じありませんでした」表示对方不知道。

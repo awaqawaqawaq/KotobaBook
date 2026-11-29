@@ -1,0 +1,33 @@
+exercises:
+- id: exercise-kana-stamp-mora
+  type: multiple_choice
+  prompt: 哪一项正确分出了「切手」（きって）的拍？
+  options:
+  - id: a
+    text: き・って
+  - id: b
+    text: き・っ・て
+  - id: c
+    text: きっ・て
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs: []
+  explanation: き、っ、て各占一拍。
+- id: exercise-kana-jugyou
+  type: multiple_choice
+  prompt: 「授業」（じゅぎょう）有几拍？
+  options:
+  - id: a
+    text: 两拍
+  - id: b
+    text: 三拍
+  - id: c
+    text: 五拍
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs: []
+  explanation: じゅ・ぎょ・う。两组拗音各占一拍，长音再占一拍。

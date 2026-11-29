@@ -1,0 +1,149 @@
+:root {
+  --lf-page-gutter: 3rem;
+  --lf-desktop-columns: minmax(0, 1fr) minmax(0, 752px) minmax(0, 1fr);
+  --lf-desktop-gap: 30px;
+  --lf-toc-width: 224px;
+  --lf-header-h: calc(48px + env(safe-area-inset-top, 0px));
+}
+
+@media (max-width: 639px) {
+  :root { --lf-header-h: calc(48px + env(safe-area-inset-top, 0px)); }
+}
+
+@media (max-width: 379px) {
+  :root { --lf-header-h: calc(93px + env(safe-area-inset-top, 0px)); }
+}
+
+@media (max-width: 1024px) {
+  .lf-app-header {
+    position: fixed;
+    inset-inline: 0;
+    transform: translateY(-100%);
+    transition: transform 180ms ease-out;
+  }
+  .lf-app-header:is([data-visible="true"], :has(:focus-visible)) {
+    transform: translateY(0);
+  }
+  .lf-app-header + div { padding-top: env(safe-area-inset-top, 0px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lf-app-header { transition: none; }
+}
+
+@layer components {
+  .lf-app-header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    padding-top: env(safe-area-inset-top, 0px);
+    background: color-mix(in srgb, var(--lf-header-bg) 80%, transparent);
+    -webkit-backdrop-filter: blur(16px) saturate(120%);
+    backdrop-filter: blur(16px) saturate(120%);
+    border-bottom: 1px solid color-mix(in srgb, var(--lf-border) 65%, transparent);
+  }
+
+  .lf-app-toolbar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+    min-height: calc(var(--lf-header-h) - env(safe-area-inset-top, 0px) - 1px);
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+
+  .lf-app-nav {
+    display: flex;
+    align-self: stretch;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .lf-app-nav button {
+    position: relative;
+    padding-inline: 14px;
+    color: var(--lf-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 120ms ease, background-color 120ms ease;
+  }
+
+  .lf-app-nav button:hover {
+    background-color: var(--lf-canvas);
+  }
+
+  .lf-app-nav button[aria-current="page"] {
+    color: var(--lf-text);
+  }
+
+  .lf-nav-indicator {
+    position: absolute;
+    inset: auto 10px -1px;
+    height: 2px;
+    background: var(--lf-accent);
+    pointer-events: none;
+  }
+
+  @media (min-width: 1024px) {
+    .lf-app-toolbar { padding-inline: var(--lf-page-gutter); }
+  }
+
+  @media (min-width: 1280px) {
+    .lf-app-toolbar {
+      grid-template-columns: var(--lf-desktop-columns);
+      column-gap: var(--lf-desktop-gap);
+    }
+    .lf-app-nav { justify-self: center; }
+    .lf-toolbar-actions { width: min(100%, var(--lf-toc-width)); }
+  }
+
+  @media (max-width: 767px) {
+    .lf-app-toolbar {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: 6px;
+      padding-inline: 12px;
+    }
+
+    .lf-app-nav {
+      justify-content: center;
+      gap: 0;
+    }
+
+    .lf-app-nav button {
+      padding-inline: 7px;
+    }
+
+    .lf-nav-indicator {
+      inset-inline: 6px;
+    }
+  }
+
+  @media (max-width: 639px) {
+    .lf-toolbar-action {
+      width: 44px;
+      padding-inline: 0;
+      border-color: transparent;
+      background: transparent;
+    }
+  }
+
+  @media (max-width: 379px) {
+    .lf-app-toolbar {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-rows: 48px 44px;
+      gap: 0;
+    }
+
+    .lf-app-nav {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+
+    .lf-app-nav button {
+      flex: 1;
+    }
+  }
+}

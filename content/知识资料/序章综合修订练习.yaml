@@ -1,0 +1,73 @@
+exercises:
+- id: exercise-foundation-tool
+  type: fill_blank
+  prompt: 用相机拍照。补入一个助词：カメラ＿＿写真を撮ります。
+  grading: {mode: exact, acceptedAnswers: [で]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-case-roles, role: review}
+  explanation: 「で」可以表示动作使用的工具，常用结构为“工具＋で＋对象＋を＋动词”。
+- id: exercise-foundation-negative-past
+  type: fill_blank
+  prompt: 昨天没有做笔记本。使用「作る」的礼貌体过去否定形式，只填空缺部分：昨日はノートを＿＿。
+  grading: {mode: exact, acceptedAnswers: [作りませんでした, つくりませんでした]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-verb-inflection, role: review}
+  explanation: 「作る」是五段动词，礼貌形式为「作ります」，过去否定形式为「作りませんでした」。
+- id: exercise-foundation-modifier
+  type: multiple_choice
+  prompt: 妹妹拍的照片。选择正确的名词短语。
+  options:
+  - {id: a, text: 妹が撮りました写真}
+  - {id: b, text: 妹が撮ったの写真}
+  - {id: c, text: 妹が撮った写真}
+  grading: {mode: exact, acceptedAnswers: [c]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-case-roles, role: review}
+  explanation: 动词修饰名词时通常使用普通形，直接接名词。「撮った」是「撮る」的普通体过去式。
+- id: exercise-foundation-adjective-past
+  type: fill_blank
+  prompt: 体验课很有趣。把「楽しい」变成礼貌体过去形式，只填空缺部分：体験教室は＿＿。
+  grading: {mode: exact, acceptedAnswers: [楽しかったです, たのしかったです]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-word-formation, role: review}
+  explanation: い形容词把末尾「い」换成「かった」表示过去，礼貌表达再接「です」。
+- id: exercise-world-entry
+  type: multiple_choice
+  prompt: 从西门进入公园。选择正确的搭配。
+  options:
+  - {id: a, text: 西門から公園に入る。}
+  - {id: b, text: 西門まで公園から入る。}
+  - {id: c, text: 西門に公園で入る。}
+  grading: {mode: exact, acceptedAnswers: [a]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-case-roles, role: review}
+  explanation: 进入的入口可以用「から」，进入的场所用「に」。
+- id: exercise-world-deadline
+  type: fill_blank
+  prompt: 请最晚九点来。补入表示期限的形式：九時＿＿来てください。
+  grading: {mode: exact, acceptedAnswers: [までに]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u08-1, role: review}
+  explanation: 「までに」表示完成动作的期限。「まで」则表示动作或状态持续到某时。
+- id: exercise-world-change-object
+  type: multiple_choice
+  prompt: 把集合地点改到资料馆前。选择正确的句子。
+  options:
+  - {id: a, text: 集合場所が資料館前を変えました。}
+  - {id: b, text: 集合場所を資料館前に変えました。}
+  - {id: c, text: 集合場所を資料館前に変わりました。}
+  grading: {mode: exact, acceptedAnswers: [b]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-transitive-intransitive, role: review}
+  explanation: 他动词「変える」使用“对象＋を＋新安排＋に＋変える”。自动词「変わる」则用「が」标记发生变化的事物。
+- id: exercise-world-comparison
+  type: multiple_choice
+  prompt: 新路线比平时多花五分钟。选择表达相同意思的句子。
+  options:
+  - {id: a, text: 新しい道は、いつもの道より五分短くかかります。}
+  - {id: b, text: 新しい道は五分で着きます。}
+  - {id: c, text: 新しい道は、いつもの道より五分長くかかります。}
+  grading: {mode: exact, acceptedAnswers: [c]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u08-1, role: review}
+  explanation: 「いつもの道より」给出比较基准，「五分長くかかる」表示多花五分钟。

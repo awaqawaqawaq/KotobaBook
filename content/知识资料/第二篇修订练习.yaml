@@ -1,0 +1,287 @@
+exercises:
+  - id: exercise-u08-revision-count
+    type: fill_blank
+    prompt: 补全“买两张票”。在空格中填写日语数量词，可用汉字或假名：切符を＿＿買います。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 二枚
+        - にまい
+        - 2枚
+        - ２枚
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-1
+        role: review
+    explanation: 票用助数词「枚」，两张为「二枚」（にまい）。「切符を二枚買います」使用“名词を＋数量词＋动词”。
+  - id: exercise-u08-revision-duration
+    type: multiple_choice
+    prompt: 要表达“四点到车站。到车站要四个小时”，哪一组日语正确？
+    options:
+      - id: a
+        text: 四時に駅に着きます。駅まで四時間かかります。
+      - id: b
+        text: 四時間に駅に着きます。駅まで四時かかります。
+      - id: c
+        text: 四時で駅に着きます。駅まで四時間にかかります。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-2
+        role: review
+    explanation: 「四時」是四点，发生时刻后用「に」。「四時間」是四小时，表示所需时间时直接接「かかります」。
+  - id: exercise-u08-revision-deadline
+    type: fill_blank
+    prompt: 表达“请最迟星期五归还书”，用「まで」或「までに」补全：金曜日＿＿本を返してください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - までに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-3
+        role: review
+    explanation: 「返す」表示归还。这里规定完成归还的期限，使用「金曜日までに」。「まで」与持续动作搭配时表示持续到该时间。
+  - id: exercise-u08-revision-distribution
+    type: fill_blank
+    prompt: 补全“给每组各发两张地图”，只填写表示均等分配的形式：各グループに地図を二枚＿＿配ります。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ずつ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-1
+        role: review
+    explanation: 「ずつ」接在数量词后，表示每个分配对象都得到同样数量。「各グループに」指定分配单位为每一组。
+  - id: exercise-u08-revision-aida
+    type: multiple_choice
+    prompt: 表达“午休期间柜台一直关着。午休时朋友打来过电话”，应怎样补全？「昼休みの＿＿、窓口は閉まっています。昼休みの＿＿、友達から電話がありました。」
+    options:
+      - id: a
+        text: 間に／間
+      - id: b
+        text: 間／間に
+      - id: c
+        text: 間に／間に
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-3
+        role: review
+    explanation: 「間」表示整段时间内持续的关闭状态，「間に」表示打电话这件事发生在该期间。
+  - id: exercise-u08-revision-frequency
+    type: multiple_choice
+    prompt: “每周去两次游泳池”没有指定间隔几天。哪句话准确表达这项安排？
+    options:
+      - id: a
+        text: 二日おきにプールに行きます。
+      - id: b
+        text: 一日おきにプールに行きます。
+      - id: c
+        text: 週に二回プールに行きます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u08-3
+        role: review
+    explanation: “时间单位＋に＋次数”表示频率。「週に二回」表示一周两次。「おきに」表示间隔，不能直接替换每周次数。
+  - id: exercise-u09-revision-case
+    type: fill_blank
+    prompt: 补全“老师开始上课了”，只填写一个助词：先生は授業＿＿始めました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - を
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-1
+        role: review
+    explanation: 「始める」是他动词，开始的活动用「を」标记，使用「授業を始める」。自动词句则为「授業が始まる」。
+  - id: exercise-u09-revision-state
+    type: multiple_choice
+    prompt: 要告诉接班人“我已经有意把资料放在桌上，资料目前在那里供使用”，哪句最直接表达做好后保留的状态？
+    options:
+      - id: a
+        text: 机の上に資料が置いてあります。
+      - id: b
+        text: 机の上に資料を置きます。
+      - id: c
+        text: 机の上に資料を置いてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-2
+        role: review
+    explanation: 「置く」的て形为「置いて」。「資料が置いてある」表示有人有意放好资料，放置后的状态仍保留。「置きます」表示将要放或通常放，「置いてください」是请求。
+  - id: exercise-u09-revision-change
+    type: fill_blank
+    prompt: 使用「静か」补全“房间安静下来了”。填写「なりました」前所需的完整形式：部屋が＿＿なりました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 静かに
+        - しずかに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-3
+        role: review
+    explanation: 「静か」是な形容词，表示变化时接「になる」，构成「静かになる」。过去礼貌形式为「静かになりました」。
+  - id: exercise-u09-revision-pair
+    type: multiple_choice
+    prompt: 要说明“纸已经破了”，使用自动词描述纸的变化。哪一句正确？
+    options:
+      - id: a
+        text: 紙が破りました。
+      - id: b
+        text: 紙が破れました。
+      - id: c
+        text: 紙を破れました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-1
+        role: review
+    explanation: 自动词「破れる」表示破裂，发生变化的纸用「が」。他动词「破る」表示撕破某物，宾语用「を」，例如「子どもが紙を破りました」。
+  - id: exercise-u09-revision-passive
+    type: fill_blank
+    prompt: 表达“我的自行车被弟弟弄坏了”，用「壊す」的被动形式补全，空格后已有「ました」：私は弟に自転車を＿＿ました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 壊され
+        - こわされ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-1
+        role: review
+    explanation: 「壊す」把词尾「す」换为「さ」后加「れる」，得到「壊される」。去掉末尾「る」后接「ました」，得到「壊されました」。
+  - id: exercise-u09-revision-causative
+    type: multiple_choice
+    prompt: 用使役形式表达“老师让学生打开了窗户”，哪一句正确？
+    options:
+      - id: a
+        text: 先生は学生に窓を開けてもらいました。
+      - id: b
+        text: 学生は先生に窓を開けさせました。
+      - id: c
+        text: 先生は学生に窓を開けさせました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-1
+        role: review
+    explanation: 「開ける」去掉「る」后加「させる」，得到使役形「開けさせる」。让学生行动的老师作为话题，实际开窗的学生后接「に」。「てもらう」表示接受帮助。
+  - id: exercise-u10-revision-comparison
+    type: multiple_choice
+    prompt: 选择“电车比公交车快”的正确表达。
+    options:
+      - id: a
+        text: バスより電車のほうが速いです。
+      - id: b
+        text: 電車よりバスのほうが速いです。
+      - id: c
+        text: バスより電車より速いです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-1
+        role: review
+    explanation: 比较参照物“公交车”后接「より」，较快的一方“电车”后接「のほうが」。也可以写「電車はバスより速いです」。
+  - id: exercise-u10-revision-difference
+    type: multiple_choice
+    prompt: 只表达“快车比普通车早到十分钟”，不报告车程总时长。应选择哪一句？
+    options:
+      - id: a
+        text: 急行は十分で着きます。
+      - id: b
+        text: 急行は普通より十分早く着きます。
+      - id: c
+        text: 急行は普通より十分遅く着きます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-1
+        role: review
+    explanation: 比较中的时间差额放在「早く着く」前。「十分で着く」表示到达总共需要十分钟。「遅く」表示晚，不能表达早到。
+  - id: exercise-u10-revision-shika
+    type: fill_blank
+    prompt: 使用「しか」表达“钱包里只有一千日元”，补全礼貌否定形式：財布に千円しか＿＿。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ありません
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-3
+        role: review
+    explanation: 「しか」与否定形式搭配。「ある」的礼貌否定为「ありません」，整句表示钱包里只有一千日元。
+  - id: exercise-u10-revision-hodo
+    type: fill_blank
+    prompt: 使用「ほど」表达“今天没有昨天那么冷”，补全「寒い」的普通否定形式，后面已有「です」：今日は昨日ほど＿＿です。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 寒くない
+        - さむくない
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-2
+        role: review
+    explanation: 「Aほど～ない」表示没有达到A的程度。「寒い」去掉「い」后接「くない」，得到「寒くない」。
+  - id: exercise-u10-revision-sugiru
+    type: fill_blank
+    prompt: 使用「小さい」和「すぎる」表达“字太小，看不清”。空格后已有「て」，补全：字が＿＿て、読めません。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - 小さすぎ
+        - ちいさすぎ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-2
+        role: review
+    explanation: 「小さい」去掉末尾「い」后接「すぎる」，得到「小さすぎる」。「すぎる」的て形为「すぎて」，所以完整表达为「小さすぎて」。
+  - id: exercise-u10-revision-highest
+    type: multiple_choice
+    prompt: 完整表达“这三个中哪个最轻？”，选择正确的问句。
+    options:
+      - id: a
+        text: この三つより、どれが一番軽いですか。
+      - id: b
+        text: この三つの中で、どれが軽すぎますか。
+      - id: c
+        text: この三つの中で、どれが一番軽いですか。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u10-1
+        role: review
+    explanation: 比较范围使用「この三つの中で」，最高程度使用「一番軽い」。「どれ」询问三个或更多选项中的哪一个。

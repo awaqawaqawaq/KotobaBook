@@ -1,0 +1,485 @@
+:root {
+  --lf-section-size: calc(var(--lf-body-size) + 5px);
+  --lf-subsection-size: calc(var(--lf-body-size) + 2px);
+  --lf-parent-child-gap: clamp(16px, 2vw, 20px);
+  --lf-section-gap: clamp(40px, 5vw, 64px);
+  --lf-subsection-gap: clamp(30px, 3.6vw, 44px);
+  --lf-heading-body-gap: clamp(14px, 1.5vw, 18px);
+  --lf-body-size: 17px;
+  --lf-body-line: 30px;
+  --lf-ja-size: 22px;
+  --lf-ja-line: 38px;
+}
+
+:root[data-large="true"] {
+  --lf-body-size: 19px;
+  --lf-body-line: 33px;
+  --lf-ja-size: 24px;
+  --lf-ja-line: 42px;
+}
+
+@media (max-width: 639px) {
+  :root {
+    --lf-section-size: calc(var(--lf-body-size) + 4px);
+    --lf-body-size: 16px;
+    --lf-body-line: 28px;
+    --lf-ja-size: 20px;
+    --lf-ja-line: 36px;
+  }
+
+  :root[data-large="true"] {
+    --lf-body-size: 18px;
+    --lf-body-line: 31px;
+    --lf-ja-size: 22px;
+    --lf-ja-line: 39px;
+  }
+}
+
+/* Ruby annotations */
+ruby {
+  font-family: var(--font-ja), var(--font-ui);
+  ruby-align: center;
+}
+
+rt {
+  font-size: 0.52em;
+  font-family: var(--font-ja), var(--font-ui);
+  color: var(--lf-ruby);
+  font-weight: 400;
+  line-height: 1;
+  user-select: none;
+  transition: opacity 160ms ease;
+}
+
+:root[data-ruby-hidden="true"] rt:not([data-theme-preview] rt) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+:root[data-translation-hidden="true"] .lf-translation:not([data-theme-preview] .lf-translation) {
+  opacity: 0;
+  user-select: none;
+  pointer-events: none;
+}
+
+.lf-translation {
+  transition: opacity 160ms ease;
+}
+
+/* Restrained linguistic highlights */
+.lf-word-trigger {
+  display: inline;
+  padding: 0 0.06em;
+  border-radius: 3px;
+  color: var(--lf-word);
+  text-decoration: underline dotted var(--lf-word-line);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    text-decoration-color 140ms ease;
+}
+
+.lf-word-trigger:hover,
+.lf-word-trigger:focus-visible,
+.lf-word-trigger[aria-expanded="true"] {
+  background-color: var(--lf-word-bg);
+  text-decoration-style: solid;
+  text-decoration-color: var(--lf-word);
+}
+
+.lf-grammar-mark {
+  padding: 0.04em 0.2em;
+  border-radius: 4px;
+  background-color: var(--lf-grammar-bg);
+  color: var(--lf-grammar);
+  box-shadow: inset 0 -1.5px 0 var(--lf-grammar-border);
+  font-weight: 600;
+  box-decoration-break: clone;
+}
+
+.lf-concept-link {
+  display: inline;
+  padding: 0 0.14em;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+  transition: background-color 140ms ease;
+}
+
+.lf-concept-link[data-kind="word"] {
+  color: var(--lf-word);
+  text-decoration-color: var(--lf-word-line);
+}
+
+.lf-concept-link[data-kind="word"]:hover,
+.lf-concept-link[data-kind="word"][aria-expanded="true"] {
+  background-color: var(--lf-word-bg);
+  text-decoration-style: solid;
+}
+
+.lf-concept-link[data-kind="grammar"] {
+  color: var(--lf-grammar);
+  text-decoration-color: var(--lf-grammar-border);
+}
+
+.lf-concept-link[data-kind="grammar"]:hover,
+.lf-concept-link[data-kind="grammar"][aria-expanded="true"] {
+  background-color: var(--lf-grammar-bg);
+  text-decoration-style: solid;
+}
+
+/* Editorial prose typography */
+.lf-reading-title {
+  margin-block: 10px 12px;
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1280px) {
+  .lf-reader-columns {
+    --lf-meta-inset: 0.75rem;
+  }
+
+  .lf-lesson-meta {
+    align-items: flex-start;
+    padding-top: var(--lf-meta-inset);
+    padding-bottom: 10px;
+  }
+
+  #lesson-title {
+    margin-block-start: 0;
+  }
+
+  .lf-lesson-toc {
+    --lf-toc-top: calc(var(--lf-reader-top) + var(--lf-meta-inset));
+    margin-top: var(--lf-meta-inset);
+    width: min(100%, var(--lf-toc-width));
+    position: sticky;
+    top: var(--lf-toc-top);
+    max-height: calc(100dvh - var(--lf-toc-top) - 1.5rem);
+  }
+}
+
+.lf-reading-goal {
+  color: var(--lf-secondary);
+  font-size: 15px;
+  line-height: 24px;
+}
+
+.lf-reading-flow {
+  margin-top: 23px;
+}
+
+.lf-reading-block {
+  margin-top: 18px;
+  scroll-margin-top: calc(var(--lf-header-h) + 18px);
+}
+
+* + .lf-reading-block[data-section-start],
+* + .lf-reading-block:has(> .lf-prose:first-child > :is(h2, h3):first-child) {
+  margin-top: var(--lf-section-gap);
+}
+
+* + .lf-reading-block:has(> .lf-prose:first-child > :is(h4, h5, h6):first-child) {
+  margin-top: var(--lf-subsection-gap);
+}
+
+.lf-reading-block > .lf-section-heading:not(:last-child) {
+  margin-bottom: var(--lf-heading-body-gap);
+}
+
+.lf-reading-flow > :first-child {
+  margin-top: 0;
+}
+
+.lf-section-heading,
+.lf-section-subheading,
+.lf-prose :is(h2, h3, h4, h5, h6) {
+  color: var(--lf-text);
+  line-height: 1.4;
+  font-size: var(--lf-subsection-size);
+  font-weight: 600;
+}
+
+.lf-section-heading,
+.lf-prose h2 {
+  font-size: var(--lf-section-size);
+  font-weight: 700;
+}
+
+.lf-prose {
+  font-size: var(--lf-body-size);
+  line-height: var(--lf-body-line);
+  color: var(--lf-text);
+  overflow-wrap: anywhere;
+}
+
+.lf-prose > * + * {
+  margin-top: 12px;
+}
+
+.lf-prose > * + :where(.lf-quote-block),
+.lf-prose > :where(.lf-quote-block) + * {
+  margin-top: clamp(20px, 2.5vw, 28px);
+}
+
+.lf-prose > * + :is(h2, h3) {
+  margin-top: var(--lf-section-gap);
+}
+
+.lf-prose > * + :is(h4, h5, h6) {
+  margin-top: var(--lf-subsection-gap);
+}
+
+.lf-prose > :is(h2, h3, h4, h5, h6) + :not(h2, h3, h4, h5, h6) {
+  margin-top: var(--lf-heading-body-gap);
+}
+
+/* A child heading belongs visually with the parent immediately above it. */
+.lf-reading-block:has(> h2:only-child) + .lf-reading-block:has(> h3:first-child),
+.lf-reading-block:has(> :is(h2, h3):only-child) + .lf-reading-block:has(> .lf-prose:first-child > :is(h4, h5, h6):first-child),
+.lf-prose > h2 + :is(h3, h4, h5, h6),
+.lf-prose > h3 + :is(h4, h5, h6),
+.lf-prose > h4 + :is(h5, h6),
+.lf-prose > h5 + h6 {
+  margin-top: var(--lf-parent-child-gap);
+}
+
+.lf-quote-block {
+  padding-block: 12px;
+  color: var(--lf-text);
+  font-weight: 700;
+  line-height: 2;
+}
+
+.lf-quote-block > * + * {
+  margin-block-start: 12px;
+}
+
+.lf-prose strong {
+  color: var(--lf-text);
+  font-weight: 600;
+}
+
+.lf-prose em {
+  color: var(--lf-secondary);
+  font-style: italic;
+}
+
+.lf-prose q {
+  quotes: "「" "」" "『" "』";
+  font-weight: 550;
+}
+
+.lf-prose q::before,
+.lf-prose q::after {
+  color: var(--lf-accent);
+}
+
+.lf-prose mark {
+  padding: 0.06em 0.24em;
+  border-radius: 4px;
+  background-color: var(--lf-mark-bg);
+  color: var(--lf-mark);
+  font-weight: 600;
+  box-decoration-break: clone;
+}
+
+.lf-prose :not(pre) > code {
+  padding: 0.12em 0.36em;
+  border-radius: 5px;
+  background-color: var(--lf-code-bg);
+  color: var(--lf-code);
+  font-family: var(--font-mono), var(--font-ja);
+  font-size: 0.875em;
+  box-decoration-break: clone;
+}
+
+.lf-prose :is(ul, ol) {
+  padding-left: 1.4em;
+}
+
+.lf-prose ul {
+  list-style: disc;
+}
+
+.lf-prose ol {
+  list-style: decimal;
+}
+
+.lf-prose li + li {
+  margin-top: 3px;
+}
+
+.lf-prose li > :is(ol, ul) {
+  margin-block: 3px 5px;
+}
+
+.lf-prose a {
+  color: var(--lf-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Bilingual dialogue block inside prose */
+.lf-dialogue-turn {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.15rem 0.65rem;
+}
+
+.lf-dialogue-turn + .lf-dialogue-turn {
+  margin-top: 0.85rem;
+}
+
+.lf-dialogue-speaker {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--lf-muted);
+}
+
+.lf-dialogue-turn > [lang="ja"] {
+  font-size: 1.06em;
+  line-height: 1.8;
+}
+
+.lf-dialogue-turn > .lf-translation {
+  grid-column: 2;
+  font-size: 0.9em;
+  color: var(--lf-secondary);
+}
+
+/* Responsive stacked teaching table */
+.lf-table-frame {
+  container-type: inline-size;
+}
+
+.lf-table {
+  --lf-table-header-bg: color-mix(in srgb, var(--lf-surface) 72%, var(--lf-border-strong));
+  overflow-wrap: anywhere;
+  font-size: calc(var(--lf-body-size) - 1px);
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+.lf-table :is(th, td) {
+  padding: 0.6em clamp(0.45rem, 2.5cqi, 1.15rem);
+}
+
+/* Each body row supplies its own top edge, including the first. */
+.lf-table tbody > tr > :is(th, td) {
+  border-top: 1px solid var(--lf-border);
+}
+
+.lf-table thead th,
+.lf-table .lf-cell-label {
+  font-size: calc(var(--lf-body-size) - 2px);
+  font-weight: 600;
+}
+
+.lf-table thead th {
+  background-color: var(--lf-table-header-bg);
+}
+
+.lf-table thead th + th {
+  border-inline-start: 1px solid color-mix(in srgb, var(--lf-border-strong) 80%, var(--lf-table-header-bg));
+}
+
+.lf-cell-text {
+  display: inline-block;
+  vertical-align: top;
+  max-inline-size: clamp(12em, 45cqi, 32em);
+  overflow-wrap: anywhere;
+}
+
+.lf-cell-label {
+  display: none;
+}
+
+@container (max-width: 520px) {
+  .lf-table:not([data-stack]) :is(th, td) {
+    padding-inline: clamp(4px, 1.25cqi, 7px);
+  }
+
+  .lf-table[data-stack],
+  .lf-table[data-stack] :is(tbody, tr) {
+    display: block;
+  }
+
+  .lf-table[data-stack] {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .lf-table[data-stack] thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .lf-table[data-stack] tbody tr {
+    border: 1px solid var(--lf-border);
+    border-radius: 10px;
+    background: var(--lf-surface);
+    overflow: hidden;
+  }
+
+  .lf-table[data-stack] tbody tr + tr {
+    margin-top: 10px;
+  }
+
+  .lf-table[data-stack] tbody tr > :first-child {
+    border-top: 0;
+    background-color: var(--lf-table-header-bg);
+    font-weight: 600;
+  }
+
+  .lf-table[data-stack] tbody :is(th, td) {
+    display: grid;
+    grid-template-columns: minmax(4.5rem, 26%) minmax(0, 1fr);
+    gap: 10px;
+    border-left: 0;
+    padding: 0.55em 0.75em;
+  }
+
+  .lf-table[data-stack] .lf-cell-text {
+    max-inline-size: 100%;
+    min-inline-size: 0;
+  }
+
+  .lf-table[data-stack] .lf-cell-label {
+    display: block;
+    color: var(--lf-secondary);
+  }
+}
+
+
+@media (max-width: 639px) {
+  .lf-reading-title {
+    margin-top: 8px;
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .lf-reading-flow {
+    margin-top: 17px;
+  }
+
+  .lf-reading-block {
+    margin-top: 15px;
+  }
+
+}

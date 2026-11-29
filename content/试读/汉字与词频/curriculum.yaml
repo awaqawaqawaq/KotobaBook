@@ -1,0 +1,24 @@
+authoringVersion: 1
+packageId: draft-v006-v009
+course:
+  id: course-v006-v009
+  title: 日语词汇　汉字词族与高频词
+  description: 面向中文母语者的四篇词汇教材。
+units:
+- id: unit-kanji-words
+  order: 1
+  title: 按汉字学词
+  description: 寄送、手续与时间安排中的汉字词族。
+  chapters:
+  - V006-出・入・送・届・受・返.md
+  - V007-日・時・間・期・週・月・年.md
+- id: unit-frequency-words
+  order: 2
+  title: 按词频学词
+  description: 日常会话和书面说明中的高频词。
+  chapters:
+  - V008-日常会话高频词.md
+  - V009-书面说明高频词.md
+knowledgeFiles:
+- ../../知识资料/共享词条.yaml
+- 知识资料.yaml

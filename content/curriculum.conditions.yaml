@@ -1,0 +1,15 @@
+authoringVersion: 1
+packageId: draft-conditions
+course:
+  id: course-conditions-preview
+  title: 从语言机制到完整表达
+  description: 面向中文母语者的日语教材。
+units:
+  - id: unit-conditions-intro
+    order: 1
+    title: 条件表达入门
+    description: 区分条件、时间先后和承接话题。
+    chapters:
+      - 第四篇/19-条件与假设.md
+knowledgeFiles:
+  - conditions-knowledge.yaml

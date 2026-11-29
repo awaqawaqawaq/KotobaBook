@@ -1,0 +1,249 @@
+words:
+- id: word-mieru
+  surface: 見える
+  reading: みえる
+  pos: 一段自动词
+  meanings:
+  - 看得见
+  collocations:
+  - 海が見える
+  conjugationClass: 一段
+- id: word-miseru
+  surface: 見せる
+  reading: みせる
+  pos: 一段他动词
+  meanings:
+  - 把东西给别人看
+  collocations:
+  - 地図を見せる
+  conjugationClass: 一段
+- id: word-shinbun
+  surface: 新聞
+  reading: しんぶん
+  pos: 名词
+  meanings:
+  - 报纸
+  collocations:
+  - 新聞を読む
+- id: word-iken
+  surface: 意見
+  reading: いけん
+  pos: 名词
+  meanings:
+  - 意见、看法
+  collocations:
+  - 意見を言う
+- id: word-hakken
+  surface: 発見
+  reading: はっけん
+  pos: 名词、する动词
+  meanings:
+  - 发现
+  collocations:
+  - 新種を発見する
+- id: word-kikoeru
+  surface: 聞こえる
+  reading: きこえる
+  pos: 一段自动词
+  meanings:
+  - 听得见
+  collocations:
+  - 声が聞こえる
+  conjugationClass: 一段
+- id: word-kengaku
+  surface: 見学
+  reading: けんがく
+  pos: 名词、する动词
+  meanings:
+  - 参观学习
+  collocations:
+  - 工場を見学する
+- id: word-mimamoru
+  surface: 見守る
+  reading: みまもる
+  pos: 五段他动词
+  meanings:
+  - 守护、关注
+  collocations:
+  - 登下校を見守る
+  conjugationClass: 五段
+- id: word-mitooshi
+  surface: 見通し
+  reading: みとおし
+  pos: 名词
+  meanings:
+  - 展望
+  - 视野
+  collocations:
+  - 天候の見通し
+- id: word-minaosu
+  surface: 見直す
+  reading: みなおす
+  pos: 五段他动词
+  meanings:
+  - 重新检查、重新评估
+  collocations:
+  - 計画を見直す
+  conjugationClass: 五段
+- id: word-kikitoru
+  surface: 聞き取る
+  reading: ききとる
+  pos: 五段他动词
+  meanings:
+  - 听清
+  - 听取
+  collocations:
+  - 名前を聞き取る
+  conjugationClass: 五段
+- id: word-miotosu
+  surface: 見落とす
+  reading: みおとす
+  pos: 五段他动词
+  meanings:
+  - 漏看、忽略
+  collocations:
+  - 注意書きを見落とす
+  conjugationClass: 五段
+- id: word-kikikaesu
+  surface: 聞き返す
+  reading: ききかえす
+  pos: 五段他动词
+  meanings:
+  - 再问一遍
+  collocations:
+  - 聞き取れずに聞き返す
+  conjugationClass: 五段
+- id: word-mitsukeru
+  surface: 見つける
+  reading: みつける
+  pos: 一段他动词
+  meanings:
+  - 找到
+  - 发现
+  collocations:
+  - 仕事を見つける
+  conjugationClass: 一段
+- id: word-mitsukaru
+  surface: 見つかる
+  reading: みつかる
+  pos: 五段自动词
+  meanings:
+  - 找到了
+  - 被发现
+  collocations:
+  - 鍵が見つかる
+  conjugationClass: 五段
+- id: word-mikata
+  surface: 見方
+  reading: みかた
+  pos: 名词
+  meanings:
+  - 看法
+  - 读法
+  collocations:
+  - 地図の見方
+- id: word-mikakeru
+  surface: 見かける
+  reading: みかける
+  pos: 一段他动词
+  meanings:
+  - 偶然看见
+  collocations:
+  - 駅で見かける
+  conjugationClass: 一段
+examples:
+- id: example-v002-map-show
+  segments:
+  - text: 地図
+    ruby: ちず
+  - text: を
+  - text: 見
+    ruby: み
+    wordId: word-miseru
+  - text: せて
+    wordId: word-miseru
+  - text: ください。
+  translation: 请让我看一下地图。
+  explanation: 見せる表示让另一个人看，提出请求的是想看图的人。
+- id: example-v002-key-found
+  segments:
+  - text: 鍵
+    ruby: かぎ
+  - text: が
+  - text: 見
+    ruby: み
+    wordId: word-mitsukaru
+  - text: つかった
+    wordId: word-mitsukaru
+  - text: 。
+  translation: 钥匙找到了。
+  explanation: が指出找到了的东西。
+- id: example-v002-found-keys
+  segments:
+  - text: 鍵
+    ruby: かぎ
+  - text: を
+  - text: 見
+    ruby: み
+    wordId: word-mitsukeru
+  - text: つけた
+    wordId: word-mitsukeru
+  - text: 。
+  translation: 我找到了钥匙。
+  explanation: を标出找到的对象。
+- id: example-v002-ask-way
+  segments:
+  - text: 駅員
+    ruby: えきいん
+  - text: に
+  - text: 道
+    ruby: みち
+  - text: を
+  - text: 聞
+    ruby: き
+    wordId: word-kiku
+  - text: いた
+    wordId: word-kiku
+  - text: 。
+  translation: 我向站务员问了路。
+  explanation: に交代向谁打听。
+exercises:
+- id: exercise-v002-catch-name
+  type: multiple_choice
+  prompt: 已经听得见声音，却没辨认出对方的名字。补完「声は聞こえますが、名前が＿＿」。
+  options:
+  - id: a
+    text: 見つかりません
+  - id: b
+    text: 聞き取れません
+  - id: c
+    text: 聞き返しました
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: word
+    id: word-kikitoru
+    role: review
+  - kind: word
+    id: word-kikoeru
+    role: review
+  explanation: 聞き取れない说明没有听清具体内容。
+- id: exercise-v002-show-map
+  type: multiple_choice
+  prompt: 你要自己看店员手里的地图。该选哪一句？
+  options:
+  - id: a
+    text: 地図を見てください。
+  - id: b
+    text: 地図を見せてください。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: word
+    id: word-miseru
+    role: review
+  explanation: 見せる表示给别人看，请求店员让自己看地图。

@@ -1,0 +1,645 @@
+exercises:
+  - id: exercise-u17-potential-negative
+    type: conjugation
+    prompt: 「帰る」（かえる，五段动词）表示回去。请用平假名写出普通体“当时没能回去”。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - かえれなかった
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-potential-form
+        role: review
+    explanation: 「帰る」的可能形为「帰れる」，去「る」接「なかった」得到「帰れなかった」。「帰らなかった」只表示没回去。
+  - id: exercise-u17-koto-construction
+    type: fill_blank
+    prompt: 用「読む」（よむ）和「ことができる」表达“这里可以看杂志”。用平假名补全：ここで雑誌を＿＿ことができます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - よむ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-koto-ga-dekiru
+        role: review
+    explanation: 「ことができる」前接动词辞书形，使用「読むことができます」。
+  - id: exercise-u17-ease-form
+    type: conjugation
+    prompt: 「開ける」（あける，一段动词）表示打开。请用平假名写出“容易打开”，使用「やすい」。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - あけやすい
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-yasui-nikui
+        role: review
+    explanation: 「開けます」去掉「ます」接「やすい」，得到「開けやすい」。
+  - id: exercise-u17-refusal-risk
+    type: multiple_choice
+    prompt: 表达“这种说明恐怕会引起误解”，应该选择哪句？「誤解を招く」表示引起误解。
+    options:
+      - id: a
+        text: この説明では、誤解を招きかねます。
+      - id: b
+        text: この説明では、誤解を招きかねません。
+      - id: c
+        text: この説明では、誤解を招くことはありません。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-kaneru-decline
+        role: review
+    explanation: 「かねない」表示可能造成不良后果，礼貌形式为「かねません」。「かねます」表示难以照办。
+  - id: exercise-u18-wish-other
+    type: fill_blank
+    prompt: 用「説明する」（せつめいする）表达“我希望老师再说明一次”。用平假名补全：先生にもう一度＿＿ほしいです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - せつめいして
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-desire
+        role: review
+    explanation: 希望别人做某事用「人に＋て形＋ほしい」。「説明する」的て形为「説明して」。
+  - id: exercise-u18-negative-wish
+    type: fill_blank
+    prompt: 用「来る」（くる）表达“希望你明天不要来”。使用「ないでほしい」，用平假名补全：明日は＿＿ほしい。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - こないで
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-desire
+        role: review
+    explanation: 「来る」的否定形为「来ない」（こない），接「でほしい」得到「来ないでほしい」。
+  - id: exercise-u18-plan-assumption
+    type: multiple_choice
+    prompt: 想表达“我以为已经预约了，结果并没有完成预约”，应选择哪句？
+    options:
+      - id: a
+        text: 予約するつもりでしたが、予約できていませんでした。
+      - id: b
+        text: 予約したつもりでしたが、予約できていませんでした。
+      - id: c
+        text: 予約しないつもりでしたが、予約できていませんでした。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-intended-choice
+        role: review
+    explanation: 「た形＋つもり」表示自认为已经做过。「予約するつもり」表示打算预约，「予約しないつもり」表示打算不预约。
+  - id: exercise-u18-standing-rule
+    type: multiple_choice
+    prompt: 向新员工介绍单位已有规定“申请表须在周五前提交”，选择最合适的句尾。
+    options:
+      - id: a
+        text: 申込書は金曜日までに出すことになっています。
+      - id: b
+        text: 申込書は金曜日までに出したつもりです。
+      - id: c
+        text: 申込書は金曜日までに出したいです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-intended-choice
+        role: review
+    explanation: 「ことになっている」用于说明已有规定、约定或安排。「たつもり」表示自认为做过，「たい」表示愿望。
+  - id: exercise-u20-optional-prohibition
+    type: multiple_choice
+    prompt: 电话号码自愿填写。哪句准确说明这一要求？
+    options:
+      - id: a
+        text: 電話番号は書いてはいけません。
+      - id: b
+        text: 電話番号は書かなくてもいいです。
+      - id: c
+        text: 電話番号は書かないでください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-permission-scope
+        role: review
+    explanation: 「なくてもいい」免除填写要求，同时允许选择填写。「てはいけない」禁止填写，「ないでください」要求别写。
+  - id: exercise-u20-obligation-build
+    type: fill_blank
+    prompt: 用「提出する」（ていしゅつする）和「なければならない」表达“必须提交”。用平假名补全：資料を＿＿ならない。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ていしゅつしなければ
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-obligation-source
+        role: review
+    explanation: 「提出する」的ない形为「提出しない」，去「ない」接「なければならない」，得到「提出しなければならない」。
+  - id: exercise-u20-unavoidable-suru
+    type: fill_blank
+    prompt: 使用「ざるを得ない」表达“不得不延期”。用平假名补全：延期＿＿を得ない。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - せざる
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-obligation-source
+        role: review
+    explanation: 「する」在「ざるを得ない」中使用特殊形式「せざるを得ない」，因此是「延期せざるを得ない」。
+  - id: exercise-u20-negative-advice
+    type: fill_blank
+    prompt: 「訪ねる」（たずねる，一段动词）表示拜访。用否定建议表达“最好不要深夜拜访”，用平假名补全：夜遅くは＿＿ほうがいいです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - たずねない
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-obligation-source
+        role: review
+    explanation: 否定建议使用「ない形＋ほうがいい」。「訪ねる」去「る」接「ない」，得到「訪ねない」。
+  - id: exercise-u21-invite-form
+    type: fill_blank
+    prompt: 用「食べる」（たべる）和「ませんか」邀请对方一起吃午饭。用平假名补全：一緒に昼ごはんを＿＿。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - たべませんか
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-speaker-offer
+        role: review
+    explanation: 「食べます」的「ます」换成「ませんか」，形成邀请「食べませんか」。
+  - id: exercise-u21-offer-request
+    type: multiple_choice
+    prompt: 对方正拿着行李，你想主动替他开门。选择合适的说法。
+    options:
+      - id: a
+        text: ドアを開けてもらえますか。
+      - id: b
+        text: ドアを開けましょうか。
+      - id: c
+        text: ドアを開けてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-speaker-offer
+        role: review
+      - kind: grammar
+        id: grammar-listener-request
+        role: review
+    explanation: 「ましょうか」可以主动提出自己帮忙。另两项请求听话人开门。
+  - id: exercise-u21-command-negative
+    type: fill_blank
+    prompt: 用「見る」（みる）的禁止形表达“不许看”。请用平假名回答。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - みるな
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-listener-request
+        role: review
+    explanation: 禁止形使用「辞书形＋な」，所以是「見るな」。「見な」是「見なさい」的口语省略，要求对方看。
+  - id: exercise-u21-confirm-negative
+    type: multiple_choice
+    prompt: 客人问「予約を受けていませんか」。店里确实不接受预约。哪项回答清楚且合适？
+    options:
+      - id: a
+        text: はい、予約は受けていません。
+      - id: b
+        text: いいえ、予約できます。
+      - id: c
+        text: はい、予約しましょう。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-listener-request
+        role: review
+    explanation: 核实否定事实时，「はい」可确认对方所问的否定内容。后面补全「予約は受けていません」明确说明不接受预约。
+  - id: exercise-u22-give-receive
+    type: multiple_choice
+    prompt: 从收到礼物的自己出发，表达“我从姐姐那里得到了一本书”。选择合适的句子。
+    options:
+      - id: a
+        text: 私は姉に本をあげました。
+      - id: b
+        text: 私は姉に本をもらいました。
+      - id: c
+        text: 私は姉に本をくれました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-giving-view
+        role: review
+    explanation: 「もらう」以接受者为主语，给予者用「に／から」。「私は姉に本をもらいました」表示我收到姐姐给的书。
+  - id: exercise-u22-helper-particle
+    type: fill_blank
+    prompt: 保持“姐姐送我到车站”的意思，改用「てもらう」。补一个助词：姉が駅まで送ってくれました。→ 私は姉＿駅まで送ってもらいました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - に
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-benefaction
+        role: review
+    explanation: 「てもらう」以接受帮助的我为主语，行动者姐姐用「に」标记。
+  - id: exercise-u22-polite-benefit
+    type: multiple_choice
+    prompt: 尊敬地报告“老师帮我确认了”，以老师为主语时应选择哪句？
+    options:
+      - id: a
+        text: 先生が確認してくださいました。
+      - id: b
+        text: 先生が確認していただきました。
+      - id: c
+        text: 先生が確認してあげました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-benefaction
+        role: review
+    explanation: 以给予帮助的老师为主语，使用尊敬表达「てくださる」。「ていただく」以接受帮助的一方为主语，老师通常接「に」。
+  - id: exercise-u22-receive-action
+    type: fill_blank
+    prompt: 「直す」（なおす，五段动词）表示修理。表达“请母亲帮我修了大衣”，用平假名补全：母にコートを＿＿もらいました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - なおして
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-benefaction
+        role: review
+    explanation: 「直す」的て形为「直して」，接「もらう」表示接受修理这一行动的帮助。
+  - id: exercise-u23-passive-form
+    type: conjugation
+    prompt: 「選ぶ」（えらぶ，五段动词）表示选择。请用平假名写出普通体过去被动“被选中了”。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - えらばれた
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-passive-view
+        role: review
+    explanation: 「選ぶ」换あ段「ば」接「れる」，得到「選ばれる」，再按一段动词变为过去式「選ばれた」。
+  - id: exercise-u23-causative-role
+    type: fill_blank
+    prompt: 表达“老师让学生写作文”，补出标记实际写作人的助词：先生は学生＿作文を書かせました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - に
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 他动词使役通常使用「行动者に＋对象を」。这里学生实际写作，作文是书写的对象。
+  - id: exercise-u23-causative-passive
+    type: conjugation
+    prompt: 「待つ」（まつ，五段动词）表示等待。请用常见缩约形式写出“被迫等了”，使用平假名和普通体过去式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - またされた
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 「待つ」的使役被动为「待たせられる」，常缩为「待たされる」，过去式为「待たされた」。
+  - id: exercise-u23-permission-request
+    type: multiple_choice
+    prompt: 你希望自己先发言，向主持人请求许可，应该选择哪句？
+    options:
+      - id: a
+        text: 先に発表してください。
+      - id: b
+        text: 先に発表させてください。
+      - id: c
+        text: 先に発表されました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 「使役形的て形＋ください」请求允许自己行动。「発表してください」请求听话人发言。
+  - id: exercise-u23-indirect-passive
+    type: multiple_choice
+    prompt: “弟弟先睡了，害得我没人给开门”，哪句正确表达了受到影响的经历？
+    options:
+      - id: a
+        text: 弟に先に寝られて、鍵を開けてもらえなかった。
+      - id: b
+        text: 弟に先に寝させられて、鍵を開けてもらえなかった。
+      - id: c
+        text: 弟を先に寝かせてあげて、鍵を開けてもらった。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-passive-view
+        role: review
+    explanation: 「寝られた」是间接被动，弟弟睡觉使我受到影响。「寝させられた」则表示我被要求睡觉。
+  - id: exercise-participants-door
+    type: multiple_choice
+    prompt: 要直接报告门已经打开的状态，选择合适的句子。
+    options:
+      - id: a
+        text: ドアが開いています。
+      - id: b
+        text: ドアを開けさせます。
+      - id: c
+        text: ドアを開けてもらいます。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-1
+        role: review
+    explanation: 自动词「開く」的「ている」形式表示打开后的状态。「開けさせる」表示让人打开，「開けてもらう」表示接受开门帮助。
+  - id: exercise-participants-lend
+    type: multiple_choice
+    prompt: 想表达“我把钥匙借给了妹妹”，应选择哪句？
+    options:
+      - id: a
+        text: 妹に鍵を借りました。
+      - id: b
+        text: 妹に鍵を貸しました。
+      - id: c
+        text: 妹に鍵を預かってもらいました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-giving-view
+        role: review
+    explanation: 「貸す」表示借出，「借りる」表示借入。「預かってもらう」表示请人保管。
+  - id: exercise-participants-causative
+    type: multiple_choice
+    prompt: 要表达“店长让店员搬了行李”，选择合适的句子。
+    options:
+      - id: a
+        text: 店長が店員に荷物を運ばせました。
+      - id: b
+        text: 店長が荷物を運びました。
+      - id: c
+        text: 店長が店員に荷物を運ばされました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 「運ばせる」是使役形。店长作安排者，实际搬运的店员用「に」。「運ばされる」则表示主语被要求搬运。
+  - id: exercise-participants-proxy
+    type: multiple_choice
+    prompt: 想询问“可以请弟弟代我领取吗”，哪句合适？
+    options:
+      - id: a
+        text: 弟に受け取ってもらってもいいですか。
+      - id: b
+        text: 弟に受け取らせてもらいました。
+      - id: c
+        text: 弟が受け取ってくれました。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-giving-view
+        role: review
+    explanation: 「弟に受け取ってもらう」表示请弟弟代领，再变为て形接「もいいですか」，询问这种代办方式是否允许。
+  - id: exercise-intent-overview-permission
+    type: multiple_choice
+    prompt: 想询问能否使用这里的打印机，选择直接征求许可的表达。
+    options:
+      - id: a
+        text: このプリンターを使ってもいいですか。
+      - id: b
+        text: このプリンターが使いたいです。
+      - id: c
+        text: このプリンターを使うつもりです。
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-permission-scope
+        role: review
+    explanation: 「使ってもいいですか」用て形加「もいいですか」征求许可；「使いたい」表达愿望，「使うつもり」表达打算。
+  - id: exercise-intent-overview-other-wish
+    type: fill_blank
+    prompt: 希望老师再解释一次：先生にもう一度（　）ほしいです。填入「説明する」的适当形式，使用平假名。
+    grading:
+      mode: exact
+      acceptedAnswers: [せつめいして]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-desire
+        role: review
+    explanation: 希望别人做某事使用「人に＋动词て形＋ほしい」。「説明する」的て形为「説明して」。
+  - id: exercise-intent-overview-conditional
+    type: multiple_choice
+    prompt: 请对方到家以后再联系，选择合适的表达。
+    options:
+      - id: a
+        text: 家に着いたら、連絡してください。
+      - id: b
+        text: 家に着くなら、連絡しました。
+      - id: c
+        text: 家に着いても、連絡しないでください。
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-condition-tara
+        role: review
+    explanation: 「着いたら」由「着く」的た形加「ら」构成，可以要求在到达之后采取行动。
+  - id: exercise-intent-overview-obligation
+    type: multiple_choice
+    prompt: 规定允许申请人不填写电话号码，哪一句准确表达这一规定？
+    options:
+      - id: a
+        text: 電話番号を書いてはいけません。
+      - id: b
+        text: 電話番号を書かなくてもかまいません。
+      - id: c
+        text: 電話番号を書かなければなりません。
+    grading:
+      mode: exact
+      acceptedAnswers: [b]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-obligation-source
+        role: review
+    explanation: 「書かなくてもかまいません」表示不填写也可以，即没有必须填写的义务。「書いてはいけません」禁止填写，「書かなければなりません」要求填写。
+  - id: exercise-darkroom-try-permission
+    type: fill_blank
+    prompt: 询问可否试着把箱子放在这里：ここに箱を（　）もいいですか。将「置く」变成「试着放」的て形，使用平假名。
+    grading:
+      mode: exact
+      acceptedAnswers: [おいてみて]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-permission-scope
+        role: review
+    explanation: 「置く→置いてみる」表示试着放，再把「みる」变为「みて」，组成「置いてみてもいいですか」。
+  - id: exercise-darkroom-continue-help
+    type: multiple_choice
+    prompt: 希望对方在自己拍照期间一直扶住纸张，选择准确的请求。
+    options:
+      - id: a
+        text: 写真を撮る間、紙を押さえていてもらえますか。
+      - id: b
+        text: 写真を撮る間、紙を押さえないでもらえますか。
+      - id: c
+        text: 写真を撮る間、紙を押さえなくてもいいですか。
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-benefaction
+        role: review
+    explanation: 「押さえている」表示持续扶住，「押さえていてもらえますか」请求对方持续这样做。
+  - id: exercise-darkroom-own-choice
+    type: multiple_choice
+    prompt: 负责人允许我自己挑选照片。选择符合这一意思的表达。
+    options:
+      - id: a
+        text: 担当者に写真を選んでもらいました。
+      - id: b
+        text: 担当者に写真を選ばせてもらいました。
+      - id: c
+        text: 担当者に写真を選ばれました。
+    grading:
+      mode: exact
+      acceptedAnswers: [b]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 「選ばせてもらう」表示得到允许后亲自挑选；「選んでもらう」表示请对方挑选。
+  - id: exercise-darkroom-purpose
+    type: multiple_choice
+    prompt: 「紙が動かないように、端を押さえてください」中的「ように」表达什么？
+    options:
+      - id: a
+        text: 以纸张不移动为目的
+      - id: b
+        text: 和纸张一样
+      - id: c
+        text: 据说纸张不会移动
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-listener-request
+        role: review
+    explanation: 「ない形＋ように」可以表达要避免的结果。「動かないように」表示为了不让纸张移动。
+  - id: exercise-lost-property-causative-benefit
+    type: multiple_choice
+    prompt: 「係の人に中身を確かめさせてもらいました」表示谁检查了里面的东西？
+    options:
+      - id: a
+        text: 我得到工作人员的允许，亲自检查
+      - id: b
+        text: 工作人员替我检查
+      - id: c
+        text: 工作人员命令我检查
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 「確かめさせてもらう」使用使役形加「てもらう」，表示获准亲自检查。「確かめてもらう」才是请对方检查。
+  - id: exercise-lost-property-entrust
+    type: multiple_choice
+    prompt: 妹妹把钥匙交给我保管。以「私」为主语，选择合适的表达。
+    options:
+      - id: a
+        text: 私は妹から鍵を預かりました。
+      - id: b
+        text: 私は妹に鍵を預けました。
+      - id: c
+        text: 私は妹に鍵を返しました。
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-giving-view
+        role: review
+    explanation: 「人から物を預かる」表示接过某人的物品并保管；「人に物を預ける」表示将物品交给别人保管。
+  - id: exercise-lost-property-requested
+    type: fill_blank
+    prompt: 表示受姐姐委托前来：姉に（　）来ました。填入「頼む」的被动て形，使用平假名。
+    grading:
+      mode: exact
+      acceptedAnswers: [たのまれて]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-passive-view
+        role: review
+    explanation: 「頼む→頼まれる→頼まれて」。「姉に頼まれて」表示受姐姐委托，后接「来ました」说明因此前来。
+  - id: exercise-lost-property-transfer-result
+    type: multiple_choice
+    prompt: 「荷物はもう受付に届いています」中的「届いています」表达什么？
+    options:
+      - id: a
+        text: 行李已经送到前台
+      - id: b
+        text: 我正打算把行李送到前台
+      - id: c
+        text: 请前台把行李寄出去
+    grading:
+      mode: exact
+      acceptedAnswers: [a]
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u09-1
+        role: review
+    explanation: 「届く」是表示到达的自动词，「届いている」表示到达后的状态。主动把物品送到某处使用他动词「届ける」。

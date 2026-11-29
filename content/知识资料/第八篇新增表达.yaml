@@ -1,0 +1,346 @@
+grammarPoints:
+- id: grammar-u42-1
+  pattern: そこで／そのため／すると／なお
+  meanings:
+  - 区分应对、后果、事件承接和补充
+  connection:
+  - 接续表达置于句首或副词位置
+  explanation: 由时间和接续词还原顺序。区分应对、后果、事件承接和补充。
+- id: grammar-u42-2
+  pattern: それ／その点／そうした
+  meanings:
+  - 确定指物、指属性还是指整件事
+  connection:
+  - 指示词＋内容名词或单独作成分
+  explanation: 指示词能指整个判断。确定指物、指属性还是指整件事。
+- id: grammar-u42-3
+  pattern: 视角、省略与时间线
+  meanings:
+  - 判断能还原的人物和事件顺序
+  connection:
+  - 观察者＋叙述动作；时点＋ていた
+  explanation: 记录的视角和叙述的空白。判断能还原的人物和事件顺序。
+- id: grammar-u43-1
+  pattern: 名词化／する动词／名词の名词
+  meanings:
+  - 从公告还原实际请求
+  connection:
+  - 长短语末尾寻找中心名词，再恢复参与者
+  explanation: 公告中被压缩的动词。从公告还原实际请求。
+- id: grammar-u43-2
+  pattern: ～化／～性／～的／～に伴う
+  meanings:
+  - 从变化项目、属性和修饰语还原命题
+  connection:
+  - 名词或词基＋构词后缀
+  explanation: 化、性、的增加的意义。从变化项目、属性和修饰语还原命题。
+- id: grammar-u43-3
+  pattern: 连用中止／长定语
+  meanings:
+  - 区别并列动作与嵌入的过去事件
+  connection:
+  - 连用形＋逗号；普通形＋名词
+  explanation: 逗号处的连用中止与修饰范围。区别并列动作与嵌入的过去事件。
+- id: grammar-u44-1
+  pattern: すなわち／つまり／したがって
+  meanings:
+  - 区分重述、归纳和新推出的主张
+  connection:
+  - 换言或由前提引出结论
+  explanation: 数据支持哪一种结论。区分重述、归纳和新推出的主张。
+- id: grammar-u44-2
+  pattern: もっとも／むしろ／との指摘
+  meanings:
+  - 把反驳归回正确的人
+  connection:
+  - 补充限制、调整重心、引用他方主张
+  explanation: 让步、替代解释与反驳。把反驳归回正确的人。
+- id: grammar-u44-3
+  pattern: 事实、归因、限定与摘要
+  meanings:
+  - 依据读者任务删减，维护命题真值
+  connection:
+  - 保留主要事实、证据范围和结论强度
+  explanation: 摘要的取舍。依据读者任务删减，维护命题真值。
+- id: grammar-u45-1
+  pattern: 手を貸す／手が空く／顔を出す
+  meanings:
+  - 从工作和交往场合辨别引申义
+  connection:
+  - 按惯用的动词与助词整体记忆
+  explanation: 身体词与固定搭配。从工作和交往场合辨别引申义。
+- id: grammar-u45-2
+  pattern: 歯止めをかける／折り合いをつける
+  meanings:
+  - 区分措施、结果与谈判阶段
+  connection:
+  - 対象に歯止めをかける；条件で折り合う
+  explanation: 歯止め、折り合い与新闻。区分措施、结果与谈判阶段。
+- id: grammar-u45-3
+  pattern: ざっと／じっくり／～だろうか
+  meanings:
+  - 识别动作方式、实际提问或反问
+  connection:
+  - 副词修饰动作；疑问形式依语境表达态度
+  explanation: 拟态词与反问的口气。识别动作方式、实际提问或反问。
+examples:
+- id: example-u42-1
+  segments:
+  - text: 入口
+    ruby: いりぐち
+  - text: の
+  - text: 前
+    ruby: まえ
+  - text: に
+  - text: 列
+    ruby: れつ
+  - text: ができていた。そこで、
+  - text: 別
+    ruby: べつ
+  - text: の入口を
+  - text: 案内
+    ruby: あんない
+  - text: した。
+  translation: 入口前已排起队，于是工作人员引导大家去另一个入口。
+  explanation: 入口已经排起队，「そこで」引出工作人员针对排队采取的措施，请大家改走别的入口。
+  grammarIds:
+  - grammar-u42-1
+- id: example-u42-2
+  segments:
+  - text: 新
+    ruby: あたら
+  - text: しい
+  - text: 制服
+    ruby: せいふく
+  - text: は
+  - text: 高
+    ruby: たか
+  - text: い。その
+  - text: 点
+    ruby: てん
+  - text: は
+  - text: 保護者
+    ruby: ほごしゃ
+  - text: も
+  - text: 心配
+    ruby: しんぱい
+  - text: している。
+  translation: 新制服贵。家长也担心这一点。
+  explanation: 「その点」特指上一句提到的价格。家长在这里担心的是制服贵。
+  grammarIds:
+  - grammar-u42-2
+- id: example-u43-3
+  segments:
+  - text: 利用時間
+    ruby: りようじかん
+  - text: の
+  - text: 変更
+    ruby: へんこう
+  - text: に
+  - text: 伴
+    ruby: ともな
+  - text: う
+  - text: 予約内容
+    ruby: よやくないよう
+  - text: の
+  - text: 確認
+    ruby: かくにん
+  - text: をお
+  - text: 願
+    ruby: ねが
+  - text: いします。
+  translation: 因使用时间有所变更，请确认预订内容。
+  explanation: 结尾请读者核对预约内容。「利用時間の変更に伴う」交代为什么需要核对。
+  grammarIds:
+  - grammar-u43-1
+- id: example-u43-4
+  segments:
+  - text: 新方式
+    ruby: しんほうしき
+  - text: の
+  - text: 導入
+    ruby: どうにゅう
+  - text: が
+  - text: 可能
+    ruby: かのう
+  - text: かどうか、
+  - text: 技術的
+    ruby: ぎじゅつてき
+  - text: な
+  - text: 観点
+    ruby: かんてん
+  - text: から
+  - text: 検討
+    ruby: けんとう
+  - text: した。
+  translation: 从技术角度研究了新方式能否引入。
+  explanation: 研究工作已经做过，研究的问题是从技术上看能否引入新方式。实施还需要另作决定。
+  grammarIds:
+  - grammar-u43-2
+- id: example-u44-5
+  segments:
+  - text: 開館
+    ruby: かいかん
+  - text: を
+  - text: 一時間
+    ruby: いちじかん
+  - text: 早
+    ruby: はや
+  - text: めた
+  - text: 月
+    ruby: つき
+  - text: 、
+  - text: 午前中
+    ruby: ごぜんちゅう
+  - text: の
+  - text: 利用者
+    ruby: りようしゃ
+  - text: は
+  - text: 増
+    ruby: ふ
+  - text: えた。
+  translation: 把开馆时间提前一小时的那个月，上午使用人数增加了。
+  explanation: 数据只涉及提前开馆的那一个月，增加的是上午的使用人数。
+  grammarIds:
+  - grammar-u44-1
+- id: example-u44-6
+  segments:
+  - text: もっとも、
+  - text: 調査
+    ruby: ちょうさ
+  - text: は
+  - text: 雨
+    ruby: あめ
+  - text: の
+  - text: 日
+    ruby: ひ
+  - text: だけに
+  - text: 行
+    ruby: おこな
+  - text: われた。
+  translation: 不过，这项调查只在雨天进行。
+  explanation: 「もっとも」在结论后补上调查的限制。要把结果推广到晴天，还缺晴天的记录。
+  grammarIds:
+  - grammar-u44-2
+- id: example-u45-7
+  segments:
+  - text: 作業
+    ruby: さぎょう
+  - text: が
+  - text: 間
+    ruby: ま
+  - text: に
+  - text: 合
+    ruby: あ
+  - text: わないので、
+  - text: 少
+    ruby: すこ
+  - text: し
+  - text: 手
+    ruby: て
+  - text: を
+  - text: 貸
+    ruby: か
+  - text: してもらえませんか。
+  translation: 工作恐怕赶不及，能帮我搭把手吗？
+  explanation: 说话人赶不及完成工作，想请对方来帮忙。「手を貸す」在这里指实际搭把手。
+  grammarIds:
+  - grammar-u45-1
+- id: example-u45-8
+  segments:
+  - text: 双方
+    ruby: そうほう
+  - text: が
+  - text: 費用
+    ruby: ひよう
+  - text: の
+  - text: 負担
+    ruby: ふたん
+  - text: について
+  - text: 折
+    ruby: お
+  - text: り
+  - text: 合
+    ruby: あ
+  - text: いをつけた。
+  translation: 双方就费用分担取得了可以接受的折中。
+  explanation: 双方已经谈妥费用分担的办法。各自承担多少，需要查阅协议。
+  grammarIds:
+  - grammar-u45-2
+exercises:
+- id: exercise-u42
+  type: multiple_choice
+  prompt: 「大雨で道が通れなかった。そこで予定を変えた」。后一句与前一句是什么关系？
+  options:
+  - id: a
+    text: 补充无关时间
+  - id: b
+    text: 针对前述情况采取行动
+  - id: c
+    text: 否认道路受阻
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u42-1
+    role: review
+  explanation: 大雨让道路无法通行，当事人才改了行程。「そこで」引出应对这一困难的行动。
+- id: exercise-u43
+  type: multiple_choice
+  prompt: 「登録の簡素化を検討している」。明确进展是？
+  options:
+  - id: a
+    text: 正在研究怎样简化登记
+  - id: b
+    text: 登记已经取消
+  - id: c
+    text: 简化已生效
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u43-1
+    role: review
+  explanation: 「検討している」交代目前正在研究。研究的内容是简化登记，实施时间尚未公布。
+- id: exercise-u44
+  type: multiple_choice
+  prompt: 原文只报告“周末早上来访者增加”。哪种摘要保持了范围？
+  options:
+  - id: a
+    text: 营业额因此上升
+  - id: b
+    text: 所有时段来访者增加
+  - id: c
+    text: 周末早上的来访人数增加
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - c
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u44-3
+    role: review
+  explanation: 原文统计周末早上的来访人数。摘要应保留这段时间和人数这个统计项目。
+- id: exercise-u45
+  type: multiple_choice
+  prompt: 「価格面で折り合いを探っている」。报道能确认哪项进展？
+  options:
+  - id: a
+    text: 还在寻求价格上的折中
+  - id: b
+    text: 已定最终价格
+  - id: c
+    text: 已决定不再讨论
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u45-2
+    role: review
+  explanation: 「折り合いを探っている」表示双方还在寻找都能接受的价格，尚未谈妥。

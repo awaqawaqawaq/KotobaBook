@@ -1,0 +1,93 @@
+.lf-gallery {
+  width: min(100%, 808px);
+  margin-inline: auto;
+  padding: 36px 32px 52px;
+  scroll-margin-top: var(--lf-header-h);
+}
+
+.lf-gallery :is(.lf-gallery-section, .lf-gallery-specimen) {
+  scroll-margin-top: calc(var(--lf-header-h) + 18px);
+}
+
+.lf-gallery-section {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--lf-border);
+}
+
+.lf-gallery-section > h2 {
+  margin-bottom: 12px;
+}
+
+.lf-gallery-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+}
+
+.lf-gallery-nav a,
+.lf-gallery-label a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  border-radius: 4px;
+  color: var(--lf-accent);
+  font-size: 13px;
+}
+
+.lf-gallery-nav a:hover,
+.lf-gallery-label a:hover {
+  background: var(--lf-accent-soft);
+}
+
+.lf-gallery-specimen {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 12px;
+  border-block-start: 1px solid var(--lf-border);
+}
+
+.lf-gallery-label {
+  display: flex;
+  align-items: start;
+  gap: 5px;
+  color: var(--lf-muted);
+  font-size: 13px;
+  line-height: 28px;
+}
+
+.lf-gallery-label a {
+  justify-content: center;
+  width: 28px;
+}
+
+@media (max-width: 639px) {
+  .lf-gallery {
+    padding: 16px 20px 30px;
+  }
+
+  .lf-gallery-specimen {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .lf-gallery-nav a,
+  .lf-gallery-label a {
+    min-height: 44px;
+  }
+
+  .lf-gallery-label {
+    align-items: center;
+  }
+
+  .lf-gallery-label a {
+    width: 44px;
+  }
+}
+
+/* The long-form sample uses h3 for its main sections underneath the gallery title. */
+[aria-labelledby="lf-longform-title"] .lf-section-subheading {
+  font-size: var(--lf-section-size);
+  font-weight: 700;
+}

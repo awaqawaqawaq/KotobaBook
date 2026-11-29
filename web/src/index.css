@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --lf-nav-selected-bg: color-mix(in srgb, var(--lf-navigation-accent) 18%, var(--lf-surface));
+    --font-ui:
+      -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+      "PingFang SC", "Noto Sans SC", "Hiragino Sans GB", sans-serif;
+    --font-ja:
+      "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic",
+      Meiryo, sans-serif;
+    --font-mono:
+      "JetBrains Mono", "IBM Plex Mono", "SFMono-Regular", ui-monospace,
+      Consolas, monospace;
+  }
+
+  html {
+    background-color: var(--lf-canvas, #faf9f5);
+    color: var(--lf-text, #1c1b18);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  * {
+    scrollbar-width: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: var(--lf-accent-soft);
+    color: var(--lf-accent);
+  }
+
+  :focus-visible {
+    outline: none;
+  }
+
+  :is(button, a, [role="button"]):focus-visible {
+    background-color: var(--lf-surface-hover);
+  }
+
+  [lang="ja"] {
+    font-family: var(--font-ja), var(--font-ui);
+    word-break: normal;
+    line-break: strict;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

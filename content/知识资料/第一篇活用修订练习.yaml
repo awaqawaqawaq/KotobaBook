@@ -1,0 +1,162 @@
+exercises:
+  - id: exercise-u04-recipient-companion
+    type: fill_blank
+    prompt: 补出一个助词，表达“给妹妹寄照片”：妹＿写真を送ります。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - に
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 寄送物品时，接收者后接「に」。「妹に写真を送ります」表示给妹妹寄照片；「妹と写真を送ります」表示和妹妹一起寄照片。
+  - id: exercise-u04-instrument-object
+    type: multiple_choice
+    prompt: 表达“用剪刀剪纸”，依次填入「はさみ＿紙＿切ります」。
+    options:
+      - id: a
+        text: を・で
+      - id: b
+        text: で・を
+      - id: c
+        text: に・と
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 工具后接「で」，被剪的对象后接「を」。「はさみで紙を切ります」表示用剪刀剪纸。
+  - id: exercise-u04-deadline
+    type: fill_blank
+    prompt: 表达“请最迟五点回来”，用本课表示完成期限的助词组合填空：五時＿＿帰ってください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - までに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 「时间＋までに」表示完成期限。「五時までに帰ってください」要求最迟五点回来；「まで」用于动作或状态持续到某个时间。
+  - id: exercise-u04-add-location
+    type: fill_blank
+    prompt: 补出“在图书馆也学习”所需的助词组合：学校で勉強します。図書館＿＿勉強します。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - でも
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+      - kind: grammar
+        id: grammar-topic-addition
+        role: review
+    explanation: 「で」表示学习的场所，后接「も」表示也。「図書館でも勉強します」保留活动地点的关系，并添加另一个地点。
+  - id: exercise-u05-negative-u
+    type: conjugation
+    prompt: 「拾う」（ひろう，捡）是五段动词。请用平假名写出它的普通否定形。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ひろわない
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-inflection
+        role: review
+    explanation: 以「う」结尾的五段动词把「う」换成「わ」，再接「ない」，得到「拾わない」。
+  - id: exercise-u05-ichidan-past-negative
+    type: conjugation
+    prompt: 「閉める」（しめる，关闭）是一段动词。请用平假名写出它的礼貌体过去否定形式，表达“没有关闭”。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - しめませんでした
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-inflection
+        role: review
+    explanation: 「閉める」去掉「る」后接「ませんでした」，得到「閉めませんでした」。
+  - id: exercise-u05-negative-request
+    type: fill_blank
+    prompt: 用「泳ぐ」（およぐ，五段动词，游泳）表达“请不要在这里游泳”。用平假名补全：ここで＿＿ください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - およがないで
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-inflection
+        role: review
+    explanation: 否定请求使用「ない形＋でください」。「泳ぐ」的否定形是「泳がない」，因此填「およがないで」。
+  - id: exercise-u05-wish-past
+    type: conjugation
+    prompt: 用「食べる」（たべる，一段动词）表达“以前想吃”。请用平假名写出普通体形式。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - たべたかった
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-inflection
+        role: review
+    explanation: 「食べます」去掉「ます」接「たい」，得到「食べたい」；「たい」的过去形式是「たかった」，所以是「食べたかった」。
+  - id: exercise-u06-past-negative
+    type: conjugation
+    prompt: 「高い」（たかい）可以表示价格贵。请用平假名写出普通过去否定形式，表达“当时不贵”。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - たかくなかった
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-adjective-inflection
+        role: review
+    explanation: い形容词把末尾的「い」换成「くなかった」，得到「高くなかった」。
+  - id: exercise-u06-action-modifier
+    type: fill_blank
+    prompt: 用な形容词「丁寧」（ていねい，仔细）表达“请仔细写”。用平假名补全：＿＿書いてください。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ていねいに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-adjective-inflection
+        role: review
+    explanation: な形容词修饰动词时接「に」。「丁寧に書く」表示仔细写，提出请求时使用「丁寧に書いてください」。
+  - id: exercise-u06-adjust-brightness
+    type: multiple_choice
+    prompt: 表达“我把屏幕调亮了”，「画面を明るく＿＿」应选哪项？「画面」（がめん）表示屏幕。
+    options:
+      - id: a
+        text: なりました
+      - id: b
+        text: しました
+      - id: c
+        text: でした
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-adjective-inflection
+        role: review
+    explanation: 主动调整使用「对象を＋形容词く＋する」。「画面を明るくしました」表示把屏幕调亮了；描述屏幕变亮则用「画面が明るくなりました」。
+  - id: exercise-u06-comparison-build
+    type: fill_blank
+    prompt: 表达“北屋比南屋亮”，用本课的比较句型补全平假名部分：北の部屋の＿＿南の部屋より明るいです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - ほうが
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-degree-comparison
+        role: review
+    explanation: 「AのほうがBより＋形容词」表示A比B更具有某种性质。比较标准是南屋，要说明北屋更亮，因此使用「北の部屋のほうが」。

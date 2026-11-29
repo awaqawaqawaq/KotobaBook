@@ -1,0 +1,430 @@
+grammarPoints:
+  - id: grammar-u32-1
+    pattern: 样态そうだ／传闻そうだ
+    meanings:
+      - 根据迹象作判断，或转述听说的消息
+    connection:
+      - 连用形或形容词词干＋そう；普通形＋そう
+    explanation: 样态「そうだ」接ます形去掉ます后的部分，表示看样子要发生；传闻「そうだ」接普通形，表示听说。
+  - id: grammar-u32-2
+    pattern: だろう／かもしれない／はず／ようだ／らしい／に違いない
+    meanings:
+      - 判断的依据与确信程度
+    connection:
+      - 普通形等＋判断成分，名词修饰接续因形式而异
+    explanation: 「はずだ」表示根据已知情况作出的预期，「に違いない」表示说话人确信某个判断。
+  - id: grammar-u32-3
+    pattern: とみられる／ことがうかがえる
+    meanings:
+      - 书面语中的预测与根据迹象作出的判断
+    connection:
+      - 普通形＋とみられる／普通形＋ことがうかがえる／名词＋がうかがえる
+    explanation: 「とみられる」常用于报道中的预测，表示预计、被认为；「がうかがえる」表示可以从迹象中看出。
+  - id: grammar-u33-1
+    pattern: あまり／全然／必ずしも～ない
+    meanings:
+      - 程度、频率与范围的否定
+    connection:
+      - 程度或范围副词配否定
+    explanation: 「あまり～ない」表示程度或频率不高，「全然～ない」表示完全不……，「必ずしも～ない」表示未必……。
+  - id: grammar-u33-2
+    pattern: わけではない／とは限らない
+    meanings:
+      - 纠正解释或否定必然联系
+    connection:
+      - 普通形等＋わけではない／普通形＋とは限らない
+    explanation: 「わけではない」表示并非……，常用于修正理解；「とは限らない」表示未必……，否定某种结果必然成立。
+  - id: grammar-u33-3
+    pattern: ないことはない／ないでもない
+    meanings:
+      - 作有保留的肯定
+    connection:
+      - 前项否定＋弱肯定结构
+    explanation: 「ないことはない」「ないでもない」表示并非不……，用于有保留地肯定某种可能性或意愿。
+  - id: grammar-u34-1
+    pattern: だけ／しか～ない／のみ／ばかり
+    meanings:
+      - 排他、书面限制、偏多或近似
+    connection:
+      - 名词或数量＋限定成分
+    explanation: 「だけ」「のみ」「しか～ない」表示只、仅。「のみ」偏书面，「しか」与否定搭配。「ばかり」可表示偏多、反复或约数。
+  - id: grammar-u34-2
+    pattern: こそ／さえ／すら／まで
+    meanings:
+      - 焦点、意外项与最低条件
+    connection:
+      - 被强调的项目＋提示成分
+    explanation: 「こそ」突出强调对象；「さえ」「すら」「まで」可以表示连……都……；「さえ～ば」表示只要满足某项条件便足够。
+  - id: grammar-u34-3
+    pattern: に限る／に限らず／を除いて／にかかわらず／にとどまらない
+    meanings:
+      - 适用范围与例外
+    connection:
+      - 范围名词＋限定或排除表达
+    explanation: 「に限る」表示仅限，「に限らず」表示不限于，「を除いて」表示除……之外，「にかかわらず」表示无论某条件如何。
+  - id: grammar-u35-1
+    pattern: のだ／んだ／わけだ
+    meanings:
+      - 把事实当作解释、据已知信息得出结论
+    connection:
+      - 普通形等＋解释形式
+    explanation: 「のだ／んだ」用于解释原因和背景；「わけだ」用于根据已知情况得出结论，可表示难怪、也就是说。
+  - id: grammar-u35-2
+    pattern: わけではない／がない／にはいかない
+    meanings:
+      - 区分纠正、强烈排除及处境约束
+    connection:
+      - 普通形＋わけ及判断结尾
+    explanation: 「わけではない」表示并非……，「わけがない」表示不可能……，「わけにはいかない」表示情理或处境不允许做某事。
+  - id: grammar-u35-3
+    pattern: はずだ／はずがない／というわけで／だからといって
+    meanings:
+      - 有根据的预期，以及对推论的限制
+    connection:
+      - 根据＋预期；接续表达连接结论
+    explanation: 「はずだ」表示根据计划、约定等作出的预期，「はずがない」强烈否定可能性。「からといって」常与否定搭配，限制从某理由推出的结论。
+  - id: grammar-u36-1
+    pattern: ものだ／ことだ／ことに／だけに／だけあって
+    meanings:
+      - 一般感慨、建议、格外感受与符合期待
+    connection:
+      - 普通形等接评价形式
+    explanation: 「ものだ」可表示一般经验、感慨或过去习惯；「ことだ」可提出建议；「ことに」引出感受；「だけあって」肯定符合期待的表现。
+  - id: grammar-u36-2
+    pattern: にすぎない／にほかならない
+    meanings:
+      - 限制数量或评价；郑重肯定判断
+    connection:
+      - 名词等＋限定判断
+    explanation: 「にすぎない」表示只不过是，限制数量、程度或评价；「にほかならない」表示正是，用于郑重确认判断。
+  - id: grammar-u36-3
+    pattern: ～てならない／～てたまらない／～ずにはいられない
+    meanings:
+      - 程度强烈或难以克制的行为
+    connection:
+      - 感情状态的て形；动词否定词干＋ずにはいられない
+    explanation: 「てたまらない」「てならない」强调强烈感受。「ずにはいられない」表示忍不住做某事，接动词ない形去掉ない后的部分；する变为せず。
+  - id: grammar-u37-1
+    pattern: について／に関して／に対して／にとって／として
+    meanings:
+      - 讨论主题、行为对象、评价立场与身份
+    connection:
+      - 名词＋复合形式
+    explanation: 「について／に関して」引出主题，「に対して」标记行为或态度的对象，「にとって」表示评价立场，「として」表示身份或用途。
+  - id: grammar-u37-2
+    pattern: において／に応じて／に即して
+    meanings:
+      - 领域定位、随条件调整和符合实际
+    connection:
+      - 地点、领域、条件或现实情况＋相应形式
+    explanation: 「において」表示地点、时期或领域，「に応じて」表示随条件调整，「に即して」表示符合实际情况。
+  - id: grammar-u37-3
+    pattern: をめぐって／を中心に／という観点から
+    meanings:
+      - 讨论的议题、中心与观察角度
+    connection:
+      - 议题、中心或视角＋相关形式
+    explanation: 「をめぐって」引出讨论、争论等围绕的议题，「を中心に」表示主要人物、地点或对象，「という観点から」表示观察角度。
+examples:
+  - id: example-u32-1
+    segments:
+      - text: 雨
+        ruby: あめ
+      - text: が
+      - text: 降
+        ruby: ふ
+      - text: りそうです。
+    translation: 看样子快下雨了。
+    explanation: 样态「そうだ」接动词ます形去掉ます后的部分：「降ります→降りそうです」。
+    grammarIds:
+      - grammar-u32-1
+  - id: example-u32-2
+    segments:
+      - text: 靴
+        ruby: くつ
+      - text: がない。
+      - text: 先
+        ruby: さき
+      - text: に
+      - text: 出
+        ruby: で
+      - text: たようだ。
+    translation: 鞋不在，看来已经先出门了。
+    grammarIds:
+      - grammar-u32-2
+    explanation: ""
+  - id: example-u33-3
+    segments:
+      - text: 全員
+        ruby: ぜんいん
+      - text: が
+      - text: 賛成
+        ruby: さんせい
+      - text: したわけではありません。
+    translation: 并非所有人都表示了赞成。
+    grammarIds:
+      - grammar-u33-1
+    explanation: ""
+  - id: example-u33-4
+    segments:
+      - text: 自分
+        ruby: じぶん
+      - text: で
+      - text: 試
+        ruby: ため
+      - text: したわけではなく、
+      - text: 店員
+        ruby: てんいん
+      - text: さんに
+      - text: 聞
+        ruby: き
+      - text: いたんです。
+    translation: 我并没有亲自试过，是听店员说的。
+    explanation: 「わけではなく」是「わけではない」的连接形式，后接进一步说明。
+    grammarIds:
+      - grammar-u33-2
+  - id: example-u34-5
+    segments:
+      - text: あと
+      - text: 二日
+        ruby: ふつか
+      - text: しかありません。
+    translation: 只剩两天了。
+    grammarIds:
+      - grammar-u34-1
+    explanation: ""
+  - id: example-u34-6
+    segments:
+      - text: 今度
+        ruby: こんど
+      - text: こそ、
+      - text: 最後
+        ruby: さいご
+      - text: まで
+      - text: 読
+        ruby: よ
+      - text: みたい。
+    translation: 这一次一定要读完。
+    grammarIds:
+      - grammar-u34-2
+    explanation: ""
+  - id: example-u35-7
+    segments:
+      - text: 暖房
+        ruby: だんぼう
+      - text: が
+      - text: 止
+        ruby: と
+      - text: まっていたんですね。
+      - text: 寒
+        ruby: さむ
+      - text: いわけです。
+    translation: 原来暖气停了，怪不得冷。
+    grammarIds:
+      - grammar-u35-1
+    explanation: ""
+  - id: example-u35-8
+    segments:
+      - text: 約束
+        ruby: やくそく
+      - text: したので、
+      - text: 今
+        ruby: いま
+      - text: さら
+      - text: 断
+        ruby: ことわ
+      - text: るわけにはいきません。
+    translation: 已经答应了，事到如今不好再推掉。
+    explanation: 「今さら」表示事到如今，常用于已经迟了或现在改变不合适的情况。
+    grammarIds:
+      - grammar-u35-2
+  - id: example-u36-9
+    segments:
+      - text: さすが
+      - text: 毎日
+        ruby: まいにち
+      - text: 練習
+        ruby: れんしゅう
+      - text: しているだけあって、
+      - text: 音
+        ruby: おと
+      - text: が
+      - text: 安定
+        ruby: あんてい
+      - text: しています。
+    translation: 不愧每天练习，声音很稳。
+    grammarIds:
+      - grammar-u36-1
+    explanation: ""
+  - id: example-u36-10
+    segments:
+      - text: 利用者
+        ruby: りようしゃ
+      - text: が
+      - text: 増
+        ruby: ふ
+      - text: えたといっても、まだ
+      - text: 試行期間
+        ruby: しこうきかん
+      - text: の
+      - text: 数字
+        ruby: すうじ
+      - text: にすぎません。
+    translation: 使用者虽增加了，这终究只是试行期间的数据。
+    explanation: 「といっても」表示虽说……，后面通常补充限制或修正。
+    grammarIds:
+      - grammar-u36-2
+  - id: example-u37-11
+    segments:
+      - text: 利用者
+        ruby: りようしゃ
+      - text: にとって
+      - text: 便利
+        ruby: べんり
+      - text: でも、
+      - text: 店側
+        ruby: みせがわ
+      - text: にとって
+      - text: 使
+        ruby: つか
+      - text: いやすいとは
+      - text: 限
+        ruby: かぎ
+      - text: らない。
+    translation: 即使对使用者方便，对店家也未必易用。
+    grammarIds:
+      - grammar-u37-1
+    explanation: ""
+  - id: example-u37-12
+    segments:
+      - text: 必要
+        ruby: ひつよう
+      - text: に
+      - text: 応
+        ruby: おう
+      - text: じて
+      - text: 休憩
+        ruby: きゅうけい
+      - text: を
+      - text: 取
+        ruby: と
+      - text: ってください。
+    translation: 请按需要休息。
+    grammarIds:
+      - grammar-u37-2
+    explanation: ""
+exercises:
+  - id: exercise-u32
+    type: multiple_choice
+    prompt: 「駅は混みそうだ」和「駅は混むそうだ」哪句转述别人的判断？
+    options:
+      - id: a
+        text: 第一句
+      - id: b
+        text: 第二句
+      - id: c
+        text: 两句都必须来自新闻
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u32-1
+        role: review
+    explanation: 「混むそうだ」把消息当作听来的说法转述。「混みそうだ」根据眼下情形判断可能拥挤。
+  - id: exercise-u33
+    type: multiple_choice
+    prompt: 「すべての席が埋まったわけではない」。订票人可以据此判断什么？
+    options:
+      - id: a
+        text: 一张票都没卖
+      - id: b
+        text: 没有全部坐满
+      - id: c
+        text: 所有座位都满了
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u33-2
+        role: review
+    explanation: 「すべて～わけではない」表示并非全部如此。「席が埋まる」表示座位满了。
+  - id: exercise-u34
+    type: multiple_choice
+    prompt: 「経験の有無にかかわらず応募可」。応募是报名。有何要求？
+    options:
+      - id: a
+        text: 有经验才可报名
+      - id: b
+        text: 只招没有经验者
+      - id: c
+        text: 有无经验均可报名
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u34-3
+        role: review
+    explanation: 「経験の有無」包括有经验和没有经验两种情况，二者都可报名。
+  - id: exercise-u35
+    type: multiple_choice
+    prompt: 「入りたくないわけではないが、入るわけにはいかない」。哪项符合原句？
+    options:
+      - id: a
+        text: 缺乏兴趣是唯一原因
+      - id: b
+        text: 并不排斥进去，但处境不允许
+      - id: c
+        text: 已经进去了
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u35-2
+        role: review
+    explanation: 「入りたくないわけではない」表示并非不想进去；「入るわけにはいかない」表示处境或情理不允许进去。
+  - id: exercise-u36
+    type: multiple_choice
+    prompt: 「一つの可能性にすぎない」。发言者怎样评价这个解释？
+    options:
+      - id: a
+        text: 认定它是唯一原因
+      - id: b
+        text: 排除它发生的可能
+      - id: c
+        text: 把它当作一种可能，还没有定论
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u36-2
+        role: review
+    explanation: 「にすぎない」把这个解释保留为一种可能，尚不足以定论。
+  - id: exercise-u37
+    type: multiple_choice
+    prompt: 「研究者として学生について書いた」。作者以什么身份、写谁？
+    options:
+      - id: a
+        text: 以研究者身份写学生
+      - id: b
+        text: 以学生身份写研究者
+      - id: c
+        text: 研究者和学生合写
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u37-1
+        role: review
+    explanation: 「として」表示身份，「について」表示谈论或写作的主题。

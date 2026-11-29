@@ -1,0 +1,292 @@
+grammarPoints:
+  - id: grammar-u38-1
+    pattern: は／が
+    meanings:
+      - 「は」提示话题或对照项；「が」标记主语，可突出需要确认的对象
+    connection:
+      - 名词性成分＋は／が；宾语提示为话题时通常以は替换を
+    explanation: 「は」提出要谈论的对象，话题可以是主语，也可以是宾语等其他成分。「が」标记主语；回答「誰が」时，用「私が」等形式明确焦点。
+  - id: grammar-u38-2
+    pattern: には／にも／こそ／さえ
+    meanings:
+      - 在原有格关系上增加话题、添加、强调或极端举例的含义
+    connection:
+      - に／で／へ／から等格助词＋は／も；名词性成分＋こそ／さえ
+    explanation: 「には」「にも」由格助词「に」与「は／も」组合而成，保留地点、对象等关系，同时表达话题、对照或添加。「こそ」强调特定对象，「さえ」举出超出一般预期的极端项。
+  - id: grammar-u38-3
+    pattern: は的对照与省略
+    meanings:
+      - 对照不同事项；省略语境中可以明确识别的成分
+    connection:
+      - 对照项＋は；主语、宾语等可以在语境明确时省略
+    explanation: 「は」可以对照多个事项，如「午前は空いているが、午後は忙しい」。对照用法本身不等于「只有」。连续交谈或叙述中，已经明确的人或物可省略，后续句子仍可继续谈论同一对象。
+  - id: grammar-u39-1
+    pattern: よ／ね／よね／かな／な／ぞ
+    meanings:
+      - 告知、提醒、寻求认同、确认、自问、感叹
+    connection:
+      - 普通体或礼貌体句末＋よ／ね／よね；名词、な形容词直接接かな，其他谓语以普通形接かな
+    explanation: 「よ」常用于告知和提醒，「ね」常用于寻求认同或共同感叹，「よね」确认已有认识。「かな」表示疑惑，也可委婉询问；「な／なあ」常用于感叹，「ぞ」语气较强。
+  - id: grammar-u39-2
+    pattern: って／じゃん／口语缩约与倒装
+    meanings:
+      - 口语中的引用、话题提示、缩约及句末补说
+    connection:
+      - 引语普通形＋って；名词＋って提示话题；ている→てる，ておく→とく，でおく→どく，てしまう→ちゃう
+    explanation: 「って」可以引用、转述消息，也可以提示话题。「じゃん」常表达提醒、发现或反驳。「てる」「とく」「ちゃう」等缩约保留原有语法意义，后续活用随缩约后的形式变化。会话也可在谓语后补充宾语、地点等成分。
+  - id: grammar-u39-3
+    pattern: んだけど／相づち／后项省略
+    meanings:
+      - 解释情况、引出请求、委婉表达不便；交谈中表示正在听或已经理解
+    connection:
+      - 动词、い形容词普通形＋んだけど；名词、な形容词＋なんだけど；礼貌形式为んですが
+    explanation: 「んだけど」由「んだ」与「けど」构成，可为问题或请求作铺垫，后项也可省略。「はい」「うん」等相づち是交谈中的简短回应，可以表示正在听，是否同意需要结合具体问答。
+  - id: grammar-u40-1
+    pattern: です・ます／お～になる／特殊尊敬语
+    meanings:
+      - 对听话人使用礼貌体；对动作主体使用尊敬语
+    connection:
+      - お＋动词ます形去掉ます＋になる；动词れる／られる形；专用尊敬动词
+    explanation: 「です／ます」表示对听话人的礼貌；「お～になる」「いらっしゃる」等尊敬语用于受尊重者的动作。尊敬语也可以采用普通体，如向朋友说「先生はお帰りになった」。
+  - id: grammar-u40-2
+    pattern: お／ご～する／いたす／伺う／参る／いただく
+    meanings:
+      - 谦称自己一方的动作；郑重自述；表示接受对方所做的事
+    connection:
+      - お＋动词ます形去掉ます＋する／いたす；ご＋动作性名词＋する／いたす；人に＋ていただく
+    explanation: 「お／ご～する」「伺う」「拝見する」等用于谦称己方与受尊重者有关的动作。「参る」「おる」「いたす」等用于郑重自述。「人に～ていただく」表示接受该人所做的事，实际动作由该人执行。
+  - id: grammar-u40-3
+    pattern: 内外关系／尊敬与谦让的方向
+    meanings:
+      - 根据自己一方与外部人员的关系选择敬称和敬语
+    connection:
+      - 对外说明己方人员：姓氏或职务の姓氏＋谦逊、郑重表达；说明对方人员：敬称＋适当尊敬形式
+    explanation: 代表公司或家庭对外说话时，通常把所属成员作为自己一方，省去己方人员姓名后的敬称，使用「外出しております」等郑重表达。对内称呼上司时，仍可使用职称和尊敬语。
+  - id: grammar-u41-1
+    pattern: 恐れ入りますが／ちょっと／いただけますか
+    meanings:
+      - 礼貌请求、征求许可、提出条件或委婉建议
+    connection:
+      - ていただけますか／ていただけないでしょうか；てもよろしいでしょうか；ていただければ；使役形＋ていただければ
+    explanation: 「ていただけますか」请求对方做某事，「てもよろしいでしょうか」请求允许自己做某事。「恐れ入りますが」「お手数ですが」常用来缓和请求。「ていただければ」将对方的行动作为条件；「させていただければ」表示如果能获准由自己行动。
+  - id: grammar-u41-2
+    pattern: 検討する／かねる／とは言い切れない
+    meanings:
+      - 考虑后答复、委婉拒绝、保留判断
+    connection:
+      - 动词ます形去掉ます＋かねる；普通形＋とは言い切れない，名词、な形容词肯定形式保留だ
+    explanation: 「検討する」表示研究、考虑某事，并未直接承诺接受。「かねる」常表示因立场、条件等难以行动，用于正式的婉拒。「とは言い切れない」表示无法断言某个判断成立，不等于断言相反内容。
+  - id: grammar-u41-3
+    pattern: ということでよろしいですか／分かりました
+    meanings:
+      - 确认自己对安排的理解；明确表示理解或接受
+    connection:
+      - 名词或动词普通形＋ということでよろしいですか；名词＋でよろしいですか
+    explanation: 「ということでよろしいですか」请求对方确认自己概括的安排。「そのとおりです」确认内容正确，「承知しました」「かしこまりました」常用于接受交办事项；「分かりました」表示理解，也可接受请求。
+examples:
+  - id: example-u38-1
+    segments:
+      - text: 誰
+        ruby: だれ
+      - text: が
+      - text: 鍵
+        ruby: かぎ
+      - text: を
+      - text: 持
+        ruby: も
+      - text: っていますか。
+      - text: 私
+        ruby: わたし
+      - text: が持っています。
+    translation: 谁拿着钥匙？我拿着。
+    explanation: 疑问词「誰」作主语时使用「が」。回答也用「私が」等主语形式，明确所询问的人。
+    grammarIds:
+      - grammar-u38-1
+  - id: example-u38-2
+    segments:
+      - text: 京都
+        ruby: きょうと
+      - text: には
+      - text: 行
+        ruby: い
+      - text: きましたが、
+      - text: 奈良
+        ruby: なら
+      - text: には行っていません。
+    translation: 京都去过了，奈良还没去。
+    explanation: 「には」由目的地的「に」与对照的「は」组成，用来比较两个目的地。
+    grammarIds:
+      - grammar-u38-2
+  - id: example-u39-3
+    segments:
+      - text: そこ、
+      - text: 段差
+        ruby: だんさ
+      - text: がありますよ。
+    translation: 那儿有个台阶，当心。
+    explanation: 句末「よ」用于提醒听者注意某项信息。
+    grammarIds:
+      - grammar-u39-1
+  - id: example-u39-4
+    segments:
+      - text: もう
+      - text: 送
+        ruby: おく
+      - text: っといたよ、
+      - text: 昨日
+        ruby: きのう
+      - text: の
+      - text: 資料
+        ruby: しりょう
+      - text: 。
+    translation: 昨天那份资料，我已经先发了。
+    explanation: 「送っといた」由「送っておいた」缩约而来，表示提前发送。「昨日の資料」在句末补充宾语。
+    grammarIds:
+      - grammar-u39-2
+  - id: example-u40-5
+    segments:
+      - text: 先生
+        ruby: せんせい
+      - text: はもうお
+      - text: 帰
+        ruby: かえ
+      - text: りになりました。
+    translation: 老师已经回去了。
+    explanation: 「帰る」使用「お＋帰り＋になる」构成尊敬语，礼貌体过去形式为「お帰りになりました」。
+    grammarIds:
+      - grammar-u40-1
+  - id: example-u40-6
+    segments:
+      - text: 私
+        ruby: わたし
+      - text: からお
+      - text: 客様
+        ruby: きゃくさま
+      - text: にご
+      - text: 説明
+        ruby: せつめい
+      - text: いたします。
+    translation: 由我向客户说明。
+    explanation: 「ご説明いたす」由「ご＋説明＋いたす」构成，谦称己方向客户说明的动作，语气比「ご説明する」更郑重。
+    grammarIds:
+      - grammar-u40-2
+  - id: example-u41-7
+    segments:
+      - text: 恐
+        ruby: おそ
+      - text: れ
+      - text: 入
+        ruby: い
+      - text: りますが、
+      - text: 今日中
+        ruby: きょうじゅう
+      - text: にご
+      - text: 確認
+        ruby: かくにん
+      - text: いただけますか。
+    translation: 麻烦您，能在今天之内确认吗？
+    explanation: 「ご確認いただけますか」通过「いただく」的可能疑问形式提出请求。「恐れ入りますが」是礼貌的请求开场语。
+    grammarIds:
+      - grammar-u41-1
+  - id: example-u41-8
+    segments:
+      - text: その
+      - text: 条件
+        ruby: じょうけん
+      - text: ではお
+      - text: 引
+        ruby: ひ
+      - text: き
+      - text: 受
+        ruby: う
+      - text: けしかねますが、
+      - text: 納期
+        ruby: のうき
+      - text: の
+      - text: 変更
+        ruby: へんこう
+      - text: は
+      - text: 可能
+        ruby: かのう
+      - text: でしょうか。
+    translation: 按这个条件恕难承接，交付日期能调整吗？
+    explanation: 「お引き受けしかねます」由「お引き受けし」接「かねます」构成，用于正式婉拒。「その条件では」限定拒绝所针对的条件。
+    grammarIds:
+      - grammar-u41-2
+exercises:
+  - id: exercise-u38
+    type: multiple_choice
+    prompt: 前一句问「どなたが担当ですか」。哪一句直接补足缺的信息？
+    options:
+      - id: a
+        text: 担当もいます。
+      - id: b
+        text: 私が担当です。
+      - id: c
+        text: 書類はここです。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u38-1
+        role: review
+    explanation: 「どなた」是「誰」的礼貌说法，作疑问主语时使用「が」。回答「私が担当です」用「私が」明确负责人。
+  - id: exercise-u39
+    type: multiple_choice
+    prompt: 甲说「まだ途中なんだけど」、乙回「うん、続けて」。乙明确表示什么？
+    options:
+      - id: a
+        text: 整体方案已批准
+      - id: b
+        text: 反对甲
+      - id: c
+        text: 请甲继续说
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u39-3
+        role: review
+    explanation: 「うん」是简短接话；「続けて」是「続ける」的て形，在此构成请求，表示请继续讲。
+  - id: exercise-u40
+    type: multiple_choice
+    prompt: 「先生にご説明いただきました」。实际作说明的人是谁？
+    options:
+      - id: a
+        text: 老师
+      - id: b
+        text: 写这句话的人
+      - id: c
+        text: 还没人说明
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u40-2
+        role: review
+    explanation: 「人にご説明いただく」表示接受该人的说明，因此实际作说明的是老师。「先生にご説明する」才表示自己向老师说明。
+  - id: exercise-u41
+    type: multiple_choice
+    prompt: 客户说「社内で検討し、木曜までに返事します」。确定了什么？
+    options:
+      - id: a
+        text: 已接受价格
+      - id: b
+        text: 周四开始执行
+      - id: c
+        text: 将内部研究，并在周四前答复
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-u41-2
+        role: review
+    explanation: 「検討する」表示研究、考虑；「木曜までに返事する」承诺在周四以前答复。这些表达没有表示已经接受条件。

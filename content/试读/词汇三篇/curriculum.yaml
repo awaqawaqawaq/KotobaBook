@@ -1,0 +1,18 @@
+authoringVersion: 1
+packageId: draft-v003-v005
+course:
+  id: course-v003-v005
+  title: 按读音背日语常用词
+  description: 中文母语者词汇审阅稿
+units:
+- id: unit-v003-v005
+  order: 1
+  title: 按读音背日语常用词
+  description: あい・あく・あつ・あん，かい・がい・かく・がく，こう・ごう・きょう。
+  chapters:
+  - V003-あい・あく・あつ・あん.md
+  - V004-かい・がい・かく・がく.md
+  - V005-こう・ごう・きょう.md
+knowledgeFiles:
+- ../../知识资料/共享词条.yaml
+- 知识资料.yaml

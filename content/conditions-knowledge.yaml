@@ -1,0 +1,152 @@
+grammarPoints:
+- id: grammar-nara
+  pattern: ～なら
+  meanings:
+  - 承接对方刚提到的话题或打算
+  connection:
+  - 名词＋なら
+  - 动词普通形＋なら
+  explanation: 根据对方提到的情况给出建议。
+- id: grammar-condition-to
+  pattern: ～と
+  meanings:
+  - 通常结果或随后发现的情况
+  connection:
+  - 动词辞书形＋と
+  explanation: 机器说明中常引出规律；叙述中也能引出实际发现。
+- id: grammar-condition-ba
+  pattern: ～ば
+  meanings:
+  - 成立条件
+  connection:
+  - 动词ば形／い形容词去い＋ければ
+  explanation: 「ば」表示结果成立的条件，五段动词改为え段加ば，一段动词去る接れば，い形容词去い接ければ。
+- id: grammar-condition-tara
+  pattern: ～たら
+  meanings:
+  - 完成前件后再行动或有所发现
+  connection:
+  - 动词た形＋ら／名词＋だったら
+  explanation: 「普通过去形式＋ら」构成「たら」，可以表示假设、某事完成后的行动或实际发现。
+- id: grammar-condition-nakutemo
+  pattern: ～なくても
+  meanings:
+  - 即使不……也……
+  connection:
+  - 否定なくて＋も
+  explanation: 即使前项不成立，后项依然成立。
+examples:
+- id: example-kyoto-arrival
+  segments:
+  - text: 京都
+    ruby: きょうと
+  - text: に
+  - text: 着
+    ruby: つ
+  - text: いたら、
+  - text: 電話
+    ruby: でんわ
+  - text: して。
+  translation: 到了京都给我打个电话。
+  explanation: ''
+- id: example-kyoto-plan
+  segments:
+  - text: 京都に
+  - text: 行
+    ruby: い
+  - text: く
+  - text: なら
+    grammarIds:
+    - grammar-nara
+  - text: 、先に
+  - text: 宿
+    ruby: やど
+  - text: を
+  - text: 予約
+    ruby: よやく
+  - text: して。
+  translation: 要去京都的话，先把住处订好。
+  explanation: ''
+  grammarIds:
+  - grammar-nara
+exercises:
+- id: exercise-book-before-travel
+  type: multiple_choice
+  prompt: 小田打算去京都，你建议他出发前订房。接在「宿は早めに予約したほうがいいよ」前面，该用哪一句？
+  options:
+  - id: arrival
+    text: 京都に着いたら、
+  - id: plan
+    text: 京都に行くなら、
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - plan
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-nara
+    role: review
+  explanation: 「なら」承接对方去京都的打算，现在就可以建议先订房。「着いたら」会把动作安排在到达以后。
+
+- id: exercise-u19-arrival-request
+  type: fill_blank
+  prompt: 用「着く」（つく）的たら形式表达“到了车站以后，请打电话”。用平假名补全：駅に＿＿、電話してください。
+  grading:
+    mode: exact
+    acceptedAnswers:
+      - ついたら
+  knowledgeRefs:
+    - kind: grammar
+      id: grammar-condition-tara
+      role: review
+  explanation: 「着く」的た形为「着いた」，加「ら」得到「着いたら」，以到达完成为后续行动的条件。
+- id: exercise-u19-ba-transfer
+  type: conjugation
+  prompt: 「拾う」（ひろう，五段动词）表示捡到。请用平假名写出“如果捡到”的ば形。
+  grading:
+    mode: exact
+    acceptedAnswers:
+      - ひろえば
+  knowledgeRefs:
+    - kind: grammar
+      id: grammar-condition-ba
+      role: review
+  explanation: 五段动词把词尾换成同一行的え段，再接「ば」。「拾う」变为「拾えば」。
+- id: exercise-u19-no-reservation
+  type: multiple_choice
+  prompt: 活动允许没有预约的人入场。公告应采用哪句？
+  options:
+    - id: a
+      text: 予約がなければ入れません。
+    - id: b
+      text: 予約がなくても入れます。
+    - id: c
+      text: 予約があっても入れません。
+  grading:
+    mode: exact
+    acceptedAnswers:
+      - b
+  knowledgeRefs:
+    - kind: grammar
+      id: grammar-condition-nakutemo
+      role: review
+  explanation: 「なくても」表示即使没有某个条件，结果仍成立。「予約がなくても入れます」明确允许未预约者入场。
+- id: exercise-u19-past-discovery
+  type: multiple_choice
+  prompt: 要报告已经发生的“打开门一看，有只猫”，哪句合适？
+  options:
+    - id: a
+      text: ドアを開けたら、猫がいました。
+    - id: b
+      text: ドアを開けたら、猫を呼んでください。
+    - id: c
+      text: ドアを開けるなら、猫を呼びましょう。
+  grading:
+    mode: exact
+    acceptedAnswers:
+      - a
+  knowledgeRefs:
+    - kind: grammar
+      id: grammar-condition-tara
+      role: review
+  explanation: 「たら」可以描述实际发现，后半句用过去式「いました」报告当时看见猫。另两项分别提出请求和建议。

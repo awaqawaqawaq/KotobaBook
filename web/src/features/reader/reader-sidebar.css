@@ -1,0 +1,42 @@
+.lf-reader-directory nav { padding-block: 12px; row-gap: 6px; }
+.lf-reader-directory .lf-unit-title { white-space: normal; }
+.lf-reader-directory .lf-course-list {
+  max-height: calc(100dvh - var(--lf-header-h) - 145px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-snap-type: y mandatory;
+}
+.lf-reader-directory .lf-course-list button {
+  font-size: 15px;
+  scroll-snap-align: start;
+}
+
+@media (width < 1024px) {
+  .lf-reader-directory { max-width: 752px; margin-inline: auto; }
+}
+
+@media (min-width: 1024px) {
+  .lf-reader-columns {
+    --lf-reader-top: calc(var(--lf-header-h) + 1.5rem);
+    display: grid;
+    grid-template-columns: auto minmax(0, 752px);
+    column-gap: 24px;
+    justify-content: center;
+  }
+  .lf-reader-directory {
+    grid-area: 1 / 1 / span 2;
+    position: sticky;
+    top: var(--lf-reader-top);
+  }
+  .lf-reader-directory:has([aria-expanded="true"]) { width: 240px; }
+  .lf-reader-columns > .lf-lesson-meta { grid-area: 1 / 2; }
+  .lf-reader-columns > article { grid-area: 2 / 2; }
+}
+@media (min-width: 1280px) {
+  .lf-reader-columns {
+    grid-template-columns: var(--lf-desktop-columns);
+    column-gap: var(--lf-desktop-gap);
+  }
+  .lf-reader-directory { width: min(100%, 280px); }
+  .lf-reader-directory:has([aria-expanded="true"]) { width: min(100%, 280px); }
+}

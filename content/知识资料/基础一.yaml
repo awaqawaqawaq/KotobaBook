@@ -1,0 +1,165 @@
+grammarPoints:
+  - id: grammar-word-formation
+    pattern: 語の構成
+    meanings:
+      - 区分构词与句中接续
+    connection:
+      - 构词成分组成词；助词附在词或短语后标记关系。
+    explanation: 语素是有意义的最小语言成分。多个构词成分可以组成复合词，例如「学生＋証」组成「学生証」。
+  - id: grammar-nominal-predicate
+    pattern: 名詞＋だ／です
+    meanings:
+      - 以名词作身份或类别判断
+    connection:
+      - 名词＋だ／です；过去用だった／でした。
+    explanation: 名词谓语常用于说明身份、类别、时间或地点。「です」表示礼貌，过去形式为「でした」，否定形式为「ではありません」。
+  - id: grammar-noun-no
+    pattern: 名詞＋の＋名詞
+    meanings:
+      - 前项限定后项名词
+    connection:
+      - 前项名词＋の＋中心名词
+    explanation: の可标记所有者、内容或所属机构。
+  - id: grammar-question-ka
+    pattern: ～ですか
+    meanings:
+      - 询问身份、类别或未知信息
+    connection:
+      - 礼貌谓语＋か
+    explanation: 礼貌体陈述句末尾加「か」构成疑问句。「何ですか」询问事物，「誰ですか」询问人。
+examples:
+  - id: example-sister-gives-ticket
+    segments:
+      - text: 姉
+        ruby: あね
+      - text: が
+      - text: 私
+        ruby: わたし
+      - text: に
+      - text: 切符
+        ruby: きっぷ
+      - text: をくれた。
+    translation: 姐姐给了我一张票。
+    grammarIds: []
+    explanation: ""
+  - id: example-student-id
+    segments:
+      - text: これは
+      - text: 学生証
+        ruby: がくせいしょう
+      - text: です。
+    translation: 这是学生证。
+    grammarIds:
+      - grammar-word-formation
+      - grammar-nominal-predicate
+    explanation: ""
+  - id: example-identity-student
+    segments:
+      - text: 学生
+        ruby: がくせい
+      - text: です。
+    translation: 我是学生。
+    grammarIds:
+      - grammar-nominal-predicate
+    explanation: ""
+  - id: example-what-is-this
+    segments:
+      - text: これは
+      - text: 何
+        ruby: なん
+      - text: ですか。
+    translation: 这是什么？
+    grammarIds:
+      - grammar-question-ka
+    explanation: ""
+exercises:
+  - id: exercise-student-card
+    type: multiple_choice
+    prompt: 图书馆清单上的「学生証」指什么？
+    options:
+      - id: a
+        text: 一个人的身份
+      - id: b
+        text: 能证明学生身份的证件
+      - id: c
+        text: 一句自我介绍
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-word-formation
+        role: review
+    explanation: 「学生証」是复合名词，表示证明学生身份的证件。「証」在这里表示证明或证件。
+  - id: exercise-quiet-noun
+    type: multiple_choice
+    prompt: 哪一项能直接放在「部屋」前面，表达“安静的房间”？
+    options:
+      - id: a
+        text: 静かだ
+      - id: b
+        text: 静かな
+      - id: c
+        text: 静かを
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-word-formation
+        role: review
+    explanation: 「静か」修饰「部屋」要加「な」。直接描述房间安静时才用「静かです」。
+  - id: exercise-identity-past
+    type: multiple_choice
+    prompt: 哪句明确说“当时不是学生”？
+    options:
+      - id: a
+        text: 学生でした。
+      - id: b
+        text: 学生ではありませんでした。
+      - id: c
+        text: 学生です。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-nominal-predicate
+        role: review
+    explanation: 「名词＋ではありませんでした」是名词谓语的礼貌体过去否定形式。
+  - id: exercise-owner-question
+    type: multiple_choice
+    prompt: 回答「これは誰の本ですか」，哪一句能补足对方询问的信息？
+    options:
+      - id: a
+        text: はい、本です。
+      - id: b
+        text: 私の本です。
+      - id: c
+        text: いいえ、学生です。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-noun-no
+        role: review
+      - kind: grammar
+        id: grammar-question-ka
+        role: review
+    explanation: 「誰の＋名词」询问所属者，「私の本」表示我的书。
+  - id: exercise-foundation-photo-check
+    type: multiple_choice
+    prompt: 根据森课后发的消息，哪一句可写入活动记录？
+    options:
+      - { id: a, text: 妹妹从中心借了相机，森用它拍了一张照片。 }
+      - { id: b, text: 森把妹妹用森的相机拍的一张照片发给了朋友。 }
+      - { id: c, text: 朋友拍了妹妹的照片，把它发给森。 }
+    grading: { mode: exact, acceptedAnswers: [ b ] }
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-case-roles, role: review }
+    explanation: 「妹が」标记拍摄者，「私のカメラで」表示使用森的相机。「森さんは友達に写真を送りました」表示森把照片发给朋友。

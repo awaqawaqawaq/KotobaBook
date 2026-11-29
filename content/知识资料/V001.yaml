@@ -1,0 +1,307 @@
+words:
+- id: word-onaji
+  surface: 同じ
+  reading: おなじ
+  meanings:
+  - 相同；同一个
+  pos: 连体修饰，也可作谓语
+  collocations:
+  - 同じ店（同一家店）
+- id: word-katsudou
+  surface: 活動
+  reading: かつどう
+  meanings:
+  - 开展活动
+  pos: 名词、する动词
+  collocations:
+  - 清掃活動に参加する（参加清扫活动）
+- id: word-undou
+  surface: 運動
+  reading: うんどう
+  meanings:
+  - 运动、锻炼
+  pos: 名词、する动词
+  collocations:
+  - 毎朝運動する（每天早上锻炼）
+- id: word-ugoku
+  surface: 動く
+  reading: うごく
+  meanings:
+  - 移动、运转
+  pos: 自动词
+  collocations:
+  - 時計が動く（钟在走）
+- id: word-jidou
+  surface: 自動
+  reading: じどう
+  meanings:
+  - 自动
+  pos: 名词
+  collocations:
+  - 自動で開く（自动打开）
+- id: word-doubutsu
+  surface: 動物
+  reading: どうぶつ
+  meanings:
+  - 动物
+  pos: 名词
+  collocations:
+  - 動物の写真（动物照片）
+- id: word-douyou
+  surface: 同様
+  reading: どうよう
+  meanings:
+  - 同样，相似
+  pos: 名词、形容动词
+  collocations:
+  - 前回と同様に（和上次一样）
+- id: word-idou
+  surface: 移動
+  reading: いどう
+  meanings:
+  - 转移地点
+  pos: 名词、する动词
+  collocations:
+  - 徒歩で移動する（步行前往）
+- id: word-higashi
+  surface: 東
+  reading: ひがし
+  meanings:
+  - 东方、东边
+  pos: 名词
+  collocations:
+  - 駅の東（车站以东）
+- id: word-ugokasu
+  surface: 動かす
+  reading: うごかす
+  meanings:
+  - 挪动、使运转
+  pos: 他动词
+  collocations:
+  - 体を動かす（活动身体）
+- id: word-dousa
+  surface: 動作
+  reading: どうさ
+  meanings:
+  - 动作；设备或程序运行
+  pos: 名词、する动词
+  collocations:
+  - 動作をまねする（模仿动作）
+- id: word-douitsu
+  surface: 同一
+  reading: どういつ
+  meanings:
+  - 同一
+  pos: 名词
+  collocations:
+  - 同一人物（同一个人）
+- id: word-douryou
+  surface: 同僚
+  reading: どうりょう
+  meanings:
+  - 同事
+  pos: 名词
+  collocations:
+  - 職場の同僚（单位的同事）
+- id: word-doui
+  surface: 同意
+  reading: どうい
+  meanings:
+  - 同意
+  pos: 名词、する动词
+  collocations:
+  - 提案に同意する（赞同提议）
+- id: word-touzai
+  surface: 東西
+  reading: とうざい
+  meanings:
+  - 东西两个方向、东西方
+  pos: 名词
+  collocations:
+  - 東西に長い（东西跨度长）
+- id: word-higashigawa
+  surface: 東側
+  reading: ひがしがわ
+  meanings:
+  - 东侧
+  pos: 名词
+  collocations:
+  - 駅の東側（车站东侧）
+- id: word-higashiguchi
+  surface: 東口
+  reading: ひがしぐち
+  meanings:
+  - 东出口
+  pos: 名词
+  collocations:
+  - 東口で待つ（在东口等）
+examples:
+- id: example-onaji-price
+  segments:
+  - text: この
+  - text: 二
+    ruby: ふた
+  - text: つ、
+  - text: 値段
+    ruby: ねだん
+  - text: は
+  - text: 同
+    ruby: おな
+    wordId: word-onaji
+  - text: じ
+    wordId: word-onaji
+  - text: ですか。
+  translation: 这两样东西价格一样吗？
+  explanation: 同じ在句末说明两件商品的价钱相同。
+  grammarIds: []
+- id: example-onaji-price-reply
+  segments:
+  - text: はい、
+  - text: 同
+    ruby: おな
+    wordId: word-onaji
+  - text: じ
+    wordId: word-onaji
+  - text: です。
+  translation: 对，一样。
+  explanation: 双方已经知道说的是价格，回答中可以省略値段。
+  grammarIds: []
+- id: example-same-day
+  segments:
+  - text: 二人
+    ruby: ふたり
+  - text: は
+  - text: 同
+    ruby: おな
+    wordId: word-onaji
+  - text: じ
+    wordId: word-onaji
+  - text: 日
+    ruby: ひ
+  - text: に
+  - text: 着
+    ruby: つ
+  - text: いた。
+  translation: 两人是同一天到的。
+  explanation: 同じ日限定日期，一个上午到、一个傍晚到也可以。
+  grammarIds: []
+- id: example-same-time
+  segments:
+  - text: 二人
+    ruby: ふたり
+  - text: は
+  - text: 同
+    ruby: どう
+    wordId: word-douji
+  - text: 時
+    ruby: じ
+    wordId: word-douji
+  - text: に
+  - text: 着
+    ruby: つ
+  - text: いた。
+  translation: 两人同时到了。
+  explanation: 同時に限定到达的时刻。
+  grammarIds: []
+- id: example-chair-moved
+  segments:
+  - text: 椅子
+    ruby: いす
+  - text: が
+  - text: 動
+    ruby: うご
+    wordId: word-ugoku
+  - text: いた
+    wordId: word-ugoku
+  - text: 。
+  translation: 椅子动了一下。
+  explanation: 椅子是移动的物体。
+  grammarIds: []
+- id: example-move-chair
+  segments:
+  - text: 椅子
+    ruby: いす
+  - text: を
+  - text: 動
+    ruby: うご
+    wordId: word-ugokasu
+  - text: かした
+    wordId: word-ugokasu
+  - text: 。
+  translation: 把椅子挪了一下。
+  explanation: 椅子を标出被人挪动的东西。
+  grammarIds: []
+- id: example-east-exit-meet
+  segments:
+  - text: 東口
+    ruby: ひがしぐち
+    wordId: word-higashiguchi
+  - text: で
+  - text: 待
+    ruby: ま
+  - text: ってる。
+  translation: 我在东口等你。
+  explanation: 东口是等候的地点。
+  grammarIds: []
+exercises:
+- id: exercise-v001-button
+  type: multiple_choice
+  prompt: 要同时按下两个按钮。「二つのボタンを＿＿押してください。」
+  options:
+  - id: a
+    text: 同じ
+  - id: b
+    text: 同時に
+  - id: c
+    text: 共同で
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: word
+    id: word-douji
+    role: review
+  explanation: 同時に限定按下的时间。
+- id: exercise-v001-clock
+  type: multiple_choice
+  prompt: ① 時計が動かない。② 時計を動かさないで。哪组意思正确？
+  options:
+  - id: a
+    text: ①钟不走了，②请别挪钟。
+  - id: b
+    text: ①请别挪钟，②钟不走了。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: word
+    id: word-ugoku
+    role: review
+  - kind: word
+    id: word-ugokasu
+    role: review
+  explanation: 動かない是動く的否定；動かさないで是请对方不要挪动。
+- id: exercise-v001-east
+  type: multiple_choice
+  prompt: 「東京駅の東口」里两个「東」依次怎么读？
+  options:
+  - id: a
+    text: とう・とう
+  - id: b
+    text: ひがし・とう
+  - id: c
+    text: とう・ひがし
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - c
+  knowledgeRefs:
+  - kind: word
+    id: word-toukyou
+    role: review
+  - kind: word
+    id: word-higashiguchi
+    role: review
+  explanation: 東京读とうきょう，東口读ひがしぐち。

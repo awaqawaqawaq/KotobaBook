@@ -1,0 +1,418 @@
+grammarPoints:
+  - id: grammar-place-event
+    pattern: 場所に物がある／場所で行事がある
+    meanings:
+      - 设施在某地，活动在某地举行
+    connection:
+      - 地点＋に／で＋对象がある
+    explanation: ある指设施的存在时，地点用に。会議等事件举行的场所用で。
+  - id: grammar-desire
+    pattern: ～たい／～てほしい
+    meanings:
+      - 想做某事或希望他人去做
+    connection:
+      - ます前的形式＋たい／て形＋ほしい
+    explanation: 「たい」表示自己想做某事，「てほしい」表示希望别人做某事。
+  - id: grammar-intended-choice
+    pattern: ～つもり／ことにする／ことになる
+    meanings:
+      - 本人打算、作出选择、已有安排
+    connection:
+      - 动词普通形＋つもり／动词辞书形或ない形＋ことにする・なる
+    explanation: 「ことにする」表示作出决定，「ことになる」表示某项安排或结果已经形成。
+  - id: grammar-permission-scope
+    pattern: ～てもいい／～なくてもいい／～てはいけない
+    meanings:
+      - 允许做、允许不做或禁止做
+    connection:
+      - て形＋もいい／否定なくて＋もいい／て形＋はいけない
+    explanation: 「てもいい」表示可以做，「なくてもいい」表示可以不做，「てはいけない」表示禁止做。
+  - id: grammar-obligation-source
+    pattern: ～なければならない／～ざるを得ない
+    meanings:
+      - 义务与情势所迫
+    connection:
+      - ない形换成なければ＋ならない／ない前的形式＋ざるを得ない（する用せざる）
+    explanation: 「なければならない」表示必须做，「ざるを得ない」表示受条件限制不得不做。
+  - id: grammar-speaker-offer
+    pattern: ～ませんか／～ましょうか
+    meanings:
+      - 邀请一起行动或主动提出帮忙
+    connection:
+      - ます前的形式＋ませんか／ましょうか
+    explanation: 「ませんか」可以邀请对方一起行动。「ましょうか」可以主动提供帮助，也可以提议共同做某事。
+  - id: grammar-listener-request
+    pattern: ～てもらえますか／～てください
+    meanings:
+      - 请求他人帮助或请对方照做
+    connection:
+      - て形＋もらえますか／ください
+    explanation: 「てもらえますか」礼貌地请求对方帮助，「てください」直接提出请求或指示。
+  - id: grammar-giving-view
+    pattern: あげる／くれる／もらう
+    meanings:
+      - 交接与叙述视角
+    connection:
+      - 提供者が接受者に物をあげる・くれる／接受者が来源に・から物をもらう
+    explanation: 「あげる」表示给予别人，「くれる」表示别人给予我方，「もらう」以接受者为主语，表示得到物品。
+  - id: grammar-benefaction
+    pattern: ～てくれる／～てもらう
+    meanings:
+      - 从给予或接受的一方叙述帮助
+    connection:
+      - て形＋くれる／もらう
+    explanation: 「てくれる」以提供帮助的人为主语，「てもらう」以接受帮助的人为主语。
+  - id: grammar-passive-view
+    pattern: ～れる／～られる
+    meanings:
+      - 由承受动作或受影响的人叙述
+    connection:
+      - 五段あ段＋れる（う用わ）／一段去る＋られる
+    explanation: 被动句以承受动作或受影响的一方为主语。行动者常用「に」，如「先生に褒められた」（受到老师表扬）。
+  - id: grammar-causative-agent
+    pattern: ～せる／～させる／使役被动
+    meanings:
+      - 要求或许可他人行动，或从执行者叙述受要求之事
+    connection:
+      - 五段あ段＋せる（う用わ）／一段去る＋させる；再接被动
+    explanation: 使役形表示让别人行动，使役被动表示被要求或被迫进行某项行动。
+examples:
+  - id: example-entrance-map
+    segments:
+      - text: 入口
+        ruby: いりぐち
+      - text: に
+      - text: 案内図
+        ruby: あんないず
+      - text: があります。
+    translation: 入口处有平面图。
+    grammarIds:
+      - grammar-place-event
+    explanation: ""
+  - id: example-cross-park
+    segments:
+      - text: 公園
+        ruby: こうえん
+      - text: を
+      - text: 通
+        ruby: とお
+      - text: って、
+      - text: 駅
+        ruby: えき
+      - text: に
+      - text: 行
+        ruby: い
+      - text: きます。
+    translation: 穿过公园去车站。
+    grammarIds:
+      - grammar-case-roles
+    explanation: ""
+  - id: example-rw-desire-seat
+    segments:
+      - text: 隣
+        ruby: となり
+      - text: に
+      - text: 座
+        ruby: すわ
+      - text: ってほしい。
+    translation: 我希望你坐我旁边。
+    grammarIds:
+      - grammar-desire
+    explanation: ""
+  - id: example-rw-optional-form
+    segments:
+      - text: 付
+        ruby: つ
+      - text: き
+      - text: 添
+        ruby: そ
+      - text: いの
+      - text: 方
+        ruby: かた
+      - text: は、ここに
+      - text: 名前
+        ruby: なまえ
+      - text: を
+      - text: 書
+        ruby: か
+      - text: かなくてもいいですよ。
+    translation: 陪同人员可以不用在这里填姓名。
+    explanation: 「付き添い」表示陪同的人。「なくてもいい」表示不必做，允许不填写。
+    grammarIds:
+      - grammar-permission-scope
+  - id: example-rw-offer
+    segments:
+      - text: 荷物
+        ruby: にもつ
+      - text: 、
+      - text: 持
+        ruby: も
+      - text: ちましょうか。
+    translation: 我帮你拿行李吧？
+    grammarIds:
+      - grammar-speaker-offer
+    explanation: ""
+  - id: example-rw-receive-ticket
+    segments:
+      - text: 私
+        ruby: わたし
+      - text: は
+      - text: 姉
+        ruby: あね
+      - text: に
+      - text: 切符
+        ruby: きっぷ
+      - text: をもらった。
+    translation: 我从姐姐那里拿到了票。
+    grammarIds:
+      - grammar-giving-view
+    explanation: ""
+  - id: example-rw-praise
+    segments:
+      - text: みんなの
+      - text: 前
+        ruby: まえ
+      - text: で
+      - text: 先生
+        ruby: せんせい
+      - text: に
+      - text: 褒
+        ruby: ほ
+      - text: められた。
+    translation: 老师当着大家的面表扬了我。
+    explanation: 「褒める」是一段动词，被动形为「褒められる」，过去式为「褒められた」。
+    grammarIds:
+      - grammar-passive-view
+exercises:
+  - id: exercise-u07-ask-location
+    type: fill_blank
+    prompt: 问“老师在哪里？”，请用平假名补出疑问词和地点助词。先生は＿＿いますか。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - どこに
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 询问人的位置用「人はどこにいますか」。「どこ」表示哪里，「に」标记存在的位置。
+  - id: exercise-park-route
+    type: multiple_choice
+    prompt: 「川沿いの道を通って、駅に着いた。」川沿いの道是沿河的小路。说话人明确说已经到达哪里？
+    options:
+      - id: a
+        text: 沿河道路的起点
+      - id: b
+        text: 车站
+      - id: c
+        text: 公园
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 「道を通って」表示经过这条路，「駅に着いた」表示到了车站。
+  - id: exercise-staff-location
+    type: multiple_choice
+    prompt: 游览说明写「広場で演奏会があります」。広場是广场，演奏会是音乐会。这里说明了什么？
+    options:
+      - id: a
+        text: 音乐会在广场举行
+      - id: b
+        text: 广场有一栋永久的音乐厅
+      - id: c
+        text: 参演者已抵达广场
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-place-event
+        role: review
+    explanation: 「ある」表示活动举行时，举办地点使用助词「で」。
+  - id: exercise-rw-desire
+    type: multiple_choice
+    prompt: 有人说「兄にも手伝ってほしい」（手伝う意为帮忙）。这句话表达谁的意愿？
+    options:
+      - id: a
+        text: 哥哥已经答应帮忙
+      - id: b
+        text: 说话人希望哥哥也来帮忙
+      - id: c
+        text: 哥哥本人说他想帮忙
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-desire
+        role: review
+    explanation: 「人に＋てほしい」表示希望该人采取行动，「も」表示也。
+  - id: exercise-rw-rules
+    type: multiple_choice
+    prompt: 通知写「欠席の方は提出しなくてもかまいません」。かまいません表示“也没关系”。缺席者可以怎样做？
+    options:
+      - id: a
+        text: 必须提交
+      - id: b
+        text: 不得提交
+      - id: c
+        text: 可以不提交
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-permission-scope
+        role: review
+    explanation: 「なくてもかまいません」表示可以不做，因此缺席者无需提交。
+  - id: exercise-rw-offer
+    type: multiple_choice
+    prompt: 你手里拿着箱子，对方问「そちらも運びましょうか」。对方提议由谁搬？
+    options:
+      - id: a
+        text: 由听者替对方搬
+      - id: b
+        text: 由说话人来搬那个箱子
+      - id: c
+        text: 由第三人来搬
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-speaker-offer
+        role: review
+    explanation: 「ましょうか」在这里表示主动帮忙，搬箱子的是提出这句话的人。
+  - id: exercise-rw-benefit
+    type: multiple_choice
+    prompt: 「先輩に書類を見直していただいた。」先輩是前辈，書類是文件，見直す是重新检查。谁检查了文件？
+    options:
+      - id: a
+        text: 说话人替前辈检查
+      - id: b
+        text: 前辈替说话人检查
+      - id: c
+        text: 句子表示尚未检查
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-benefaction
+        role: review
+    explanation: 帮忙审文件的是前辈。「いただいた」由得到帮助的人使用，带有对前辈的敬意。
+  - id: exercise-rw-causative
+    type: multiple_choice
+    prompt: 「店長に閉店まで待たされた。」谁一直等到店铺打烊？
+    options:
+      - id: a
+        text: 店长
+      - id: b
+        text: 被店长要求留下等候的人
+      - id: c
+        text: 商店全体顾客
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-causative-agent
+        role: review
+    explanation: 「待たされた」是「待たせられた」的常用缩约。店长让人等，等到打烊的是受他要求的人。
+  - id: exercise-intent-delegate
+    type: multiple_choice
+    prompt: 主办方说「作品は金曜から受け取れます。代理の方にお願いする場合は、先にお名前をお知らせください」。参加者回复「では、姉に頼んでみます」。哪项记录准确？
+    options:
+      - id: a
+        text: 姐姐已经答应代领，主办方也已经完成登记。
+      - id: b
+        text: 从周五起可领取，参加者准备问姐姐，若委托代领还需先报姓名。
+      - id: c
+        text: 必须由姐姐在周五当天领取。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-intended-choice, role: review }
+      - { kind: grammar, id: grammar-permission-scope, role: review }
+    explanation: 「金曜から」表示从周五起，「頼んでみます」表示准备试着拜托。「場合は」引出委托代领时的要求。
+  - id: exercise-agent-receipt
+    type: multiple_choice
+    prompt: 「姉に頼まれて、係の人に箱を開けてもらいました。中身は自分で確かめました」。实际是谁开箱，谁核对物品？
+    options:
+      - { id: a, text: 姐姐开箱，工作人员核对。 }
+      - { id: b, text: 说话人开箱，姐姐核对。 }
+      - { id: c, text: 工作人员开箱，说话人亲自核对。 }
+    grading:
+      mode: exact
+      acceptedAnswers: [ c ]
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-benefaction, role: review }
+      - { kind: grammar, id: grammar-passive-view, role: review }
+    explanation: 姐姐托说话人办事，工作人员应请求开了箱。最后的「自分で確かめました」说明核对物品的是说话人自己。
+  - id: exercise-u07-no-one
+    type: fill_blank
+    prompt: 房间里一个人也没有。用「いる」的礼貌否定形式填空，只填写空缺部分：部屋には誰も＿＿。
+    grading:
+      mode: exact
+      acceptedAnswers: [ いません ]
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-place-event, role: review }
+    explanation: 「いる」的礼貌否定形式为「いません」。「誰も」与否定形式搭配，表示一个人也没有。
+  - id: exercise-u07-study-place
+    type: fill_blank
+    prompt: 我在学校学习。补入一个助词：学校＿＿勉強します。
+    grading:
+      mode: exact
+      acceptedAnswers: [ で ]
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-case-roles, role: review }
+    explanation: 学习属于动作，动作发生的场所使用「で」。「学校にいます」则表示人在学校。
+  - id: exercise-u07-walk-bounds
+    type: multiple_choice
+    prompt: 从家步行到车站。「家」读いえ。选择正确的句子。
+    options:
+      - { id: a, text: 家から駅まで歩きます。 }
+      - { id: b, text: 家まで駅から歩きます。 }
+      - { id: c, text: 家で駅を歩きます。 }
+    grading:
+      mode: exact
+      acceptedAnswers: [ a ]
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-case-roles, role: review }
+    explanation: 「から」表示起点，「まで」表示终点。B 表示从车站步行到家，起点和终点与题意相反。
+  - id: exercise-u07-route-connect
+    type: fill_blank
+    prompt: 穿过公园去学校。把「通る」变成适当的形式，只填写空缺部分：公園を＿＿、学校に行きます。
+    grading:
+      mode: exact
+      acceptedAnswers: [ 通って, とおって ]
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-verb-inflection, role: review }
+      - { kind: grammar, id: grammar-case-roles, role: review }
+    explanation: 「通る」是五段动词，て形为「通って」。用て形连接经过公园和去学校两个连续动作。
+  - id: exercise-u07-turn-request
+    type: multiple_choice
+    prompt: 请在银行前面右转。「銀行」读ぎんこう。选择正确的说法。
+    options:
+      - { id: a, text: 銀行の前に右で曲がってください。 }
+      - { id: b, text: 銀行の前で右に曲がってください。 }
+      - { id: c, text: 銀行の前で右に曲がりますか。 }
+    grading:
+      mode: exact
+      acceptedAnswers: [ b ]
+    knowledgeRefs:
+      - { kind: grammar, id: grammar-case-roles, role: review }
+      - { kind: grammar, id: grammar-listener-request, role: review }
+    explanation: 转弯地点用「で」，方向用「に」。「曲がってください」提出请求，「曲がりますか」则构成疑问句。

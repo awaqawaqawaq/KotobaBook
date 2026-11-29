@@ -1,0 +1,284 @@
+grammarPoints:
+  - id: grammar-verb-events
+    pattern: 動作・変化・状態
+    meanings:
+      - 动词可以报告行为、变化或状态
+    connection:
+      - 名词短语＋动词谓语
+    explanation: 动词可以表示动作、变化或状态。「が」常标记主语，「を」常标记他动词的宾语。
+  - id: grammar-transitive-intransitive
+    pattern: 自動詞・他動詞
+    meanings:
+      - 从事物的变化或人的行为叙述事件
+    connection:
+      - 名词＋が＋自动词／名词＋を＋他动词
+    explanation: 报告门开了用開く，报告有人把门打开用開ける。
+  - id: grammar-case-roles
+    pattern: 格助詞
+    meanings:
+      - 标记参与者、目标、地点、手段和范围
+    connection:
+      - 名词或名词短语＋が・を・に・で・へ・と・から・まで・より
+    explanation: 助词接在名词或名词短语后，表示它与谓语的关系，如「学校で読む」表示阅读地点，「学校に行く」表示目的地。
+  - id: grammar-topic-addition
+    pattern: は・も
+    meanings:
+      - 话题与追加
+    connection:
+      - 名词或格助词短语＋は／も
+    explanation: は提出所谈对象，も表示在已有对象之外追加。
+  - id: grammar-verb-inflection
+    pattern: 動詞の活用
+    meanings:
+      - 从辞书形生成各接续形式并反向还原
+    connection:
+      - 五段换段、一段去る、する和来る使用各自范式。
+    explanation: て形与た形共享音便分组，行く有常用例外。
+  - id: grammar-adjective-inflection
+    pattern: イ形容詞・ナ形容詞
+    meanings:
+      - 表示性质，修饰名词或动作
+    connection:
+      - 高い山・高くなる／静かな町・静かになる
+    explanation: い形容词直接修饰名词，な形容词加「な」修饰名词。修饰动词时，分别使用「く」和「に」。
+  - id: grammar-degree-comparison
+    pattern: より・ほど
+    meanings:
+      - 指出比较基准、判断是否达到其程度
+    connection:
+      - 基准＋より；基准＋ほど＋否定
+    explanation: ほう指出相较的一方，ほど与否定组合说明程度未达到基准。
+examples:
+  - id: example-hand-map
+    segments:
+      - text: 友達
+        ruby: ともだち
+      - text: に
+      - text: 地図
+        ruby: ちず
+      - text: を
+      - text: 渡
+        ruby: わた
+      - text: した。
+    translation: 我把地图递给了朋友。
+    grammarIds:
+      - grammar-verb-events
+      - grammar-case-roles
+    explanation: ""
+  - id: example-door-opens
+    segments:
+      - text: ドアが
+      - text: 開
+        ruby: あ
+      - text: いた。
+    translation: 门开了。
+    grammarIds:
+      - grammar-transitive-intransitive
+    explanation: ""
+  - id: example-open-door
+    segments:
+      - text: ドアを
+      - text: 開
+        ruby: あ
+      - text: けた。
+    translation: 把门打开了。
+    grammarIds:
+      - grammar-transitive-intransitive
+    explanation: ""
+  - id: example-library-book
+    segments:
+      - text: 私
+        ruby: わたし
+      - text: が
+      - text: 図書館
+        ruby: としょかん
+      - text: で
+      - text: 本
+        ruby: ほん
+      - text: を
+      - text: 読
+        ruby: よ
+      - text: む。
+    translation: 我在图书馆读书。
+    grammarIds:
+      - grammar-case-roles
+    explanation: ""
+  - id: example-library-check
+    segments:
+      - text: 所蔵
+        ruby: しょぞう
+      - text: を
+      - text: 確認
+        ruby: かくにん
+      - text: してください。
+    translation: 请确认馆藏情况。
+    explanation: 「所蔵」表示收藏、馆藏。「確認する」的て形为「確認して」，接「ください」表示请求确认。
+    grammarIds:
+      - grammar-verb-inflection
+  - id: example-quiet-town
+    segments:
+      - text: ここは
+      - text: 静
+        ruby: しず
+      - text: かな
+      - text: 町
+        ruby: まち
+      - text: です。
+    translation: 这里是一座安静的小城。
+    grammarIds:
+      - grammar-adjective-inflection
+    explanation: ""
+  - id: example-speak-softly
+    segments:
+      - text: もう
+      - text: 少
+        ruby: すこ
+      - text: し
+      - text: 静
+        ruby: しず
+      - text: かに
+      - text: 話
+        ruby: はな
+      - text: してください。
+    translation: 请再轻声一点。
+    grammarIds:
+      - grammar-adjective-inflection
+    explanation: ""
+exercises:
+  - id: exercise-door-result
+    type: multiple_choice
+    prompt: 只报告观察到的变化“门开了”，选哪句？
+    options:
+      - id: a
+        text: ドアが開いた。
+      - id: b
+        text: ドアを開けた。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-transitive-intransitive
+        role: review
+    explanation: 「開く」是自动词，描述门打开这一变化；「開ける」是他动词，表示打开门的动作。
+  - id: exercise-hand-roles
+    type: multiple_choice
+    prompt: 「山田さんに鍵を渡しました」中，山田是？
+    options:
+      - id: a
+        text: 交出钥匙的人
+      - id: b
+        text: 收到钥匙的人
+      - id: c
+        text: 钥匙的制造者
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-events
+        role: review
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 「人に物を渡す」表示把某物交给某人，「に」标记接收者。
+  - id: exercise-place-particles
+    type: multiple_choice
+    prompt: 依次填入「家＿働く」「家＿いる」「家＿出る」。
+    options:
+      - id: a
+        text: に・で・を
+      - id: b
+        text: で・に・を
+      - id: c
+        text: で・を・に
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 活动场所用「で」，存在的位置用「に」，离开的地方可以用「を」。
+  - id: exercise-source-path
+    type: multiple_choice
+    prompt: 「駅から公園まで歩いた」从哪里开始走？
+    options:
+      - id: a
+        text: 公园
+      - id: b
+        text: 车站
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - b
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-case-roles
+        role: review
+    explanation: 「地点＋から」表示从该处出发，「地点＋まで」表示移动到该处为止。
+  - id: exercise-new-verb-conjugate
+    type: conjugation
+    prompt: 「包む」（つつむ，包裹）是五段动词。请用平假名写出它的て形。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - つつんで
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-inflection
+        role: review
+    explanation: 五段动词「つつむ」以「む」结尾，换成「んで」得到「つつんで」。
+  - id: exercise-reverse-iku
+    type: reading
+    prompt: 「駅へ行ってください」表示“请去车站”。把「行って」还原成辞书形，用平假名回答。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - いく
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-verb-inflection
+        role: review
+    explanation: 去车站用「行く」。「行く」的て形特殊，写「行って」，还原成假名是「いく」。
+  - id: exercise-clean-room
+    type: multiple_choice
+    prompt: “干净的房间”的自然说法是？
+    options:
+      - id: a
+        text: きれい部屋
+      - id: b
+        text: きれく部屋
+      - id: c
+        text: きれいな部屋
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - c
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-adjective-inflection
+        role: review
+    explanation: 「きれい」是な形容词，修饰名词时加「な」。
+  - id: exercise-temperature-compare
+    type: multiple_choice
+    prompt: 「今日は昨日ほど暑くない」表示什么？
+    options:
+      - id: a
+        text: 今天没有昨天那么热。
+      - id: b
+        text: 昨天没有今天那么热。
+      - id: c
+        text: 两天一样热。
+    grading:
+      mode: exact
+      acceptedAnswers:
+        - a
+    knowledgeRefs:
+      - kind: grammar
+        id: grammar-degree-comparison
+        role: review
+    explanation: 昨天的炎热程度是比较标准。「ほど」与否定搭配，说明今天没有昨天热。

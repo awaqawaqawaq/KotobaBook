@@ -1,0 +1,73 @@
+exercises:
+- id: exercise-u32-hearsay-form
+  type: multiple_choice
+  prompt: 天气预报说明天有雨。选择明确转述预报内容的句子。
+  options:
+  - {id: a, text: 天気予報によると、明日は雨が降りそうです。}
+  - {id: b, text: 天気予報によると、明日は雨が降るそうです。}
+  - {id: c, text: 天気予報によると、明日は雨が降るようにします。}
+  grading: {mode: exact, acceptedAnswers: [b]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u32-1, role: review}
+  explanation: 传闻「そうだ」接普通形，使用「降るそうです」。样态「降りそうです」表达根据迹象作出的判断。
+- id: exercise-u32-appearance-form
+  type: fill_blank
+  prompt: 用「いい」和样态「そう」表达“这个方法看起来不错”。只填空缺部分：この方法は＿＿です。
+  grading: {mode: exact, acceptedAnswers: [よさそう]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u32-1, role: review}
+  explanation: 「いい」的样态形式使用「よさそうだ」，礼貌形式为「よさそうです」。
+- id: exercise-u32-noun-you
+  type: fill_blank
+  prompt: 使用「ようだ」表达“今天好像休息”。只填空缺部分：今日は休み＿＿です。
+  grading: {mode: exact, acceptedAnswers: [のよう]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u32-1, role: review}
+  explanation: 名词接推测「ようだ」时使用「名词＋の＋ようだ」，因此为「休みのようです」。
+- id: exercise-u32-expectation
+  type: multiple_choice
+  prompt: 已经收到预约确认，按规定九点开门。要表达“按理九点应该开门”，哪项最合适？
+  options:
+  - {id: a, text: 九時に開くはずです。}
+  - {id: b, text: 九時に開きたいです。}
+  - {id: c, text: 九時に開いたそうです。}
+  grading: {mode: exact, acceptedAnswers: [a]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u32-2, role: review}
+  explanation: 「はずだ」表示根据规定、约定等已知理由作出的预期。B 表示愿望，C 转述过去已经开门的消息。
+- id: exercise-u32-negative-scope
+  type: multiple_choice
+  prompt: 「来られそうにありません」表达什么？
+  options:
+  - {id: a, text: 听说决定不来。}
+  - {id: b, text: 已经来过了，但没有见到。}
+  - {id: c, text: 从目前的情况看，似乎无法来。}
+  grading: {mode: exact, acceptedAnswers: [c]}
+  knowledgeRefs:
+  - {kind: grammar, id: grammar-u32-1, role: review}
+  explanation: 「来られる」是可能形，后接样态否定「そうにありません」，表示看来不具备来的条件。
+- {"id": "exercise-u33-all", "type": "multiple_choice", "prompt": "选择表示“没有人赞成”的句子。", "options": [{"id": "a", "text": "全員が賛成したわけではない。"}, {"id": "b", "text": "誰も賛成しなかった。"}, {"id": "c", "text": "田中さんだけ賛成しなかった。"}], "grading": {"mode": "exact", "acceptedAnswers": ["b"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u33-2", "role": "review"}], "explanation": "「誰も＋否定」表示谁也没有做。A 表示并非全员赞成，C 表示只有田中没赞成。"}
+- {"id": "exercise-u33-only", "type": "multiple_choice", "prompt": "「田中さんしか来なかった」与哪句意思相近？", "options": [{"id": "a", "text": "田中さんだけ来なかった。"}, {"id": "b", "text": "来なかったのは田中さんだけだ。"}, {"id": "c", "text": "来たのは田中さんだけだ。"}], "grading": {"mode": "exact", "acceptedAnswers": ["c"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-1", "role": "review"}], "explanation": "「しか～ない」表示排他限定，整句表示只有田中来了。"}
+- {"id": "exercise-u33-certainty", "type": "fill_blank", "prompt": "用「とは限らない」补全“专家也未必总是正确”。只填空缺部分：専門家でも、いつも正しい＿＿。", "grading": {"mode": "exact", "acceptedAnswers": ["とは限らない", "とは限りません", "とはかぎらない", "とはかぎりません"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u33-2", "role": "review"}], "explanation": "い形容词普通形直接接「とは限らない」，礼貌形式为「とは限りません」。"}
+- {"id": "exercise-u33-obligation", "type": "multiple_choice", "prompt": "选择表示“因为已经答应了，不能不去”的句子。", "options": [{"id": "a", "text": "約束したので、行かないわけにはいかない。"}, {"id": "b", "text": "約束したので、行かないことはない。"}, {"id": "c", "text": "約束したので、行かなくてもいい。"}], "grading": {"mode": "exact", "acceptedAnswers": ["a"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u35-2", "role": "review"}], "explanation": "动词ない形接「わけにはいかない」表示无法免除该行动。B 是有保留的肯定，C 表示可以不去。"}
+- {"id": "exercise-u34-particle", "type": "fill_blank", "prompt": "用「しか」表达“只能在这里买到”。只填空缺部分：ここ＿＿買えません。", "grading": {"mode": "exact", "acceptedAnswers": ["でしか"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-1", "role": "review"}], "explanation": "地点助词「で」保留，后接「しか」，谓语使用否定形式。"}
+- {"id": "exercise-u34-sae", "type": "fill_blank", "prompt": "用「さえ～ば」表达“只要练习就能做到”。只填空缺部分：練習＿＿すれば、できるようになります。", "grading": {"mode": "exact", "acceptedAnswers": ["さえ"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-2", "role": "review"}], "explanation": "「練習する」使用「練習さえすれば」表示只要练习便满足条件。"}
+- {"id": "exercise-u34-scope", "type": "multiple_choice", "prompt": "“无论是否会员，费用都是一千日元”应使用哪一项？", "options": [{"id": "a", "text": "会員に限り、料金は千円です。"}, {"id": "b", "text": "会員かどうかにかかわらず、料金は千円です。"}, {"id": "c", "text": "会員を除いて、料金は千円です。"}], "grading": {"mode": "exact", "acceptedAnswers": ["b"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-3", "role": "review"}], "explanation": "「かどうかにかかわらず」表示是否具备该条件都不影响后项。"}
+- {"id": "exercise-u34-limit", "type": "multiple_choice", "prompt": "哪一项准确表达“每人最多两张”？", "options": [{"id": "a", "text": "一人二枚ずつ"}, {"id": "b", "text": "一人につき二枚まで"}, {"id": "c", "text": "二人で一枚のみ"}], "grading": {"mode": "exact", "acceptedAnswers": ["b"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-1", "role": "review"}], "explanation": "「につき」表示每个单位，「まで」表示上限。「二枚ずつ」表示每人各两张。"}
+- {"id": "exercise-u35-noda", "type": "fill_blank", "prompt": "把「今日は休みです」改为使用「んです」的背景说明。只填空缺部分：今日は休み＿＿です。", "grading": {"mode": "exact", "acceptedAnswers": ["なん"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u35-1", "role": "review"}], "explanation": "名词肯定非过去形式使用「名词＋なんです」。"}
+- {"id": "exercise-u35-expectation", "type": "multiple_choice", "prompt": "哪句用「はず」的过去形式表达过去抱有的预期：“原本昨天应该送到，但还没到”？", "options": [{"id": "a", "text": "昨日届くはずだったが、まだ届いていない。"}, {"id": "b", "text": "昨日届いたはずだが、まだ届いていない。"}, {"id": "c", "text": "昨日届くわけではないが、まだ届いていない。"}], "grading": {"mode": "exact", "acceptedAnswers": ["a"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u35-3", "role": "review"}], "explanation": "「届くはずだった」表示过去的预期；「届いたはずだ」表示现在认为过去应当已经送到。"}
+- {"id": "exercise-u35-wake", "type": "multiple_choice", "prompt": "因保密职责不能告诉对方密码，应使用哪项？", "options": [{"id": "a", "text": "暗証番号を教えたわけではありません。"}, {"id": "b", "text": "暗証番号を教えるわけにはいきません。"}, {"id": "c", "text": "暗証番号を教えないことはありません。"}], "grading": {"mode": "exact", "acceptedAnswers": ["b"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u35-2", "role": "review"}], "explanation": "「わけにはいかない」表示责任或处境不允许做。A 纠正已经告诉过的理解，C 有保留地肯定可以告诉。"}
+- {"id": "exercise-u35-inference", "type": "fill_blank", "prompt": "使用「からといって」补全“不能因为便宜就随便买”。只填空缺部分：安い＿＿、何でも買ってはいけません。", "grading": {"mode": "exact", "acceptedAnswers": ["からといって"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u35-3", "role": "review"}], "explanation": "「からといって」接普通形，后接否定、禁止等，限制由该理由推出的结论。"}
+- {"id": "exercise-u36-evaluation", "type": "multiple_choice", "prompt": "要表达“不愧是专业人士，解释很清楚”，选择合适的表达。", "options": [{"id": "a", "text": "プロだけあって、説明が分かりやすい。"}, {"id": "b", "text": "プロに限らず、説明が分かりやすい。"}, {"id": "c", "text": "プロしか、説明が分かりやすい。"}], "grading": {"mode": "exact", "acceptedAnswers": ["a"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u36-1", "role": "review"}], "explanation": "「だけあって」表示表现符合身份带来的较高期待。"}
+- {"id": "exercise-u36-memory", "type": "fill_blank", "prompt": "用「ものです」表达“小时候常在河里游泳”。只填动词部分：子どものころ、よく川で＿＿ものです。", "grading": {"mode": "exact", "acceptedAnswers": ["泳いだ", "およいだ", "泳いでいた", "およいでいた"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u36-1", "role": "review"}], "explanation": "回顾过去经常做的事使用「た形＋ものだ」。「泳ぐ」的た形为「泳いだ」；「泳いでいたものです」也能回忆过去经常游泳的情形。"}
+- {"id": "exercise-u36-feeling", "type": "fill_blank", "prompt": "用「心配」和「てたまらない」表示十分担心。只填空缺部分：家族のことが心配＿＿たまりません。", "grading": {"mode": "exact", "acceptedAnswers": ["で"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u36-3", "role": "review"}], "explanation": "な形容词使用「词干＋でたまらない」，礼貌形式为「でたまりません」。"}
+- {"id": "exercise-u36-action", "type": "fill_blank", "prompt": "使用「ずにはいられない」表达“忍不住鼓掌”。只填空缺部分：拍手を＿＿にはいられませんでした。", "grading": {"mode": "exact", "acceptedAnswers": ["せず"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u36-3", "role": "review"}], "explanation": "「する」接「ず」时使用「せず」，不使用「しず」。"}
+- {"id": "exercise-u37-perspective", "type": "multiple_choice", "prompt": "选择表示“对初学者来说很难”的句子。", "options": [{"id": "a", "text": "初心者について難しい。"}, {"id": "b", "text": "初心者に対して難しい。"}, {"id": "c", "text": "初心者にとって難しい。"}], "grading": {"mode": "exact", "acceptedAnswers": ["c"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u37-1", "role": "review"}], "explanation": "「にとって」表示评价立场，常与难易、重要性等评价搭配。"}
+- {"id": "exercise-u37-noun", "type": "fill_blank", "prompt": "将「安全に関して説明する」中的关系改为修饰名词。只填空缺部分：安全＿＿説明。", "grading": {"mode": "exact", "acceptedAnswers": ["に関する", "に関しての", "にかんする", "にかんしての"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u37-1", "role": "review"}], "explanation": "修饰名词可以使用「に関する」或「に関しての」。"}
+- {"id": "exercise-u37-condition", "type": "multiple_choice", "prompt": "表达“根据参加人数调整房间”，哪项最合适？", "options": [{"id": "a", "text": "参加人数に応じて部屋を変える。"}, {"id": "b", "text": "参加人数にとって部屋を変える。"}, {"id": "c", "text": "参加人数として部屋を変える。"}], "grading": {"mode": "exact", "acceptedAnswers": ["a"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u37-2", "role": "review"}], "explanation": "「に応じて」表示根据条件不同作相应调整。"}
+- {"id": "exercise-u37-contrast", "type": "fill_blank", "prompt": "用「のに対して」比较两人的性格。只填空缺部分：兄は静か＿＿、弟はよく話します。", "grading": {"mode": "exact", "acceptedAnswers": ["なのに対して", "なのにたいして"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u37-1", "role": "review"}], "explanation": "な形容词肯定非过去形式接「のに対して」时使用「词干＋なのに対して」。"}
+- {"id": "exercise-scope-negative", "type": "multiple_choice", "prompt": "「只有田中没来」应使用哪一句？", "options": [{"id": "a", "text": "田中さんしか来なかった。"}, {"id": "b", "text": "田中さんだけ来なかった。"}, {"id": "c", "text": "田中さんだけ来た。"}], "grading": {"mode": "exact", "acceptedAnswers": ["b"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-1", "role": "review"}], "explanation": "「だけ＋否定谓语」表示只有该对象没有做；「しか＋否定谓语」表示只有该对象做了。"}
+- {"id": "exercise-scope-notice", "type": "multiple_choice", "prompt": "通知说「見学だけの方も予約が必要です。ただし、付き添いの先生を除きます」。哪项对应「を除きます」？", "options": [{"id": "a", "text": "陪同老师不受这条预约要求约束。"}, {"id": "b", "text": "只有陪同老师需要预约。"}, {"id": "c", "text": "所有参观者都不需要预约。"}], "grading": {"mode": "exact", "acceptedAnswers": ["a"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-3", "role": "review"}], "explanation": "「を除く」表示从前面说明的适用范围中排除某项，这里排除陪同老师。"}
+- {"id": "exercise-scope-combination", "type": "multiple_choice", "prompt": "「数えきれないほどの花」中，为什么「ほど」后有「の」？", "options": [{"id": "a", "text": "因为后面接动词。"}, {"id": "b", "text": "因为否定句必须加の。"}, {"id": "c", "text": "因为这一表达修饰名词花。"}], "grading": {"mode": "exact", "acceptedAnswers": ["c"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-1", "role": "review"}], "explanation": "程度表达「ほど」修饰名词时加「の」，修饰动词或形容词时不加。"}
+- {"id": "exercise-scope-addition", "type": "multiple_choice", "prompt": "“在家也练习”应使用哪项？", "options": [{"id": "a", "text": "家も練習します。"}, {"id": "b", "text": "家でも練習します。"}, {"id": "c", "text": "家だけ練習します。"}], "grading": {"mode": "exact", "acceptedAnswers": ["b"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-2", "role": "review"}], "explanation": "活动场所「で」保留，添加助词「も」，组成「家でも」。"}
+- {"id": "exercise-scope-quantity", "type": "multiple_choice", "prompt": "「三人未満」包括以下哪种人数？", "options": [{"id": "a", "text": "三人"}, {"id": "b", "text": "四人"}, {"id": "c", "text": "二人"}], "grading": {"mode": "exact", "acceptedAnswers": ["c"]}, "knowledgeRefs": [{"kind": "grammar", "id": "grammar-u34-1", "role": "review"}], "explanation": "「未満」不包含所说的数，三人未满表示不到三人。"}

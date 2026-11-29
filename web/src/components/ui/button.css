@@ -1,0 +1,105 @@
+@layer components {
+  .lf-button {
+    display: inline-flex;
+    min-height: 34px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 5px 10px;
+    border: 1px solid var(--lf-border);
+    border-radius: 5px;
+    color: var(--lf-text);
+    background: var(--lf-surface);
+    font: 600 13px/1.45 var(--font-ui);
+    cursor: pointer;
+    user-select: none;
+    transition:
+      background-color 120ms ease,
+      color 120ms ease,
+      border-color 120ms ease,
+      transform 120ms ease;
+  }
+
+  .lf-button svg {
+    flex-shrink: 0;
+  }
+
+  .lf-button:hover {
+    background: var(--lf-surface-hover);
+  }
+
+  .lf-button:active:not(:disabled, [data-disabled]) {
+    transform: scale(0.98);
+  }
+
+  .lf-button-primary {
+    border-color: transparent;
+    background: var(--lf-ink);
+    color: var(--lf-on-ink);
+  }
+
+  .lf-button-primary:hover {
+    background: color-mix(in srgb, var(--lf-ink) 88%, var(--lf-on-ink));
+  }
+
+  .lf-button-ghost,
+  .lf-button-subtle {
+    border-color: transparent;
+  }
+
+  .lf-button-ghost {
+    background: transparent;
+  }
+
+  .lf-button-subtle {
+    background: var(--lf-surface-subtle);
+  }
+
+  .lf-button-sm {
+    min-height: 32px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .lf-button-icon {
+    width: 36px;
+    padding-inline: 0;
+  }
+
+  .lf-button[aria-pressed="true"] {
+    color: var(--lf-accent);
+    background: var(--lf-accent-soft);
+    border-color: var(--lf-accent);
+  }
+
+  .lf-button:is(:disabled, [data-disabled]) {
+    cursor: not-allowed;
+    color: var(--lf-muted);
+    border-color: var(--lf-border);
+    background: var(--lf-surface-hover);
+  }
+
+  @media (max-width: 639px) {
+    .lf-button {
+      min-height: 44px;
+    }
+
+    .lf-button-icon {
+      width: 44px;
+    }
+  }
+}
+
+.lf-confirm-action[aria-pressed="true"] > svg {
+  animation: lf-confirm 180ms ease-out;
+}
+@keyframes lf-confirm {
+  from {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

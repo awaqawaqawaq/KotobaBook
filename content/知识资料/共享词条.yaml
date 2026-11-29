@@ -1,0 +1,96 @@
+words:
+- id: word-koudou
+  surface: 行動
+  reading: こうどう
+  meanings:
+  - 行动
+  pos: 名词、する动词
+  collocations:
+  - 一人で行動する（独自行动）
+- id: word-douji
+  surface: 同時
+  reading: どうじ
+  meanings:
+  - 同时
+  pos: 名词
+  collocations:
+  - 同時に押す（同时按）
+  - 同時に始まる
+- id: word-kyoudou
+  surface: 共同
+  reading: きょうどう
+  meanings:
+  - 合作
+  pos: 名词、する动词
+  collocations:
+  - 共同で作る（合作制作）
+- id: word-toukyou
+  surface: 東京
+  reading: とうきょう
+  meanings:
+  - 东京
+  pos: 地名
+  collocations:
+  - 東京駅（东京站）
+- id: word-miru
+  surface: 見る
+  reading: みる
+  pos: 一段他动词
+  meanings:
+  - 看
+  - 检查、照看
+  collocations:
+  - 地図を見る
+  - 写真を見る
+  conjugationClass: 一段
+- id: word-kiku
+  surface: 聞く
+  reading: きく
+  pos: 五段他动词
+  meanings:
+  - 听
+  - 询问
+  - 听、问
+  collocations:
+  - 駅員に道を聞く
+  - 駅員に聞く
+  conjugationClass: 五段
+- id: word-miokuru
+  surface: 見送る
+  reading: みおくる
+  pos: 五段他动词
+  meanings:
+  - 送别
+  - 暂缓
+  - 送行、暂缓
+  collocations:
+  - 購入を見送る
+  - 駅で友達を見送る
+  conjugationClass: 五段
+- id: word-sound-014
+  surface: 合間
+  reading: あいま
+  pos: 名
+  meanings:
+  - 两件事之间的空当
+  - 做事中的空当
+  collocations:
+  - 仕事の合間
+- id: word-sound-119
+  surface: 確認
+  reading: かくにん
+  pos: 名・する
+  meanings:
+  - 核实、确认
+  collocations:
+  - 日時を確認する
+- id: word-sound-163
+  surface: 行く
+  reading: いく
+  pos: 五段自
+  meanings:
+  - 去
+  collocations:
+  - 歩いて行く
+  - 店に行く
+  conjugationClass: 五段

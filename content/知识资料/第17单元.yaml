@@ -1,0 +1,230 @@
+grammarPoints:
+- id: grammar-potential-form
+  pattern: 動詞の可能形
+  meanings:
+  - 能力或实际条件允许
+  connection:
+  - 五段动词え段＋る；一段动词去る＋られる；する→できる，来る→来られる。
+  explanation: 动词可能形表示有能力或有条件做某事。五段动词改为え段加る，一段动词去る接られる；する变できる，来る变来られる。
+- id: grammar-koto-ga-dekiru
+  pattern: ～ことができる
+  meanings:
+  - 可以做某事
+  connection:
+  - 动词辞书形＋ことができる
+  explanation: 「辞书形＋ことができる」表示能够进行某项活动，常用于说明设施和服务提供的条件。
+- id: grammar-yasui-nikui
+  pattern: ～やすい／～にくい
+  meanings:
+  - 容易或难以做；变化发生的倾向
+  connection:
+  - 动词ます形去ます＋やすい／にくい
+  explanation: 「ます形去ます＋やすい／にくい」表示做起来容易或困难，也可以表示某种情况容易或不容易发生。
+- id: grammar-event-uru
+  pattern: ～得る／～得ない
+  meanings:
+  - 事件可能发生或无法发生
+  connection:
+  - 动词ます形去ます＋得る／得ない
+  explanation: 肯定可读うる、える；接ます或ない时读え。
+- id: grammar-gatai
+  pattern: ～がたい
+  meanings:
+  - 心理上难以接受或相信
+  connection:
+  - 动词ます形去ます＋がたい
+  explanation: 常与信じる、理解する等表示认知或接受的词搭配。
+- id: grammar-kaneru-decline
+  pattern: ～かねる
+  meanings:
+  - 难以应允
+  connection:
+  - 动词ます形去ます＋かねる
+  explanation: 服务或正式答复中可以表示碍于职责而婉拒。
+examples:
+- id: example-read-japanese-news
+  segments:
+  - text: 日本語
+    ruby: にほんご
+  - text: の
+  - text: 新聞
+    ruby: しんぶん
+  - text: が
+  - text: 読
+    ruby: よ
+  - text: める。
+  translation: 我能读日语报纸。
+  explanation: 「読む」的可能形为「読める」，表示能读。可能句的动作对象常用「が」。
+  grammarIds:
+  - grammar-potential-form
+- id: example-newspaper-available
+  segments:
+  - text: ここでは
+  - text: 日本語
+    ruby: にほんご
+  - text: の
+  - text: 新聞
+    ruby: しんぶん
+  - text: が
+  - text: 読
+    ruby: よ
+  - text: める。
+  translation: 在这里可以读到日语报纸。
+  explanation: 可能形也可表示设施提供的条件。「ここでは」用于介绍这里可以进行的活动。
+  grammarIds:
+  - grammar-potential-form
+- id: example-melos-can-walk
+  segments:
+  - text: 歩
+    ruby: ある
+  - text: ける。
+  - text: 行
+    ruby: い
+  - text: こう。
+  translation: 能走了。走吧。
+  explanation: 「歩ける」是「歩く」的可能形；「行こう」是「行く」的意志形，表示动身的意愿。
+  grammarIds:
+  - grammar-potential-form
+- id: example-yesterday-could-not-read
+  segments:
+  - text: 昨日
+    ruby: きのう
+  - text: は
+  - text: 読
+    ruby: よ
+  - text: めなかったけど、
+  - text: 今日
+    ruby: きょう
+  - text: は
+  - text: 読
+    ruby: よ
+  - text: める。
+  translation: 昨天读不了，今天能读了。
+  explanation: 「読めなかった」是可能形的过去否定，表示当时不能读。「けど」连接转折关系的两个小句。
+  grammarIds:
+  - grammar-potential-form
+- id: example-can-drive
+  segments:
+  - text: 運転
+    ruby: うんてん
+  - text: ができます。
+  translation: 我会开车。
+  explanation: 表示技能或活动的名词可以接「ができる」，礼貌形式为「ができます」。
+  grammarIds: []
+- id: example-phone-booking
+  segments:
+  - text: 電話
+    ruby: でんわ
+  - text: で
+  - text: 予約
+    ruby: よやく
+  - text: できます。
+  translation: 可以打电话预约。
+  explanation: 「予約する」变为可能形式「予約できる」。「電話で」使用助词「で」表示预约手段。
+  grammarIds: []
+- id: example-archive-reading
+  segments:
+  - text: ここで
+  - text: 古
+    ruby: ふる
+  - text: い
+  - text: 新聞
+    ruby: しんぶん
+  - text: を
+  - text: 読
+    ruby: よ
+  - text: むことができます。
+  translation: 在这里可以阅览旧报纸。
+  explanation: 「ことができる」接动词辞书形。原有的宾语助词「を」保留，构成「新聞を読むことができます」。
+  grammarIds:
+  - grammar-koto-ga-dekiru
+- id: example-fuji-visible
+  segments:
+  - text: 視程
+    ruby: してい
+  - text: が
+  - text: 良
+    ruby: よ
+  - text: ければ
+  - text: 富士山
+    ruby: ふじさん
+  - text: が
+  - text: 見
+    ruby: み
+  - text: えます。
+  translation: 能见度好的话，就看得见富士山。
+  explanation: 「見える」表示看得见；「良ければ」由「よい」去掉「い」接「ければ」构成，表示如果能见度好。
+  grammarIds: []
+- id: example-print-unreadable
+  segments:
+  - text: 字
+    ruby: じ
+  - text: が
+  - text: 小
+    ruby: ちい
+  - text: さくて、
+  - text: 読
+    ruby: よ
+  - text: めません。
+  translation: 字太小，我看不清。
+  explanation: 「読めません」是可能形的礼貌否定，表示无法辨认。「小さくて」使用い形容词的「くて」形式连接原因与结果。
+  grammarIds:
+  - grammar-potential-form
+- id: example-small-print
+  segments:
+  - text: 字
+    ruby: じ
+  - text: が
+  - text: 小
+    ruby: ちい
+  - text: さくて、
+  - text: 読
+    ruby: よ
+  - text: みにくいです。
+  translation: 字太小，读起来费劲。
+  explanation: 「読みにくい」由「読みます」去掉「ます」接「にくい」构成，表示阅读或辨认有困难。
+  grammarIds:
+  - grammar-yasui-nikui
+exercises:
+- id: exercise-read-with-effort
+  type: multiple_choice
+  prompt: 文件字小，放大后终于读完。哪一句符合？
+  options:
+  - id: a
+    text: 読みにくかったけど、最後まで読めた。
+  - id: b
+    text: 読みやすかったけど、最後まで読めなかった。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-potential-form
+    role: review
+  - kind: grammar
+    id: grammar-yasui-nikui
+    role: review
+  explanation: 「読みにくかった」评价阅读困难，「読めた」报告成功读到最后。困难表达与可能形可以组合使用。
+- id: exercise-unlikely-fault
+  type: multiple_choice
+  prompt: 「こうした故障は起こりにくいですが、起こり得ます」怎样理解？
+  options:
+  - id: a
+    text: 已经发生过，所以一定还会发生。
+  - id: b
+    text: 不容易发生，但确实有这种可能。
+  - id: c
+    text: 过去可能发生，现在已经不可能发生。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-yasui-nikui
+    role: review
+  - kind: grammar
+    id: grammar-event-uru
+    role: review
+  explanation: 「起こりにくい」说明故障不容易发生，「起こり得る」仍承认有发生的可能。

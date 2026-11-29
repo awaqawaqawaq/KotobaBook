@@ -1,0 +1,174 @@
+exercises:
+- id: exercise-u01-adjective-noun
+  type: fill_blank
+  prompt: 把形容词「長い」变成表示“长度”的名词，填入「橋の＿＿を測ります」（测量桥的长度）。只填一个词。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - 長さ
+    - ながさ
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-word-formation
+    role: review
+  explanation: 「長い」去掉词尾「い」后加「さ」，构成名词「長さ」。名词可以接「を」作「測ります」的宾语。
+- id: exercise-u01-suru-past
+  type: fill_blank
+  prompt: 按「する」动词的礼貌过去形式，补全“已经预约了”（予約＿＿）。只填预约后面的部分。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - しました
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-word-formation
+    role: review
+  explanation: 「予約する」的礼貌形式为「予約します」，过去形式把「ます」换成「ました」，得到「予約しました」。
+- id: exercise-u01-compound-polite
+  type: multiple_choice
+  prompt: 「書く」表示写，「直す」接在动词后表示重做。哪一项正确表达“重新写”的礼貌形式？
+  options:
+  - id: a
+    text: 書く直します。
+  - id: b
+    text: 書き直します。
+  - id: c
+    text: 書きます直す。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-word-formation
+    role: review
+  explanation: 前一个动词使用「書きます」去掉「ます」的「書き」，组合成「書き直す」。复合动词在末尾变化，礼貌形式为「書き直します」。
+- id: exercise-u01-no-phrase
+  type: fill_blank
+  prompt: 用一个助词连接名词，补全“学生证上的照片”（学生証＿＿写真）。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - の
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-word-formation
+    role: review
+  explanation: 名词「学生証」与名词「写真」之间用「の」连接，构成「学生証の写真」。
+- id: exercise-u02-polite-past
+  type: fill_blank
+  prompt: 用礼貌过去形式补全“去年我是学生”（去年は学生＿＿）。只填学生后面的部分。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - でした
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-nominal-predicate
+    role: review
+  explanation: 名词谓语的礼貌过去形式为“名词＋でした”，名词「学生」不变。
+- id: exercise-u02-negative-past
+  type: fill_blank
+  prompt: 使用以「では」开头的正式礼貌形式，补全“这里以前不是教室”（ここは教室＿＿）。只填教室后面的部分。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - ではありませんでした
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-nominal-predicate
+    role: review
+  explanation: 名词谓语的正式礼貌过去否定形式为「ではありませんでした」。
+- id: exercise-u02-owner-complete
+  type: fill_blank
+  prompt: 用一个助词补全回答。「これは森さんの本ですか」（这是森的书吗）——「いいえ、私＿＿です」（不是，是我的）。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - の
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-noun-no
+    role: review
+  explanation: 已经明确谈论的是「本」，回答可以将「私の本です」中的「本」省略，保留「私のです」。
+- id: exercise-u02-time-question
+  type: multiple_choice
+  prompt: 「受付」表示接待。「九時からです」回答“从九点开始”。哪句正确询问“几点开始接待”？
+  options:
+  - id: a
+    text: 受付は何時までですか。
+  - id: b
+    text: 受付はどこですか。
+  - id: c
+    text: 受付は何時からですか。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - c
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-question-ka
+    role: review
+  explanation: 「何時」询问几点，「から」表示时间起点。「何時まで」询问到几点结束，「どこ」询问地点。
+- id: exercise-u03-transitive-particle
+  type: fill_blank
+  prompt: 「閉める」表示关上某物。补全“田中关了窗户”（田中さんが窓＿＿閉めました）。只填一个助词。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - を
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-transitive-intransitive
+    role: review
+  explanation: 他动词「閉める」使用「を」标记宾语，关的对象是窗户，因此用「窓を閉めました」。
+- id: exercise-u03-borrow-direction
+  type: multiple_choice
+  prompt: 选择“弟弟从姐姐那里借了书”的正确表达。「姉」是姐姐，「弟」是弟弟。
+  options:
+  - id: a
+    text: 弟が姉に本を貸しました。
+  - id: b
+    text: 弟が姉から本を借りました。
+  - id: c
+    text: 姉が弟から本を借りました。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-verb-events
+    role: review
+  explanation: 借入用「借りる」，借用人用「が」，出借人可用「から」。「弟が姉から本を借りました」表示弟弟借入，姐姐借出。
+- id: exercise-u03-current-state
+  type: multiple_choice
+  prompt: 「開く」表示打开这一变化。要明确说明“门现在开着”，哪一句合适？
+  options:
+  - id: a
+    text: ドアは今、開いています。
+  - id: b
+    text: ドアは明日、開きます。
+  - id: c
+    text: ドアは八時に開きました。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-verb-events
+    role: review
+  explanation: 「開いています」表示打开后持续的状态。「開きます」在选项中表示明天的安排，「開きました」报告八点打开这一变化。
+- id: exercise-u03-past-negative
+  type: fill_blank
+  prompt: 「返します」表示归还。补全“昨天没有还书”（昨日は本を返し＿＿）。使用礼貌过去否定形式，只填返し后面的部分。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - ませんでした
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-verb-events
+    role: review
+  explanation: 礼貌形式「ます」的过去否定为「ませんでした」，因此「返します」变为「返しませんでした」。

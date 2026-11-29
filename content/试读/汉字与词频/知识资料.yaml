@@ -1,0 +1,2100 @@
+words:
+- id: word-vocab-6-01
+  surface: 出る
+  reading: でる
+  pos: 動詞
+  meanings:
+  - 出去、出现
+  collocations:
+  - 外に出る
+- id: word-vocab-6-02
+  surface: 出す
+  reading: だす
+  pos: 動詞
+  meanings:
+  - 拿出、交出
+  collocations:
+  - 宿題を出す
+- id: word-vocab-6-03
+  surface: 出口
+  reading: でぐち
+  pos: 名詞
+  meanings:
+  - 出口
+  collocations:
+  - 出口を探す
+- id: word-vocab-6-04
+  surface: 出発
+  reading: しゅっぱつ
+  pos: 名・する
+  meanings:
+  - 出发
+  collocations:
+  - 駅を出発する
+- id: word-vocab-6-05
+  surface: 出勤
+  reading: しゅっきん
+  pos: 名・する
+  meanings:
+  - 到岗上班
+  collocations:
+  - 八時に出勤する
+- id: word-vocab-6-06
+  surface: 提出
+  reading: ていしゅつ
+  pos: 名・する
+  meanings:
+  - 提交
+  collocations:
+  - 書類を提出する
+- id: word-vocab-6-07
+  surface: 取り出す
+  reading: とりだす
+  pos: 動詞
+  meanings:
+  - 取出来
+  collocations:
+  - 鍵を取り出す
+- id: word-vocab-6-08
+  surface: 貸し出す
+  reading: かしだす
+  pos: 動詞
+  meanings:
+  - 借出、外借
+  collocations:
+  - 傘を貸し出す
+- id: word-vocab-6-09
+  surface: 引き出し
+  reading: ひきだし
+  pos: 名詞
+  meanings:
+  - 抽屉
+  collocations:
+  - 引き出しを開ける
+- id: word-vocab-6-10
+  surface: 入る
+  reading: はいる
+  pos: 動詞
+  meanings:
+  - 进入、容纳得下
+  collocations:
+  - 箱に入る
+- id: word-vocab-6-11
+  surface: 入れる
+  reading: いれる
+  pos: 動詞
+  meanings:
+  - 放入、装入
+  collocations:
+  - 袋に入れる
+- id: word-vocab-6-12
+  surface: 入口
+  reading: いりぐち
+  pos: 名詞
+  meanings:
+  - 入口
+  collocations:
+  - 正面の入口
+- id: word-vocab-6-13
+  surface: 入場
+  reading: にゅうじょう
+  pos: 名・する
+  meanings:
+  - 进场
+  collocations:
+  - 会場に入場する
+- id: word-vocab-6-14
+  surface: 入院
+  reading: にゅういん
+  pos: 名・する
+  meanings:
+  - 住院
+  collocations:
+  - 検査のために入院する
+- id: word-vocab-6-15
+  surface: 入力
+  reading: にゅうりょく
+  pos: 名・する
+  meanings:
+  - 输入
+  collocations:
+  - 住所を入力する
+- id: word-vocab-6-16
+  surface: 記入
+  reading: きにゅう
+  pos: 名・する
+  meanings:
+  - 填写
+  collocations:
+  - 用紙に記入する
+- id: word-vocab-6-17
+  surface: 購入
+  reading: こうにゅう
+  pos: 名・する
+  meanings:
+  - 购买
+  collocations:
+  - 切符を購入する
+  - 窓口で購入する
+- id: word-vocab-6-18
+  surface: 入れ物
+  reading: いれもの
+  pos: 名詞
+  meanings:
+  - 容器
+  collocations:
+  - ふたのある入れ物
+- id: word-vocab-6-19
+  surface: 送る
+  reading: おくる
+  pos: 動詞
+  meanings:
+  - 寄、送、发送
+  collocations:
+  - 荷物を送る
+- id: word-vocab-6-20
+  surface: 送り先
+  reading: おくりさき
+  pos: 名詞
+  meanings:
+  - 寄往的地址或收件方
+  collocations:
+  - 送り先を変える
+- id: word-vocab-6-21
+  surface: 送料
+  reading: そうりょう
+  pos: 名詞
+  meanings:
+  - 运费、邮费
+  collocations:
+  - 送料がかかる
+- id: word-vocab-6-22
+  surface: 送信
+  reading: そうしん
+  pos: 名・する
+  meanings:
+  - 发送信息或数据
+  collocations:
+  - メールを送信する
+- id: word-vocab-6-23
+  surface: 発送
+  reading: はっそう
+  pos: 名・する
+  meanings:
+  - 发货、寄出
+  collocations:
+  - 注文の品を発送する
+- id: word-vocab-6-24
+  surface: 郵送
+  reading: ゆうそう
+  pos: 名・する
+  meanings:
+  - 邮寄
+  collocations:
+  - 郵送で申し込む
+- id: word-vocab-6-25
+  surface: 放送
+  reading: ほうそう
+  pos: 名・する
+  meanings:
+  - 播送、广播
+  collocations:
+  - 校内放送
+- id: word-vocab-6-27
+  surface: 届く
+  reading: とどく
+  pos: 動詞
+  meanings:
+  - 送到、够得着
+  collocations:
+  - 荷物が届く
+- id: word-vocab-6-28
+  surface: 届ける
+  reading: とどける
+  pos: 動詞
+  meanings:
+  - 送到、呈报
+  collocations:
+  - 忘れ物を届ける
+- id: word-vocab-6-29
+  surface: 届け先
+  reading: とどけさき
+  pos: 名詞
+  meanings:
+  - 送达地点或收件方
+  collocations:
+  - 届け先の住所
+- id: word-vocab-6-30
+  surface: 届出
+  reading: とどけで
+  pos: 名詞
+  meanings:
+  - 向有关部门申报
+  collocations:
+  - 住所変更の届出
+- id: word-vocab-6-31
+  surface: 届け出る
+  reading: とどけでる
+  pos: 動詞
+  meanings:
+  - 申报、备案
+  collocations:
+  - 警察に届け出る
+- id: word-vocab-6-32
+  surface: 行き届く
+  reading: ゆきとどく
+  pos: 動詞
+  meanings:
+  - 周到、照应得好
+  collocations:
+  - 掃除が行き届いている
+- id: word-vocab-6-33
+  surface: 受ける
+  reading: うける
+  pos: 動詞
+  meanings:
+  - 接受、参加
+  collocations:
+  - 試験を受ける
+  - 説明を受ける
+- id: word-vocab-6-34
+  surface: 受け取る
+  reading: うけとる
+  pos: 動詞
+  meanings:
+  - 接收、领到
+  collocations:
+  - 窓口で受け取る
+- id: word-vocab-6-35
+  surface: 受け付ける
+  reading: うけつける
+  pos: 動詞
+  meanings:
+  - 受理
+  collocations:
+  - 申し込みを受け付ける
+- id: word-vocab-6-36
+  surface: 受付
+  reading: うけつけ
+  pos: 名詞
+  meanings:
+  - 接待处、受理
+  collocations:
+  - 受付で名前を言う
+- id: word-vocab-6-37
+  surface: 受信
+  reading: じゅしん
+  pos: 名・する
+  meanings:
+  - 接收信息或数据
+  collocations:
+  - メールを受信する
+- id: word-vocab-6-38
+  surface: 受験
+  reading: じゅけん
+  pos: 名・する
+  meanings:
+  - 参加考试、应考
+  collocations:
+  - 大学を受験する
+- id: word-vocab-6-39
+  surface: 受講
+  reading: じゅこう
+  pos: 名・する
+  meanings:
+  - 听课、修课
+  collocations:
+  - 講座を受講する
+- id: word-vocab-6-40
+  surface: 受領
+  reading: じゅりょう
+  pos: 名・する
+  meanings:
+  - 收讫、收到
+  collocations:
+  - 書類を受領する
+- id: word-vocab-6-41
+  surface: 返す
+  reading: かえす
+  pos: 動詞
+  meanings:
+  - 还给、归还
+  collocations:
+  - 本を返す
+- id: word-vocab-6-42
+  surface: 返る
+  reading: かえる
+  pos: 動詞
+  meanings:
+  - 回到原处、归还回来
+  collocations:
+  - 貸した本が返る
+- id: word-vocab-6-43
+  surface: 返事
+  reading: へんじ
+  pos: 名・する
+  meanings:
+  - 应答、答复
+  collocations:
+  - 返事を待つ
+- id: word-vocab-6-44
+  surface: 返信
+  reading: へんしん
+  pos: 名・する
+  meanings:
+  - 回信、回复消息
+  collocations:
+  - メールに返信する
+- id: word-vocab-6-45
+  surface: 返送
+  reading: へんそう
+  pos: 名・する
+  meanings:
+  - 寄回、寄还
+  collocations:
+  - 用紙を返送する
+- id: word-vocab-6-46
+  surface: 返品
+  reading: へんぴん
+  pos: 名・する
+  meanings:
+  - 退货
+  collocations:
+  - 商品を返品する
+- id: word-vocab-6-47
+  surface: 返金
+  reading: へんきん
+  pos: 名・する
+  meanings:
+  - 退款
+  collocations:
+  - 代金を返金する
+- id: word-vocab-6-48
+  surface: 繰り返す
+  reading: くりかえす
+  pos: 動詞
+  meanings:
+  - 重复
+  collocations:
+  - 同じ質問を繰り返す
+- id: word-vocab-7-01
+  surface: 日
+  reading: ひ
+  pos: 名詞
+  meanings:
+  - 日子、某一天
+  collocations:
+  - 次の日
+- id: word-vocab-7-02
+  surface: 今日
+  reading: きょう
+  pos: 名詞
+  meanings:
+  - 今天
+  collocations:
+  - 今日の予定
+  - 今日中に返す
+- id: word-vocab-7-03
+  surface: 昨日
+  reading: きのう
+  pos: 名詞
+  meanings:
+  - 昨天
+  collocations:
+  - 昨日の午後
+- id: word-vocab-7-04
+  surface: 明日
+  reading: あした
+  pos: 名詞
+  meanings:
+  - 明天
+  collocations:
+  - 明日の朝
+- id: word-vocab-7-05
+  surface: 毎日
+  reading: まいにち
+  pos: 名詞
+  meanings:
+  - 每天
+  collocations:
+  - 毎日歩く
+- id: word-vocab-7-06
+  surface: 平日
+  reading: へいじつ
+  pos: 名詞
+  meanings:
+  - 平日、工作日
+  collocations:
+  - 平日の昼
+- id: word-vocab-7-07
+  surface: 休日
+  reading: きゅうじつ
+  pos: 名詞
+  meanings:
+  - 休息日
+  collocations:
+  - 休日の朝
+- id: word-vocab-7-08
+  surface: 当日
+  reading: とうじつ
+  pos: 名詞
+  meanings:
+  - 当天
+  collocations:
+  - 当日の受付
+- id: word-vocab-7-09
+  surface: 日付
+  reading: ひづけ
+  pos: 名詞
+  meanings:
+  - 日期
+  collocations:
+  - 日付を書く
+- id: word-vocab-7-10
+  surface: 日程
+  reading: にってい
+  pos: 名詞
+  meanings:
+  - 日程
+  collocations:
+  - 日程を組む
+- id: word-vocab-7-11
+  surface: 日帰り
+  reading: ひがえり
+  pos: 名・する
+  meanings:
+  - 当天往返
+  collocations:
+  - 日帰りで行く
+- id: word-vocab-7-12
+  surface: 時
+  reading: とき
+  pos: 名詞
+  meanings:
+  - 时候、时机
+  collocations:
+  - 困った時
+- id: word-vocab-7-13
+  surface: 時間
+  reading: じかん
+  pos: 名詞
+  meanings:
+  - 时间、时长
+  collocations:
+  - 時間がかかる
+- id: word-vocab-7-14
+  surface: 時刻
+  reading: じこく
+  pos: 名詞
+  meanings:
+  - 时刻、钟点
+  collocations:
+  - 出発時刻
+- id: word-vocab-7-15
+  surface: 日時
+  reading: にちじ
+  pos: 名詞
+  meanings:
+  - 日期和时间
+  collocations:
+  - 開催日時
+- id: word-vocab-7-17
+  surface: 当時
+  reading: とうじ
+  pos: 名詞
+  meanings:
+  - 当时、那个年代
+  collocations:
+  - 当時の写真
+- id: word-vocab-7-18
+  surface: 時々
+  reading: ときどき
+  pos: 副詞
+  meanings:
+  - 有时
+  collocations:
+  - 時々立ち寄る
+- id: word-vocab-7-19
+  surface: 時間帯
+  reading: じかんたい
+  pos: 名詞
+  meanings:
+  - 一段时间、时段
+  collocations:
+  - 混み合う時間帯
+- id: word-vocab-7-20
+  surface: 時間割
+  reading: じかんわり
+  pos: 名詞
+  meanings:
+  - 课程表、时间表
+  collocations:
+  - 時間割を確認する
+- id: word-vocab-7-21
+  surface: 間
+  reading: あいだ
+  pos: 名詞
+  meanings:
+  - 之间、一段时间
+  collocations:
+  - 授業の間
+- id: word-vocab-7-22
+  surface: 間に合う
+  reading: まにあう
+  pos: 動詞
+  meanings:
+  - 赶得上、来得及
+  collocations:
+  - 電車に間に合う
+- id: word-vocab-7-23
+  surface: 間隔
+  reading: かんかく
+  pos: 名詞
+  meanings:
+  - 间隔
+  collocations:
+  - 間隔を空ける
+- id: word-vocab-7-25
+  surface: 昼間
+  reading: ひるま
+  pos: 名詞
+  meanings:
+  - 白天
+  collocations:
+  - 昼間は家にいる
+- id: word-vocab-7-26
+  surface: 夜間
+  reading: やかん
+  pos: 名詞
+  meanings:
+  - 夜间
+  collocations:
+  - 夜間の受付
+- id: word-vocab-7-27
+  surface: 週間
+  reading: しゅうかん
+  pos: 名詞
+  meanings:
+  - ……周的时长
+  collocations:
+  - 二週間かかる
+- id: word-vocab-7-28
+  surface: 年間
+  reading: ねんかん
+  pos: 名詞
+  meanings:
+  - ……年的时长、全年
+  collocations:
+  - 年間を通じて
+- id: word-vocab-7-29
+  surface: 期間
+  reading: きかん
+  pos: 名詞
+  meanings:
+  - 期间、持续的时段
+  collocations:
+  - 受付期間
+- id: word-vocab-7-30
+  surface: 期限
+  reading: きげん
+  pos: 名詞
+  meanings:
+  - 期限、截止时限
+  collocations:
+  - 提出期限
+- id: word-vocab-7-31
+  surface: 時期
+  reading: じき
+  pos: 名詞
+  meanings:
+  - 时期、时节
+  collocations:
+  - 桜の時期
+- id: word-vocab-7-32
+  surface: 学期
+  reading: がっき
+  pos: 名詞
+  meanings:
+  - 学期
+  collocations:
+  - 新しい学期
+- id: word-vocab-7-33
+  surface: 定期
+  reading: ていき
+  pos: 名詞
+  meanings:
+  - 定期、固定周期
+  collocations:
+  - 定期点検
+- id: word-vocab-7-34
+  surface: 延期
+  reading: えんき
+  pos: 名・する
+  meanings:
+  - 延期
+  collocations:
+  - 試合を延期する
+- id: word-vocab-7-35
+  surface: 長期
+  reading: ちょうき
+  pos: 名詞
+  meanings:
+  - 长期
+  collocations:
+  - 長期の休み
+- id: word-vocab-7-36
+  surface: 短期
+  reading: たんき
+  pos: 名詞
+  meanings:
+  - 短期
+  collocations:
+  - 短期の仕事
+- id: word-vocab-7-37
+  surface: 満期
+  reading: まんき
+  pos: 名詞
+  meanings:
+  - 期满、到期
+  collocations:
+  - 満期を迎える
+- id: word-vocab-7-38
+  surface: 今週
+  reading: こんしゅう
+  pos: 名詞
+  meanings:
+  - 本周
+  collocations:
+  - 今週の金曜日
+- id: word-vocab-7-39
+  surface: 先週
+  reading: せんしゅう
+  pos: 名詞
+  meanings:
+  - 上周
+  collocations:
+  - 先週の授業
+- id: word-vocab-7-40
+  surface: 来週
+  reading: らいしゅう
+  pos: 名詞
+  meanings:
+  - 下周
+  collocations:
+  - 来週会う
+- id: word-vocab-7-41
+  surface: 毎週
+  reading: まいしゅう
+  pos: 名詞
+  meanings:
+  - 每周
+  collocations:
+  - 毎週通う
+- id: word-vocab-7-42
+  surface: 週末
+  reading: しゅうまつ
+  pos: 名詞
+  meanings:
+  - 周末
+  collocations:
+  - 週末に出かける
+- id: word-vocab-7-43
+  surface: 今月
+  reading: こんげつ
+  pos: 名詞
+  meanings:
+  - 本月
+  collocations:
+  - 今月の家賃
+- id: word-vocab-7-44
+  surface: 先月
+  reading: せんげつ
+  pos: 名詞
+  meanings:
+  - 上个月
+  collocations:
+  - 先月の売り上げ
+- id: word-vocab-7-45
+  surface: 来月
+  reading: らいげつ
+  pos: 名詞
+  meanings:
+  - 下个月
+  collocations:
+  - 来月から始める
+- id: word-vocab-7-46
+  surface: 月末
+  reading: げつまつ
+  pos: 名詞
+  meanings:
+  - 月末
+  collocations:
+  - 月末まで待つ
+- id: word-vocab-7-47
+  surface: 今年
+  reading: ことし
+  pos: 名詞
+  meanings:
+  - 今年
+  collocations:
+  - 今年の春
+- id: word-vocab-7-48
+  surface: 去年
+  reading: きょねん
+  pos: 名詞
+  meanings:
+  - 去年
+  collocations:
+  - 去年の夏
+- id: word-vocab-7-49
+  surface: 来年
+  reading: らいねん
+  pos: 名詞
+  meanings:
+  - 明年
+  collocations:
+  - 来年の予定
+- id: word-vocab-7-50
+  surface: 年度
+  reading: ねんど
+  pos: 名詞
+  meanings:
+  - 年度
+  collocations:
+  - 年度の途中
+- id: word-vocab-7-51
+  surface: 年末
+  reading: ねんまつ
+  pos: 名詞
+  meanings:
+  - 年末
+  collocations:
+  - 年末に帰省する
+- id: word-vocab-8-01
+  surface: うん
+  reading: うん
+  pos: 感動詞
+  meanings:
+  - 嗯、对（熟人间应答）
+  collocations:
+  - うん、いいよ
+- id: word-vocab-8-02
+  surface: そう
+  reading: そう
+  pos: 副詞
+  meanings:
+  - 那样、是那样
+  collocations:
+  - そう思う
+- id: word-vocab-8-03
+  surface: はい
+  reading: はい
+  pos: 感動詞
+  meanings:
+  - 是、好的（应答）
+  collocations:
+  - はい、分かりました
+- id: word-vocab-8-04
+  surface: いい
+  reading: いい
+  pos: 形容詞
+  meanings:
+  - 好、可以
+  collocations:
+  - これでいい
+- id: word-vocab-8-05
+  surface: もう
+  reading: もう
+  pos: 副詞
+  meanings:
+  - 已经、再
+  collocations:
+  - もう一度
+- id: word-vocab-8-06
+  surface: 思う
+  reading: おもう
+  pos: 動詞
+  meanings:
+  - 想、认为
+  collocations:
+  - 私もそう思う
+- id: word-vocab-8-07
+  surface: ちょっと
+  reading: ちょっと
+  pos: 副詞
+  meanings:
+  - 一点儿、稍微
+  collocations:
+  - ちょっと待って
+- id: word-vocab-8-08
+  surface: えっ
+  reading: えっ
+  pos: 感動詞
+  meanings:
+  - 咦、啊（意外或没听清）
+  collocations:
+  - えっ、今日？
+- id: word-vocab-8-09
+  surface: 分かる
+  reading: わかる
+  pos: 動詞
+  meanings:
+  - 明白、弄清楚
+  collocations:
+  - 場所が分かる
+- id: word-vocab-8-10
+  surface: 本当
+  reading: ほんとう
+  pos: 名詞
+  meanings:
+  - 真的、实情
+  collocations:
+  - 本当ですか
+- id: word-vocab-8-11
+  surface: どう
+  reading: どう
+  pos: 副詞
+  meanings:
+  - 怎样、如何
+  collocations:
+  - 味はどう？
+- id: word-vocab-8-12
+  surface: 違う
+  reading: ちがう
+  pos: 動詞
+  meanings:
+  - 不同、不对
+  collocations:
+  - 色が違う
+- id: word-vocab-8-13
+  surface: たぶん
+  reading: たぶん
+  pos: 副詞
+  meanings:
+  - 大概、多半
+  collocations:
+  - たぶん間に合う
+- id: word-vocab-8-14
+  surface: 大丈夫
+  reading: だいじょうぶ
+  pos: 形状詞
+  meanings:
+  - 没问题、不要紧
+  collocations:
+  - この時間で大丈夫？
+- id: word-vocab-8-15
+  surface: 何
+  reading: なに
+  pos: 代名詞
+  meanings:
+  - 什么
+  collocations:
+  - 何を買う？
+- id: word-vocab-8-16
+  surface: それ
+  reading: それ
+  pos: 代名詞
+  meanings:
+  - 那个、刚提到的事
+  collocations:
+  - それをください
+- id: word-vocab-8-17
+  surface: これ
+  reading: これ
+  pos: 代名詞
+  meanings:
+  - 这个
+  collocations:
+  - これはいくら？
+- id: word-vocab-8-18
+  surface: 人
+  reading: ひと
+  pos: 名詞
+  meanings:
+  - 人
+  collocations:
+  - 店の人
+- id: word-vocab-8-19
+  surface: 私
+  reading: わたし
+  pos: 代名詞
+  meanings:
+  - 我
+  collocations:
+  - 私の名前
+- id: word-vocab-8-20
+  surface: ここ
+  reading: ここ
+  pos: 代名詞
+  meanings:
+  - 这里
+  collocations:
+  - ここで待つ
+- id: word-vocab-8-21
+  surface: そこ
+  reading: そこ
+  pos: 代名詞
+  meanings:
+  - 那里、你那边
+  collocations:
+  - そこに置く
+- id: word-vocab-8-22
+  surface: どこ
+  reading: どこ
+  pos: 代名詞
+  meanings:
+  - 哪里
+  collocations:
+  - どこで会う？
+- id: word-vocab-8-23
+  surface: 自分
+  reading: じぶん
+  pos: 名詞
+  meanings:
+  - 自己
+  collocations:
+  - 自分で決める
+- id: word-vocab-8-24
+  surface: 誰
+  reading: だれ
+  pos: 代名詞
+  meanings:
+  - 谁
+  collocations:
+  - 誰に聞く？
+- id: word-vocab-8-25
+  surface: 言う
+  reading: いう
+  pos: 動詞
+  meanings:
+  - 说
+  collocations:
+  - 名前を言う
+- id: word-vocab-8-27
+  surface: 来る
+  reading: くる
+  pos: 動詞
+  meanings:
+  - 来
+  collocations:
+  - うちに来る
+- id: word-vocab-8-29
+  surface: 食べる
+  reading: たべる
+  pos: 動詞
+  meanings:
+  - 吃
+  collocations:
+  - 外で食べる
+- id: word-vocab-8-30
+  surface: もらう
+  reading: もらう
+  pos: 動詞
+  meanings:
+  - 得到、领到
+  collocations:
+  - 地図をもらう
+- id: word-vocab-8-31
+  surface: 取る
+  reading: とる
+  pos: 動詞
+  meanings:
+  - 拿、取
+  collocations:
+  - 棚から取る
+- id: word-vocab-8-32
+  surface: 使う
+  reading: つかう
+  pos: 動詞
+  meanings:
+  - 使用
+  collocations:
+  - カードを使う
+- id: word-vocab-8-33
+  surface: 持つ
+  reading: もつ
+  pos: 動詞
+  meanings:
+  - 拿、持有
+  collocations:
+  - 荷物を持つ
+- id: word-vocab-8-34
+  surface: 知る
+  reading: しる
+  pos: 動詞
+  meanings:
+  - 得知、知道
+  collocations:
+  - ニュースで知る
+- id: word-vocab-8-35
+  surface: 書く
+  reading: かく
+  pos: 動詞
+  meanings:
+  - 写
+  collocations:
+  - 住所を書く
+- id: word-vocab-8-36
+  surface: 作る
+  reading: つくる
+  pos: 動詞
+  meanings:
+  - 做、制作
+  collocations:
+  - 夕飯を作る
+- id: word-vocab-8-37
+  surface: くれる
+  reading: くれる
+  pos: 動詞
+  meanings:
+  - 给我或我一方的人
+  collocations:
+  - 友達がくれた本
+- id: word-vocab-8-38
+  surface: 買う
+  reading: かう
+  pos: 動詞
+  meanings:
+  - 买
+  collocations:
+  - 切符を買う
+- id: word-vocab-8-39
+  surface: 飲む
+  reading: のむ
+  pos: 動詞
+  meanings:
+  - 喝
+  collocations:
+  - 水を飲む
+- id: word-vocab-8-41
+  surface: 待つ
+  reading: まつ
+  pos: 動詞
+  meanings:
+  - 等
+  collocations:
+  - 返事を待つ
+- id: word-vocab-8-42
+  surface: 置く
+  reading: おく
+  pos: 動詞
+  meanings:
+  - 放、搁
+  collocations:
+  - 机に置く
+- id: word-vocab-8-43
+  surface: 今
+  reading: いま
+  pos: 名詞
+  meanings:
+  - 现在
+  collocations:
+  - 今から行く
+- id: word-vocab-8-44
+  surface: まだ
+  reading: まだ
+  pos: 副詞
+  meanings:
+  - 仍然、还没
+  collocations:
+  - まだ家にいる
+- id: word-vocab-8-46
+  surface: また
+  reading: また
+  pos: 副詞
+  meanings:
+  - 又、再
+  collocations:
+  - また来る
+- id: word-vocab-8-47
+  surface: ずっと
+  reading: ずっと
+  pos: 副詞
+  meanings:
+  - 一直、持续
+  collocations:
+  - ずっと待っていた
+- id: word-vocab-8-48
+  surface: もっと
+  reading: もっと
+  pos: 副詞
+  meanings:
+  - 更、再多些
+  collocations:
+  - もっとゆっくり
+- id: word-vocab-8-49
+  surface: さっき
+  reading: さっき
+  pos: 名詞
+  meanings:
+  - 刚才
+  collocations:
+  - さっき着いた
+- id: word-vocab-8-50
+  surface: 最近
+  reading: さいきん
+  pos: 名詞
+  meanings:
+  - 最近
+  collocations:
+  - 最近よく会う
+- id: word-vocab-8-51
+  surface: すぐ
+  reading: すぐ
+  pos: 副詞
+  meanings:
+  - 马上、很近
+  collocations:
+  - すぐ戻る
+- id: word-vocab-8-52
+  surface: 今度
+  reading: こんど
+  pos: 名詞
+  meanings:
+  - 这次、下次
+  collocations:
+  - 今度の土曜日
+- id: word-vocab-9-01
+  surface: 場合
+  reading: ばあい
+  pos: 名詞
+  meanings:
+  - 情况、场合
+  collocations:
+  - 雨の場合
+- id: word-vocab-9-02
+  surface: 必要
+  reading: ひつよう
+  pos: 名詞
+  meanings:
+  - 必要、需要
+  collocations:
+  - 予約が必要だ
+- id: word-vocab-9-03
+  surface: 問題
+  reading: もんだい
+  pos: 名詞
+  meanings:
+  - 问题、题目
+  collocations:
+  - 問題が残る
+- id: word-vocab-9-04
+  surface: 関係
+  reading: かんけい
+  pos: 名詞
+  meanings:
+  - 关系、关联
+  collocations:
+  - 仕事との関係
+- id: word-vocab-9-05
+  surface: 意味
+  reading: いみ
+  pos: 名詞
+  meanings:
+  - 意思、意义
+  collocations:
+  - 言葉の意味
+- id: word-vocab-9-06
+  surface: 方法
+  reading: ほうほう
+  pos: 名詞
+  meanings:
+  - 方法
+  collocations:
+  - 利用する方法
+- id: word-vocab-9-07
+  surface: 結果
+  reading: けっか
+  pos: 名詞
+  meanings:
+  - 结果
+  collocations:
+  - 調査の結果
+- id: word-vocab-9-08
+  surface: 状態
+  reading: じょうたい
+  pos: 名詞
+  meanings:
+  - 状态
+  collocations:
+  - 保存状態がよい
+- id: word-vocab-9-09
+  surface: 理由
+  reading: りゆう
+  pos: 名詞
+  meanings:
+  - 理由、缘由
+  collocations:
+  - 欠席の理由
+- id: word-vocab-9-10
+  surface: 状況
+  reading: じょうきょう
+  pos: 名詞
+  meanings:
+  - 情况、局势
+  collocations:
+  - 道路の状況
+- id: word-vocab-9-11
+  surface: 影響
+  reading: えいきょう
+  pos: 名詞
+  meanings:
+  - 影响
+  collocations:
+  - 生活への影響
+- id: word-vocab-9-12
+  surface: 目的
+  reading: もくてき
+  pos: 名詞
+  meanings:
+  - 目的
+  collocations:
+  - 利用の目的
+- id: word-vocab-9-13
+  surface: 言葉
+  reading: ことば
+  pos: 名詞
+  meanings:
+  - 语言、词句
+  collocations:
+  - 自分の言葉で
+- id: word-vocab-9-14
+  surface: 情報
+  reading: じょうほう
+  pos: 名詞
+  meanings:
+  - 信息
+  collocations:
+  - 最新の情報
+- id: word-vocab-9-15
+  surface: 質問
+  reading: しつもん
+  pos: 名詞
+  meanings:
+  - 提问、问题
+  collocations:
+  - 質問に答える
+- id: word-vocab-9-16
+  surface: 研究
+  reading: けんきゅう
+  pos: 名詞
+  meanings:
+  - 研究
+  collocations:
+  - 研究を進める
+- id: word-vocab-9-17
+  surface: 点
+  reading: てん
+  pos: 名詞
+  meanings:
+  - 点、方面
+  collocations:
+  - 気になる点
+- id: word-vocab-9-18
+  surface: 部分
+  reading: ぶぶん
+  pos: 名詞
+  meanings:
+  - 部分
+  collocations:
+  - 必要な部分
+- id: word-vocab-9-19
+  surface: 図
+  reading: ず
+  pos: 名詞
+  meanings:
+  - 图、示意图
+  collocations:
+  - 図で示す
+- id: word-vocab-9-20
+  surface: 内容
+  reading: ないよう
+  pos: 名詞
+  meanings:
+  - 内容
+  collocations:
+  - 内容を確かめる
+- id: word-vocab-9-21
+  surface: 説明
+  reading: せつめい
+  pos: 名詞
+  meanings:
+  - 解释、说明
+  collocations:
+  - 使い方の説明
+- id: word-vocab-9-22
+  surface: 評価
+  reading: ひょうか
+  pos: 名詞
+  meanings:
+  - 评价
+  collocations:
+  - 利用者の評価
+- id: word-vocab-9-23
+  surface: 紹介
+  reading: しょうかい
+  pos: 名詞
+  meanings:
+  - 介绍
+  collocations:
+  - 施設を紹介する
+- id: word-vocab-9-24
+  surface: 示す
+  reading: しめす
+  pos: 動詞
+  meanings:
+  - 显示、指示
+  collocations:
+  - 結果を示す
+- id: word-vocab-9-25
+  surface: 記事
+  reading: きじ
+  pos: 名詞
+  meanings:
+  - 报道、文章
+  collocations:
+  - 新聞の記事
+- id: word-vocab-9-26
+  surface: 調査
+  reading: ちょうさ
+  pos: 名詞
+  meanings:
+  - 调查
+  collocations:
+  - 利用状況を調査する
+- id: word-vocab-9-27
+  surface: 例
+  reading: れい
+  pos: 名詞
+  meanings:
+  - 例子
+  collocations:
+  - 例を挙げる
+- id: word-vocab-9-28
+  surface: そして
+  reading: そして
+  pos: 接続詞
+  meanings:
+  - 然后、并且
+  collocations:
+  - そして次の日
+- id: word-vocab-9-29
+  surface: しかし
+  reading: しかし
+  pos: 接続詞
+  meanings:
+  - 但是、然而
+  collocations:
+  - しかし問題は残る
+- id: word-vocab-9-30
+  surface: 少し
+  reading: すこし
+  pos: 副詞
+  meanings:
+  - 一点、略微
+  collocations:
+  - 少し増えた
+- id: word-vocab-9-31
+  surface: すべて
+  reading: すべて
+  pos: 名詞
+  meanings:
+  - 全部
+  collocations:
+  - すべての項目
+- id: word-vocab-9-32
+  surface: 現在
+  reading: げんざい
+  pos: 名詞
+  meanings:
+  - 现在、截至某时
+  collocations:
+  - 四月一日現在
+- id: word-vocab-9-33
+  surface: まず
+  reading: まず
+  pos: 副詞
+  meanings:
+  - 首先、先
+  collocations:
+  - まず名前を書く
+- id: word-vocab-9-34
+  surface: 特に
+  reading: とくに
+  pos: 副詞
+  meanings:
+  - 尤其、特别
+  collocations:
+  - 特に多い
+- id: word-vocab-9-35
+  surface: ほとんど
+  reading: ほとんど
+  pos: 名詞
+  meanings:
+  - 几乎、绝大部分
+  collocations:
+  - ほとんど使わない
+- id: word-vocab-9-36
+  surface: 実際
+  reading: じっさい
+  pos: 名詞
+  meanings:
+  - 实际、实际上
+  collocations:
+  - 実際に試す
+- id: word-vocab-9-37
+  surface: 例えば
+  reading: たとえば
+  pos: 副詞
+  meanings:
+  - 例如
+  collocations:
+  - 例えば週末なら
+- id: word-vocab-9-38
+  surface: すでに
+  reading: すでに
+  pos: 副詞
+  meanings:
+  - 已经
+  collocations:
+  - すでに終了した
+- id: word-vocab-9-39
+  surface: つまり
+  reading: つまり
+  pos: 副詞
+  meanings:
+  - 也就是说、总之
+  collocations:
+  - つまり半額だ
+- id: word-vocab-9-40
+  surface: さらに
+  reading: さらに
+  pos: 副詞
+  meanings:
+  - 进一步、而且
+  collocations:
+  - さらに詳しく調べる
+- id: word-vocab-9-41
+  surface: しかも
+  reading: しかも
+  pos: 接続詞
+  meanings:
+  - 而且（追加值得注意的信息）
+  collocations:
+  - 安くて、しかも軽い
+- id: word-vocab-9-42
+  surface: 行う
+  reading: おこなう
+  pos: 動詞
+  meanings:
+  - 举行、实施
+  collocations:
+  - 点検を行う
+- id: word-vocab-9-44
+  surface: 得る
+  reading: える
+  pos: 動詞
+  meanings:
+  - 获得
+  collocations:
+  - 同意を得る
+- id: word-vocab-9-45
+  surface: 使用
+  reading: しよう
+  pos: 名詞
+  meanings:
+  - 使用
+  collocations:
+  - 機器を使用する
+- id: word-vocab-9-46
+  surface: 利用
+  reading: りよう
+  pos: 名詞
+  meanings:
+  - 利用、使用服务或设施
+  collocations:
+  - 図書館を利用する
+- id: word-vocab-9-47
+  surface: 参加
+  reading: さんか
+  pos: 名詞
+  meanings:
+  - 参加
+  collocations:
+  - 調査に参加する
+- id: word-vocab-9-48
+  surface: 予定
+  reading: よてい
+  pos: 名詞
+  meanings:
+  - 安排、预定
+  collocations:
+  - 工事の予定
+- id: word-vocab-9-51
+  surface: 対応
+  reading: たいおう
+  pos: 名詞
+  meanings:
+  - 应对、处理
+  collocations:
+  - 問い合わせに対応する
+examples:
+- id: example-v006-context-1
+  segments:
+  - text: 切符
+    ruby: きっぷ
+  - text: はかばんの
+  - text: 中
+    ruby: なか
+  - text: にあります。
+  - text: 取
+    ruby: と
+  - text: り
+  - text: 出
+    ruby: だ
+  - text: して、
+  - text: 改札
+    ruby: かいさつ
+  - text: に
+  - text: 入
+    ruby: い
+  - text: れてください。
+  translation: 票在包里。请取出来，插进检票机。
+  explanation: ''
+- id: example-v006-context-2
+  segments:
+  - text: 昨日
+    ruby: きのう
+  - text: の
+  - text: 夕方
+    ruby: ゆうがた
+  - text: 、
+  - text: 店
+    ruby: みせ
+  - text: から
+  - text: 荷物
+    ruby: にもつ
+  - text: を
+  - text: 発送
+    ruby: はっそう
+  - text: しました。
+  - text: 今朝
+    ruby: けさ
+  - text: 、
+  - text: 営業所
+    ruby: えいぎょうしょ
+  - text: に
+  - text: 届
+    ruby: とど
+  - text: きました。
+  - text: 受
+    ruby: う
+  - text: け
+  - text: 取
+    ruby: と
+  - text: りには
+  - text: 身分
+    ruby: みぶん
+  - text: 証
+    ruby: しょう
+  - text: が
+  - text: 必要
+    ruby: ひつよう
+  - text: です。
+  translation: 商店昨晚发了货。今天早上，包裹到了营业点。领取时需要身份证件。
+  explanation: ''
+- id: example-v006-context-3
+  segments:
+  - text: 娘
+    ruby: むすめ
+  - text: を
+  - text: 駅
+    ruby: えき
+  - text: まで
+  - text: 送
+    ruby: おく
+  - text: って、そのまま
+  - text: 家
+    ruby: いえ
+  - text: に
+  - text: 帰
+    ruby: かえ
+  - text: った。／ホームで、
+  - text: 娘
+    ruby: むすめ
+  - text: が
+  - text: 乗
+    ruby: の
+  - text: った
+  - text: 電車
+    ruby: でんしゃ
+  - text: を
+  - text: 見送
+    ruby: みおく
+  - text: った。
+  translation: 我把女儿送到车站，就回家了。／我在站台上目送女儿乘坐的电车离开。
+  explanation: ''
+- id: example-v006-context-4
+  segments:
+  - text: 用紙
+    ruby: ようし
+  - text: に
+  - text: 住所
+    ruby: じゅうしょ
+  - text: を
+  - text: 記入
+    ruby: きにゅう
+  - text: してください。オンラインで
+  - text: 申
+    ruby: もう
+  - text: し
+  - text: 込
+    ruby: こ
+  - text: む
+  - text: 場合
+    ruby: ばあい
+  - text: は、
+  - text: 画面
+    ruby: がめん
+  - text: に
+  - text: 住所
+    ruby: じゅうしょ
+  - text: を
+  - text: 入力
+    ruby: にゅうりょく
+  - text: してください。
+  translation: 请在表格上填写地址。在线申请时，请在页面上输入地址。
+  explanation: ''
+- id: example-v006-context-5
+  segments:
+  - text: 商品
+    ruby: しょうひん
+  - text: を
+  - text: 返品
+    ruby: へんぴん
+  - text: したのに、まだ
+  - text: 返金
+    ruby: へんきん
+  - text: されていません。
+  translation: 货已经退了，但钱还没退给我。
+  explanation: ''
+- id: example-v007-context-1
+  segments:
+  - text: 今月
+    ruby: こんげつ
+  - text: の
+  - text: 十日
+    ruby: とおか
+  - text: に
+  - text: 申
+    ruby: もう
+  - text: し
+  - text: 込
+    ruby: こ
+  - text: みました。
+  - text: 今日
+    ruby: きょう
+  - text: でちょうど
+  - text: 十日
+    ruby: とおか
+  - text: になります。
+  translation: 我是本月十号报名的。到今天正好十天了。
+  explanation: ''
+- id: example-v007-context-2
+  segments:
+  - text: 会議
+    ruby: かいぎ
+  - text: は
+  - text: 二時
+    ruby: にじ
+  - text: からです。
+  - text: 二時間
+    ruby: にじかん
+  - text: ほどかかります。
+  translation: 会议两点开始，大约开两个小时。
+  explanation: ''
+- id: example-v007-context-3
+  segments:
+  - text: 出発
+    ruby: しゅっぱつ
+  - text: 時刻
+    ruby: じこく
+  - text: は
+  - text: 九時
+    ruby: くじ
+  - text: です。
+  - text: 混
+    ruby: こ
+  - text: み
+  - text: 合
+    ruby: あ
+  - text: う
+  - text: 時間帯
+    ruby: じかんたい
+  - text: を
+  - text: 避
+    ruby: さ
+  - text: けて、
+  - text: 早
+    ruby: はや
+  - text: めにお
+  - text: 越
+    ruby: こ
+  - text: しください。
+  translation: 九点出发。请避开拥挤时段，提早到场。
+  explanation: ''
+- id: example-v007-context-4
+  segments:
+  - text: 受付
+    ruby: うけつけ
+  - text: 期間
+    ruby: きかん
+  - text: は
+  - text: 六月一日
+    ruby: ろくがつついたち
+  - text: から
+  - text: 十五日
+    ruby: じゅうごにち
+  - text: までです。
+  - text: 書類
+    ruby: しょるい
+  - text: の
+  - text: 提出
+    ruby: ていしゅつ
+  - text: 期限
+    ruby: きげん
+  - text: は
+  - text: 六月
+    ruby: ろくがつ
+  - text: 二十日
+    ruby: はつか
+  - text: です。
+  translation: 受理期间是六月一日至十五日。提交材料的截止日期是六月二十日。
+  explanation: ''
+- id: example-v007-context-5
+  segments:
+  - text: 昨
+    ruby: さく
+  - text: 年度
+    ruby: ねんど
+  - text: の
+  - text: 利用者数
+    ruby: りようしゃすう
+  - text: は、
+  - text: 昨年
+    ruby: さくねん
+  - text: の
+  - text: 一月
+    ruby: いちがつ
+  - text: から
+  - text: 十二月
+    ruby: じゅうにがつ
+  - text: までの
+  - text: 人数
+    ruby: にんずう
+  - text: とは
+  - text: 一致
+    ruby: いっち
+  - text: しません。
+  translation: 上一年度的使用人数，跟去年一月至十二月的人数并不一致。
+  explanation: ''
+- id: example-v008-context-1
+  segments:
+  - text: 「
+  - text: 明日
+    ruby: あした
+  - text: 、ここで
+  - text: 待
+    ruby: ま
+  - text: てばいい？」「うん、そう。そこで
+  - text: 待
+    ruby: ま
+  - text: ってて。」
+  translation: “明天在这里等就行吗？”“嗯，对。就在那儿等。”
+  explanation: ''
+- id: example-v008-context-2
+  segments:
+  - text: 「これ、どこに
+  - text: 置
+    ruby: お
+  - text: く？」「それはここ。
+  - text: 私
+    ruby: わたし
+  - text: の
+  - text: 隣
+    ruby: となり
+  - text: に
+  - text: 置
+    ruby: お
+  - text: いて。」
+  translation: “这个放哪儿？”“那个放这儿，就放我旁边。”
+  explanation: ''
+- id: example-v008-context-3
+  segments:
+  - text: 「もう
+  - text: 食
+    ruby: た
+  - text: べた？」「まだ。
+  - text: 今
+    ruby: いま
+  - text: から
+  - text: 食
+    ruby: た
+  - text: べる。」
+  translation: “已经吃了吗？”“还没，现在正要吃。”
+  explanation: ''
+- id: example-v008-context-4
+  segments:
+  - text: 「この
+  - text: 店
+    ruby: みせ
+  - text: 、
+  - text: 知
+    ruby: し
+  - text: ってる？」「
+  - text: 名前
+    ruby: なまえ
+  - text: は
+  - text: 知
+    ruby: し
+  - text: ってる。でも、
+  - text: 駅
+    ruby: えき
+  - text: からどう
+  - text: 行
+    ruby: い
+  - text: くか
+  - text: 分
+    ruby: わ
+  - text: からない。」
+  translation: “你知道这家店吗？”“名字我知道，但不知道从车站怎么去。”
+  explanation: ''
+- id: example-v008-context-5
+  segments:
+  - text: 友達
+    ruby: ともだち
+  - text: が
+  - text: 地図
+    ruby: ちず
+  - text: をくれた。／
+  - text: 私
+    ruby: わたし
+  - text: は
+  - text: 友達
+    ruby: ともだち
+  - text: に
+  - text: 地図
+    ruby: ちず
+  - text: をもらった。
+  translation: 朋友给了我一张地图。／我从朋友那里拿到了一张地图。
+  explanation: ''
+- id: example-v009-context-1
+  segments:
+  - text: 点検
+    ruby: てんけん
+  - text: のため、
+  - text: 一部
+    ruby: いちぶ
+  - text: の
+  - text: 機器
+    ruby: きき
+  - text: は
+  - text: 使用
+    ruby: しよう
+  - text: できません。ご
+  - text: 利用
+    ruby: りよう
+  - text: の
+  - text: 前
+    ruby: まえ
+  - text: に、
+  - text: 受付
+    ruby: うけつけ
+  - text: で
+  - text: 使用
+    ruby: しよう
+  - text: できる
+  - text: 機器
+    ruby: きき
+  - text: をご
+  - text: 確認
+    ruby: かくにん
+  - text: ください。
+  translation: 由于要检修，部分设备暂时无法使用。使用前，请在接待处确认哪些设备可用。
+  explanation: ''
+- id: example-v009-context-2
+  segments:
+  - text: 利用者
+    ruby: りようしゃ
+  - text: から「
+  - text: 返却
+    ruby: へんきゃく
+  - text: はどこでできますか」という
+  - text: 質問
+    ruby: しつもん
+  - text: があった。
+  - text: 返却
+    ruby: へんきゃく
+  - text: 場所
+    ruby: ばしょ
+  - text: が
+  - text: 案内図
+    ruby: あんないず
+  - text: に
+  - text: 載
+    ruby: の
+  - text: っていないことが
+  - text: 分
+    ruby: わ
+  - text: かった。
+  translation: 有使用者问可以在哪里归还。工作人员发现，示意图里没有标还东西的地方。
+  explanation: ''
+- id: example-v009-context-3
+  segments:
+  - text: 調査
+    ruby: ちょうさ
+  - text: には
+  - text: 百人
+    ruby: ひゃくにん
+  - text: が
+  - text: 参加
+    ruby: さんか
+  - text: した。
+  - text: 八十人
+    ruby: はちじゅうにん
+  - text: が「
+  - text: 説明
+    ruby: せつめい
+  - text: は
+  - text: 分
+    ruby: わ
+  - text: かりやすい」と
+  - text: 答
+    ruby: こた
+  - text: えた。
+  translation: 共有一百人参加调查，八十人回答“说明容易理解”。
+  explanation: ''
+- id: example-v009-context-4
+  segments:
+  - text: この
+  - text: 部屋
+    ruby: へや
+  - text: は
+  - text: 安
+    ruby: やす
+  - text: い。しかし、
+  - text: 駅
+    ruby: えき
+  - text: から
+  - text: 遠
+    ruby: とお
+  - text: い。／この
+  - text: 部屋
+    ruby: へや
+  - text: は
+  - text: 安
+    ruby: やす
+  - text: い。しかも、
+  - text: 駅
+    ruby: えき
+  - text: に
+  - text: 近
+    ruby: ちか
+  - text: い。
+  translation: 这间房便宜，但离车站远。／这间房便宜，而且离车站近。
+  explanation: ''
+exercises:
+- id: exercise-v006-meaning
+  type: multiple_choice
+  prompt: 物流记录写「商品は発送済み。営業所には明日届く予定です」。目前能确定什么？
+  options:
+  - id: a
+    text: 货已寄出。
+  - id: b
+    text: 包裹已到营业点。
+  - id: c
+    text: 顾客已经领取。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: word
+    id: word-vocab-6-23
+    role: review
+  - kind: word
+    id: word-vocab-6-27
+    role: review
+  - kind: word
+    id: word-vocab-6-34
+    role: review
+  explanation: 発送済み确认已经发出。到达时间还是预计的，记录也未提及领取。
+- id: exercise-v007-meaning
+  type: multiple_choice
+  prompt: 「申込期間は八月十日まで。料金の支払期限は八月十五日です」。已在八月九日报名，八月十三日付款，符合哪项？
+  options:
+  - id: a
+    text: 报名已过期。
+  - id: b
+    text: 报名和付款都在期限内。
+  - id: c
+    text: 已错过付款期限。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - b
+  knowledgeRefs:
+  - kind: word
+    id: word-vocab-7-29
+    role: review
+  - kind: word
+    id: word-vocab-7-30
+    role: review
+  explanation: 八月十日是报名的最后一天，十五日是付款的最后一天。
+- id: exercise-v008-meaning
+  type: multiple_choice
+  prompt: 朋友发来两条消息「さっき駅に着いた」「まだ駅にいるよ」。他现在在哪里？
+  options:
+  - id: a
+    text: 正赶往车站。
+  - id: b
+    text: 已经离开车站。
+  - id: c
+    text: 还在车站。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - c
+  knowledgeRefs:
+  - kind: word
+    id: word-vocab-8-44
+    role: review
+  - kind: word
+    id: word-vocab-8-49
+    role: review
+  explanation: さっき说抵达是刚才的事。まだ与いる连用，说明人仍在车站。
+- id: exercise-v009-meaning
+  type: multiple_choice
+  prompt: 公告写「まず土曜日に実施し、利用状況を確認してから日曜日についても検討します」。哪一项已经列为实施安排？
+  options:
+  - id: a
+    text: 周六先实施。
+  - id: b
+    text: 周日已确定实施。
+  - id: c
+    text: 周六周日同时实施。
+  grading:
+    mode: exact
+    acceptedAnswers:
+    - a
+  knowledgeRefs:
+  - kind: word
+    id: word-vocab-9-10
+    role: review
+  - kind: word
+    id: word-vocab-9-33
+    role: review
+  - kind: word
+    id: word-sound-119
+    role: review
+  explanation: まず指明周六先行。周日还要等核实使用情况后再讨论。

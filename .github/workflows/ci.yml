@@ -1,0 +1,36 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: server/go.mod
+          cache-dependency-path: server/go.sum
+      - name: Install web dependencies
+        working-directory: web
+        run: bun install --frozen-lockfile
+      - name: Test frontend and curriculum compiler
+        working-directory: web
+        run: bun test tests
+      - name: Test backend
+        working-directory: server
+        run: go test ./...
+      - name: Build application
+        run: make build
+      - name: Compile and import textbook
+        run: |
+          bun web/scripts/curriculum/cli.mjs build --manifest content/curriculum.yaml --out build/book
+          server/bin/admin migrate -migrations server/migrations -db "$RUNNER_TEMP/book.db"
+          server/bin/admin import -file build/book/curriculum.json -schema contracts/curriculum.schema.json -db "$RUNNER_TEMP/book.db"

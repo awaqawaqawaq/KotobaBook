@@ -1,0 +1,81 @@
+exercises:
+- id: exercise-part9-revision-request
+  type: multiple_choice
+  prompt: '希望主办方把开始时间推迟半小时，应如何礼貌提出请求？'
+  options:
+  - id: a
+    text: 開始時間を三十分遅らせていただけませんか。
+  - id: b
+    text: 開始時間が三十分遅れました。
+  - id: c
+    text: 三十分遅れて参加させていただきました。
+  grading:
+    mode: exact
+    acceptedAnswers: [a]
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u41-1
+    role: review
+  explanation: 「ていただけませんか」请求对方行动。「遅らせる」表示推迟；「遅れました」陈述已经晚了，第三句陈述获准晚到。
+- id: exercise-part9-revision-response
+  type: multiple_choice
+  prompt: '店员问是否再加一杯茶，哪项回答明确表示礼貌谢绝？'
+  options:
+  - id: a
+    text: はい、お願いします。
+  - id: b
+    text: いえ、もう大丈夫です。ありがとうございます。
+  - id: c
+    text: もう一杯いただけますか。
+  grading:
+    mode: exact
+    acceptedAnswers: [b]
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u41-3
+    role: review
+  explanation: 提供服务后的「いえ、もう大丈夫です」表示不需要了。第一项接受，第三项请求再来一杯。
+- id: exercise-part9-revision-progress
+  type: multiple_choice
+  prompt: '“下り線は十時半ごろに運転を再開する見込みです”最准确的译文是哪项？'
+  options:
+  - id: a
+    text: 下行线已经在十点半恢复运行。
+  - id: b
+    text: 下行线确定正好十点半恢复，时间不会变动。
+  - id: c
+    text: 下行线预计十点半左右恢复运行。
+  grading:
+    mode: exact
+    acceptedAnswers: [c]
+  knowledgeRefs: []
+  explanation: 「見込みです」表示预计，「ごろ」表示大约时间。已经恢复应使用「再開しました」。
+- id: exercise-part9-revision-transfer
+  type: fill_blank
+  prompt: '使用「かどうか」补全“将确认能否配送”：配送できる＿＿確認します。'
+  grading:
+    mode: exact
+    acceptedAnswers: [かどうか, かどうかを]
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u26-2
+    role: review
+  explanation: 「可能形＋かどうか」表示能否做某事，可作「確認する」的宾语。「を」在这种表达中可以省略。
+- id: exercise-part9-revision-memory
+  type: multiple_choice
+  prompt: '“子どものころは、よく川で遊んだものです”中的「たものです」有什么作用？'
+  options:
+  - id: a
+    text: 回忆过去经常发生的事情，带有感慨。
+  - id: b
+    text: 要求现在必须到河边玩。
+  - id: c
+    text: 表示一生只在河边玩过一次。
+  grading:
+    mode: exact
+    acceptedAnswers: [a]
+  knowledgeRefs:
+  - kind: grammar
+    id: grammar-u36-1
+    role: review
+  explanation: 「たものだ」常与「よく」「子どものころ」组合，表达对过去习惯性经历的回忆。
